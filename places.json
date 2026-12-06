@@ -4580,5 +4580,13 @@
     "description": "A B2B software directory where buyers compare SaaS and AI tools by reviews, pricing and features. Makers can submit a free listing, which is reviewed before it goes live.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "codetrendy",
+    "name": "CodeTrendy",
+    "url": "https://codetrendy.com/",
+    "description": "A directory where builders list and discover new startups, dev tools and online products. A free listing needs a badge on your homepage and waits at least 7 days; paid listings start at $19 and publish at once.",
+    "submission_pricing": "free_option",
+    "traffic": null
   }
 ]

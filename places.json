@@ -4588,5 +4588,13 @@
     "description": "A directory where builders list and discover new startups, dev tools and online products. A free listing needs a badge on your homepage and waits at least 7 days; paid listings start at $19 and publish at once.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "rankcert",
+    "name": "RankCert",
+    "url": "https://rankcert.com/",
+    "description": "A weekly launch board for indie makers and SaaS founders. Up to 20 free launches go live each week with a permanent product page; a paid Premium launch goes live the same day.",
+    "submission_pricing": "free_option",
+    "traffic": null
   }
 ]

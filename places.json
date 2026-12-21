@@ -4596,5 +4596,37 @@
     "description": "A weekly launch board for indie makers and SaaS founders. Up to 20 free launches go live each week with a permanent product page; a paid Premium launch goes live the same day.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "penguin-startup",
+    "name": "Penguin Startup",
+    "url": "https://penguinstartup.com/submit",
+    "description": "A startup directory with daily launches. Listings are free and reviewed by hand; the form needs a small badge on your homepage, and every listed startup gets a dofollow link.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "hawk-startup",
+    "name": "Hawk Startup",
+    "url": "https://hawkstartup.com/submit/",
+    "description": "A startup directory with paid, human-reviewed listings: $19 one-time for a permanent page with a dofollow link, live within 24 hours, or $49 to also be featured on the homepage for 14 days.",
+    "submission_pricing": "paid",
+    "traffic": null
+  },
+  {
+    "id": "ai-services-index",
+    "name": "AI Services Index",
+    "url": "https://aiservicesindex.com/submit",
+    "description": "A categorized directory of AI tools and services. Listings are free and reviewed by hand; a badge on your homepage is required, and listings get a dofollow link.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
+    "id": "sectools-dev",
+    "name": "SecTools.dev",
+    "url": "https://sectools.dev/submit",
+    "description": "A directory of security tools, open-source and commercial. Listings are free and reviewed by hand; a badge on your homepage is required.",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]

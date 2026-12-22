@@ -4644,5 +4644,13 @@
     "description": "A software directory with alternatives and comparison pages. Listings are free; the link is nofollow by default and followed once the site's badge is on your website.",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+    "id": "stepthrough",
+    "name": "Stepthrough",
+    "url": "https://ynteractive.com/content/ai-tools/submit",
+    "description": "A free AI tools directory with hands-on lessons. Listings are free through a 1-minute submit form.",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]

@@ -4644,5 +4644,13 @@
     "description": "A software directory with alternatives and comparison pages. Listings are free; the link is nofollow by default and followed once the site's badge is on your website.",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+    "id": "awesome-ai-startups",
+    "name": "Awesome AI Startups",
+    "url": "https://github.com/nowork-studio/awesome-ai-startups",
+    "description": "A curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products). Listings are free via pull request.",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]

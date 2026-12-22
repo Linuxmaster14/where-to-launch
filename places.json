@@ -4638,6 +4638,14 @@
     "traffic": null
   },
   {
+    "id": "ai-agency-search",
+    "name": "AI Agency Search",
+    "url": "https://aiagencysearch.com/submit",
+    "description": "A directory of AI agencies and consultancies, searchable by service, city and industry. Only for companies that sell AI services; a basic listing is free with no badge needed, and paid plans add a followed link and higher placement.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
     "id": "goldmarked",
     "name": "Goldmarked",
     "url": "https://goldmarked.com/submit",

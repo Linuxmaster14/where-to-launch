@@ -4628,5 +4628,13 @@
     "description": "A directory of security tools, open-source and commercial. Listings are free and reviewed by hand; a badge on your homepage is required.",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+  "id": "goldmarked",
+  "name": "Goldmarked",
+  "url": "https://goldmarked.com/submit",
+  "description": "A software directory with alternatives and comparison pages. Listings are free; the link is nofollow by default and followed once the site's badge is on your website.",
+  "submission_pricing": "free_option",
+  "traffic": null
   }
 ]

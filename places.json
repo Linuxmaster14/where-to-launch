@@ -4644,5 +4644,13 @@
     "description": "A software directory with alternatives and comparison pages. Listings are free; the link is nofollow by default and followed once the site's badge is on your website.",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+    "id": "tool-index",
+    "name": "Tool Index",
+    "url": "https://toolindex.net/submit",
+    "description": "A curated directory of AI tools, SaaS and developer software. Free listings require a link back.",
+    "submission_pricing": "free_option",
+    "traffic": null
   }
 ]

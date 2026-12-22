@@ -4636,5 +4636,13 @@
     "description": "A launch platform and directory for new startup products with upvotes, comments and a weekly leaderboard. Free launches go live 30 or more days after submitting, with a dofollow link and no badge needed; a $4.99 one-time Premium launch can go live on any day.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "goldmarked",
+    "name": "Goldmarked",
+    "url": "https://goldmarked.com/submit",
+    "description": "A software directory with alternatives and comparison pages. Listings are free; the link is nofollow by default and followed once the site's badge is on your website.",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]

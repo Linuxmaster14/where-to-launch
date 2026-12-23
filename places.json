@@ -4668,5 +4668,13 @@
     "description": "A curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products). Listings are free via pull request.",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+    "id": "stepthrough",
+    "name": "Stepthrough",
+    "url": "https://ynteractive.com/content/ai-tools/submit",
+    "description": "A free AI tools directory with hands-on lessons. Listings are free through a 1-minute submit form.",
+    "submission_pricing": "free_option",
+    "traffic": null
   }
 ]

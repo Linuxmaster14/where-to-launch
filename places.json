@@ -4633,7 +4633,15 @@
     "id": "finderlaunch",
     "name": "FinderLaunch",
     "url": "https://finderlaunch.com/submit",
-    "description": "A launch platform and directory for new startup products with upvotes, comments and a weekly leaderboard. Free launches go live 30 or more days after submitting, with a dofollow link and no badge needed; a $4.99 one-time Premium launch can go live on any day.",
+    "description": "A launch platform and directory for new startup products with upvotes, comments and a weekly leaderboard. Free launches go live 65 or more days after submitting, with a dofollow link and no badge needed; a $4.99 one-time Premium launch can go live on any day.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "ai-agency-search",
+    "name": "AI Agency Search",
+    "url": "https://aiagencysearch.com/submit",
+    "description": "A directory of AI agencies and consultancies, searchable by service, city and industry. Only for companies that sell AI services; a basic listing is free with no badge needed, and paid plans add a followed link and higher placement.",
     "submission_pricing": "free_option",
     "traffic": null
   },
@@ -4646,11 +4654,27 @@
     "traffic": null
   },
   {
+    "id": "tool-index",
+    "name": "Tool Index",
+    "url": "https://toolindex.net/submit",
+    "description": "A curated directory of AI tools, SaaS and developer software. Free listings require a link back.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
+    "id": "awesome-ai-startups",
+    "name": "Awesome AI Startups",
+    "url": "https://github.com/nowork-studio/awesome-ai-startups",
+    "description": "A curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products). Listings are free via pull request.",
+    "submission_pricing": "free",
+    "traffic": null
+  },
+  {
     "id": "stepthrough",
     "name": "Stepthrough",
     "url": "https://ynteractive.com/content/ai-tools/submit",
     "description": "A free AI tools directory with hands-on lessons. Listings are free through a 1-minute submit form.",
-    "submission_pricing": "free",
+    "submission_pricing": "free_option",
     "traffic": null
   }
 ]

@@ -4646,6 +4646,14 @@
     "traffic": null
   },
   {
+    "id": "tool-index",
+    "name": "Tool Index",
+    "url": "https://toolindex.net/submit",
+    "description": "A curated directory of AI tools, SaaS and developer software. Free listings require a link back.",
+    "submission_pricing": "free_option",
+    "traffic": null
+  },
+  {
     "id": "awesome-ai-startups",
     "name": "Awesome AI Startups",
     "url": "https://github.com/nowork-studio/awesome-ai-startups",

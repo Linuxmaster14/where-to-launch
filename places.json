@@ -4652,5 +4652,13 @@
     "description": "A curated directory of AI tools, SaaS and developer software. Free listings require a link back.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "awesome-ai-startups",
+    "name": "Awesome AI Startups",
+    "url": "https://github.com/nowork-studio/awesome-ai-startups",
+    "description": "A curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products). Listings are free via pull request.",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]

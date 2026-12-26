@@ -928,14 +928,6 @@
     "traffic": null
   },
   {
-    "id": "launched",
-    "name": "Launched!",
-    "url": "https://launched.io",
-    "description": null,
-    "submission_pricing": null,
-    "traffic": null
-  },
-  {
     "id": "trustpilot",
     "name": "Trustpilot",
     "url": "https://trustpilot.com",
@@ -978,14 +970,6 @@
     "id": "saaspedia",
     "name": "SaaSPedia",
     "url": "https://saaspedia.io",
-    "description": null,
-    "submission_pricing": null,
-    "traffic": null
-  },
-  {
-    "id": "toolfinder",
-    "name": "ToolFinder",
-    "url": "https://toolfinder.wiki",
     "description": null,
     "submission_pricing": null,
     "traffic": null
@@ -1192,14 +1176,6 @@
     }
   },
   {
-    "id": "toolsforcreators",
-    "name": "ToolsForCreators",
-    "url": "https://toolsforcreators.com",
-    "description": null,
-    "submission_pricing": null,
-    "traffic": null
-  },
-  {
     "id": "github-awesome-lists",
     "name": "GitHub Awesome Lists",
     "url": "https://github.com/sindresorhus/awesome",
@@ -1352,14 +1328,6 @@
       "dr3": 74,
       "dr4": 70
     }
-  },
-  {
-    "id": "startupwizz",
-    "name": "StartupWizz",
-    "url": "http://www.startupwizz.com/submit-a-startup/",
-    "description": "Their goal is to find some of the most disruptive, niche and interesting startups that our peers and investors want to know about. So, if you have a startup or work for one, go ahead and submit a startup this Startup Directory.",
-    "submission_pricing": "free",
-    "traffic": null
   },
   {
     "id": "engadget",
@@ -2141,14 +2109,6 @@
     }
   },
   {
-    "id": "iamwire",
-    "name": "iamwire",
-    "url": "http://www.iamwire.com/",
-    "description": "Leading source of information on digital business, technology.",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "new-startups",
     "name": "New-Startups",
     "url": "http://www.new-startups.com/",
@@ -2216,14 +2176,6 @@
     }
   },
   {
-    "id": "killer-app-review",
-    "name": "Killer App Review",
-    "url": "http://www.killerappreview.com/",
-    "description": "Showcases the best apps for iOS and OS X.",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "mac-stories",
     "name": "Mac Stories",
     "url": "http://www.macstories.net/",
@@ -2238,19 +2190,6 @@
         "country_code": "US",
         "rank": 255417
       }
-    }
-  },
-  {
-    "id": "app-shopper",
-    "name": "App shopper",
-    "url": "http://appshopper.com/",
-    "description": "latest iPhone, iPad, Mac app updates, price changes, & reviews.",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 64,
-      "dr4": 42
     }
   },
   {
@@ -2272,27 +2211,6 @@
       "checked_at": "2026-12-26",
       "dr3": 22,
       "dr4": 12
-    }
-  },
-  {
-    "id": "razorianfly",
-    "name": "Razorianfly",
-    "url": "http://razorianfly.com/",
-    "description": "Apple and Mobile Related Reporting.",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "apple-n-apps",
-    "name": "Apple n Apps",
-    "url": "http://applenapps.com/",
-    "description": "offers most current, critical, concise & consistent app reviews.",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 42,
-      "dr4": 37
     }
   },
   {
@@ -2432,32 +2350,6 @@
     }
   },
   {
-    "id": "android-apps-review",
-    "name": "Android Apps Review",
-    "url": "http://www.androidappsreview.com/",
-    "description": "Best Android Apps Reviews.",
-    "submission_pricing": "paid",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 26,
-      "dr4": 28
-    }
-  },
-  {
-    "id": "android-rundown",
-    "name": "Android Rundown",
-    "url": "http://www.androidrundown.com/",
-    "description": "Giving you the rundown on Android games and apps.",
-    "submission_pricing": "paid",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 38,
-      "dr4": 26
-    }
-  },
-  {
     "id": "androidpit",
     "name": "Androidpit",
     "url": "https://www.androidpit.com/",
@@ -2540,46 +2432,12 @@
     "traffic": null
   },
   {
-    "id": "apps-and-hats",
-    "name": "Apps and Hats",
-    "url": "http://www.appsandhats.com/",
-    "description": "Quirky iPhone app review show.",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 14,
-      "dr4": 0
-    }
-  },
-  {
     "id": "pocket-full-of-apps",
     "name": "Pocket full of Apps",
     "url": "http://pocketfullofapps.com/",
     "description": "iOS news, reviews, giveaways, and more in your Pocket.",
     "submission_pricing": "free",
     "traffic": null
-  },
-  {
-    "id": "touch-arcade-com",
-    "name": "Touch Arcade.com",
-    "url": "http://toucharcade.com/",
-    "description": "Keeping you in touch with the latest in iOS gaming.",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "free-apps-arcade",
-    "name": "Free Apps Arcade",
-    "url": "http://freeappsarcade.com/",
-    "description": "Bringing you a new free app every day.",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 4.1,
-      "dr4": 0.5
-    }
   },
   {
     "id": "ifanzine",
@@ -2712,52 +2570,10 @@
     "traffic": null
   },
   {
-    "id": "opencontrail",
-    "name": "OpenContrail",
-    "url": "http://slack.opencontrail.org/",
-    "description": "Open-source network virtualization platform for the cloud",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "angularattack",
-    "name": "AngularAttack",
-    "url": "https://www.angularattack.com/slack",
-    "description": "Angular Hackathon community",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 27,
-      "dr4": 0
-    }
-  },
-  {
-    "id": "emberjs",
-    "name": "EmberJS",
-    "url": "https://ember-community-slackin.herokuapp.com/",
-    "description": "Open-source JavaScript web framework, based on the Model–view–viewmodel (MVVM) pattern",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 91,
-      "dr4": 1.7
-    }
-  },
-  {
     "id": "motiondesign",
     "name": "MotionDesign",
     "url": "http://hashtagmotiondesign.com/",
     "description": "Community of designers, animators, illustrators, and all types of digital artists",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "aws",
-    "name": "AWS",
-    "url": "https://www.hamsterpad.com/chat/reinvent2015",
-    "description": "Community of Amazon Web Services users around AWS event",
     "submission_pricing": "free",
     "traffic": null
   },
@@ -2777,22 +2593,6 @@
         "rank": 8371
       }
     }
-  },
-  {
-    "id": "meteor-chef",
-    "name": "Meteor Chef",
-    "url": "http://slack.themeteorchef.com/",
-    "description": "JavaScript web framework written using Node.js",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "smaillbiz",
-    "name": "Smaillbiz",
-    "url": "http://hashtagsmallbiz.com/",
-    "description": "Small and medium business talks",
-    "submission_pricing": "free",
-    "traffic": null
   },
   {
     "id": "saveur",
@@ -2840,22 +2640,6 @@
       "dr3": 85,
       "dr4": 82
     }
-  },
-  {
-    "id": "zewo",
-    "name": "Zewo",
-    "url": "http://slack.zewo.io/",
-    "description": "Open source libraries in Swift for modern server software",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "smallbizclub",
-    "name": "SmallBizClub",
-    "url": "https://smallbizclub.com",
-    "description": "Contact Page: Write for us",
-    "submission_pricing": "free",
-    "traffic": null
   },
   {
     "id": "the-pie-news",
@@ -2909,41 +2693,12 @@
     }
   },
   {
-    "id": "hostel-bookers",
-    "name": "Hostel Bookers",
-    "url": "https://hostelbookers.com",
-    "description": "Contact Page: Write For Us",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "python-developers",
-    "name": "Python Developers",
-    "url": "https://pythondevelopers.herokuapp.com/",
-    "description": "Python community",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "lifehacks",
     "name": "Lifehacks",
     "url": "https://lifehacks.com",
     "description": "Contact Page: Contribute",
     "submission_pricing": "free",
     "traffic": null
-  },
-  {
-    "id": "a-frame",
-    "name": "A-Frame",
-    "url": "https://aframevr-slack.herokuapp.com/",
-    "description": "Open-source framework for creating WebVR experiences with HTML",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 91,
-      "dr4": 13
-    }
   },
   {
     "id": "elephant-journal",
@@ -3016,14 +2771,6 @@
     }
   },
   {
-    "id": "monax-library",
-    "name": "Monax Library",
-    "url": "https://monax.io/2016/08/08/the-marmot-den-open-for-business/",
-    "description": "Monax provide a macro to create optimizing Monads and their syntactic sugar",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "cloud-native-computing-foundation",
     "name": "Cloud Native Computing Foundation",
     "url": "https://slack.cncf.io/",
@@ -3040,31 +2787,10 @@
     "traffic": null
   },
   {
-    "id": "google-cloud-platform-community",
-    "name": "Google Cloud Platform Community",
-    "url": "https://gcp-slack.appspot.com/",
-    "description": "GCP lets you build and host applications, store and analyze data on Google’s scalable infrastructure",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 90,
-      "dr4": 13
-    }
-  },
-  {
     "id": "startup-chat",
     "name": "Startup Chat",
     "url": "http://startupfoundation.co/chat/",
     "description": "One of the largest and most vibrant startup community on Slack. Paid membership",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "mookychick",
-    "name": "Mookychick",
-    "url": "https://mookychick.com",
-    "description": "Contact Page: Submission",
     "submission_pricing": "free",
     "traffic": null
   },
@@ -3182,27 +2908,6 @@
     }
   },
   {
-    "id": "open-swift",
-    "name": "Open Swift",
-    "url": "http://slack.swiftx.io/",
-    "description": "Swift Group",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "django-developers",
-    "name": "Django Developers",
-    "url": "http://django-developers.herokuapp.com/",
-    "description": "Web framework",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 91,
-      "dr4": 0
-    }
-  },
-  {
     "id": "hongkiat",
     "name": "Hongkiat",
     "url": "https://hongkiat.com",
@@ -3303,14 +3008,6 @@
     "traffic": null
   },
   {
-    "id": "edgejs",
-    "name": "EdgeJS",
-    "url": "https://webtask.it.auth0.com/api/run/tjanczuk/edgejs-slack-invite",
-    "description": "Edge.js communityAngularJS/ n/aJavaScript framework",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "money-saving-mom",
     "name": "Money Saving Mom",
     "url": "https://moneysavingmom.com/",
@@ -3355,19 +3052,6 @@
       "checked_at": "2026-12-26",
       "dr3": 94,
       "dr4": 93
-    }
-  },
-  {
-    "id": "collabhub",
-    "name": "CollabHub",
-    "url": "http://collabhub.techjobs.me/",
-    "description": "Find partners and teammates for your startup",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 2.6,
-      "dr4": 0
     }
   },
   {
@@ -3488,14 +3172,6 @@
     }
   },
   {
-    "id": "launch",
-    "name": "Launch",
-    "url": "https://launch.chat/",
-    "description": "Community of like-minded entrepreneurs, designers, developers, & makers",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "health-line",
     "name": "Health Line",
     "url": "https://healthline.com",
@@ -3559,22 +3235,6 @@
     "name": "Todays Mama",
     "url": "https://todaysmama.com",
     "description": "Contact Page: Contributor",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "mindtheproduct",
-    "name": "MindTheProduct",
-    "url": "http://slack.mindtheproduct.com/",
-    "description": "International product community. A good one!",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "microsoft-azure",
-    "name": "Microsoft Azure",
-    "url": "https://www.hamsterpad.com/chat/azured",
-    "description": "All aspects of Microsoft Azure, ask questions and get answers",
     "submission_pricing": "free",
     "traffic": null
   },
@@ -3664,14 +3324,6 @@
     }
   },
   {
-    "id": "stamplay",
-    "name": "Stamplay",
-    "url": "https://slackinvites.stamplayapp.com/",
-    "description": "Advanced platform to build with APIs",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "bizglide",
     "name": "Bizglide",
     "url": "https://bizglide.in/write-for-us.php",
@@ -3729,14 +3381,6 @@
     }
   },
   {
-    "id": "node-js",
-    "name": "Node.js",
-    "url": "http://nodeslackers.io/",
-    "description": "Runtime environment for server-side Web applications",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "entrepreneur-2",
     "name": "Entrepreneur",
     "url": "https://entrepreneur.com",
@@ -3776,14 +3420,6 @@
     }
   },
   {
-    "id": "trello-community-on-slack",
-    "name": "Trello Community on Slack",
-    "url": "http://info.trello.com/community/",
-    "description": "The Trello community on Slack is a way to share advice, ask questions and connect with each other in meaningful ways.",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "techmod",
     "name": "Techmod",
     "url": "https://techmod.com",
@@ -3820,22 +3456,6 @@
     "name": "Scotch.io",
     "url": "https://scotch.io",
     "description": "Developers bringing fire to the people",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "reindex",
-    "name": "Reindex",
-    "url": "http://slack.reindex.io/",
-    "description": "Instant GraphQL backend for React apps",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "swift-lang",
-    "name": "Swift-lang",
-    "url": "http://swift-lang.schwa.io/",
-    "description": "Programming language community",
     "submission_pricing": "free",
     "traffic": null
   },
@@ -3914,14 +3534,6 @@
     }
   },
   {
-    "id": "iosstack-friends",
-    "name": "iosstack-friends",
-    "url": "https://iosstack-friends.signup.team/",
-    "description": "The App Guy Podcast",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "craftbits",
     "name": "Craftbits",
     "url": "https://craftbits.com",
@@ -3933,27 +3545,6 @@
       "dr3": 54,
       "dr4": 44
     }
-  },
-  {
-    "id": "blissfully-domestic",
-    "name": "Blissfully Domestic",
-    "url": "http://blissfullydomestic.com/",
-    "description": "Contact Page: Write For Us",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 42,
-      "dr4": 25
-    }
-  },
-  {
-    "id": "wc",
-    "name": "WВC",
-    "url": "http://wdc-slack-inviter.mybluemix.net/",
-    "description": "IBM Watson Developer Community",
-    "submission_pricing": "free",
-    "traffic": null
   },
   {
     "id": "mamamia",
@@ -4036,22 +3627,6 @@
     "traffic": null
   },
   {
-    "id": "open-minded-innovations",
-    "name": "Open Minded Innovations",
-    "url": "http://join.openmindedinnovations.com/",
-    "description": "Collaborative network of entrepreneurs, developers, and makers",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "reactjs",
-    "name": "ReactJS",
-    "url": "https://slack.reactjsnews.com/",
-    "description": "ReactJS News",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "the-university-of-texas",
     "name": "The University of Texas",
     "url": "https://www.utexas.edu/",
@@ -4081,22 +3656,6 @@
     "name": "Shilpa Ahuja",
     "url": "https://shilpaahuja.com/",
     "description": "Contact Page: Become A Blogger",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "the-master-cleanse",
-    "name": "The Master Cleanse",
-    "url": "https://themastercleanse.com/",
-    "description": "Contact Page: Write for us",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "angularbeers",
-    "name": "AngularBeers",
-    "url": "http://slackin.angularbeers.org/",
-    "description": "AngularJS & Web Technologies, 1840 meetup members",
     "submission_pricing": "free",
     "traffic": null
   },
@@ -4166,27 +3725,6 @@
       "dr3": 2.5,
       "dr4": 0
     }
-  },
-  {
-    "id": "data-discourse",
-    "name": "Data Discourse",
-    "url": "https://datadiscourse.herokuapp.com/",
-    "description": "Talks about Big Data",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 91,
-      "dr4": 1.2
-    }
-  },
-  {
-    "id": "hashtagandroid",
-    "name": "HashtagAndroid",
-    "url": "http://www.hashtagandroid.net/",
-    "description": "Chat with other developers and stay up to date with Android",
-    "submission_pricing": "free",
-    "traffic": null
   },
   {
     "id": "additude-magazine",
@@ -4306,46 +3844,12 @@
     "traffic": null
   },
   {
-    "id": "uplabs",
-    "name": "UpLabs",
-    "url": "http://www.uplabs.com/chat",
-    "description": "Web and mobile professionals talk about design, development and provide feedback",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "global-grass-hopper",
     "name": "Global Grass Hopper",
     "url": "https://globalgrasshopper.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
     "traffic": null
-  },
-  {
-    "id": "amateurpreneur",
-    "name": "Amateurpreneur",
-    "url": "http://amateurpreneur-invite.herokuapp.com/",
-    "description": "Small and medium business and businessmen",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 91,
-      "dr4": 3.4
-    }
-  },
-  {
-    "id": "firebase",
-    "name": "Firebase",
-    "url": "https://firebase-community.appspot.com/",
-    "description": "Cloud services provider and backend as a service company",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 90,
-      "dr4": 3.1
-    }
   },
   {
     "id": "inc-magazine",
@@ -4363,14 +3867,6 @@
         "rank": 5024
       }
     }
-  },
-  {
-    "id": "metalsmith",
-    "name": "Metalsmith",
-    "url": "https://metalsmith-slack.herokuapp.com/",
-    "description": "JavaScript Static Site Generator",
-    "submission_pricing": "free",
-    "traffic": null
   },
   {
     "id": "benchmark",
@@ -4425,14 +3921,6 @@
     "traffic": null
   },
   {
-    "id": "machine-learning-group",
-    "name": "Machine Learning Group",
-    "url": "https://machine-learning-group.herokuapp.com/",
-    "description": "Slack community for Machine Learning",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
     "id": "startup-study-group",
     "name": "Startup Study Group",
     "url": "http://startupstudygroup.com/slack/",
@@ -4463,19 +3951,6 @@
     "description": "Contact Page : Guest post",
     "submission_pricing": "free",
     "traffic": null
-  },
-  {
-    "id": "dataparis",
-    "name": "Dataparis",
-    "url": "http://datageeks.herokuapp.com/",
-    "description": "For Geeks of Data",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 91,
-      "dr4": 0
-    }
   },
   {
     "id": "daily-news",
@@ -4529,14 +4004,6 @@
     "name": "tvOS",
     "url": "http://tvos-developers.github.io/",
     "description": "Community for developers working on Apple TV apps using UIkit and TVML/TVJS",
-    "submission_pricing": "free",
-    "traffic": null
-  },
-  {
-    "id": "android-app-makers",
-    "name": "Android App Makers",
-    "url": "https://www.hamsterpad.com/chat/androidappmakers",
-    "description": "Free community for android developers",
     "submission_pricing": "free",
     "traffic": null
   },
@@ -4607,19 +4074,6 @@
     "description": "Product Management courses in San Francisco, Silicon Valley, and New York",
     "submission_pricing": "free",
     "traffic": null
-  },
-  {
-    "id": "founded-x",
-    "name": "Founded X",
-    "url": "http://foundedx.com/",
-    "description": "Global community of startup founders",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 33,
-      "dr4": 0.4
-    }
   },
   {
     "id": "fox-nomad",
@@ -4820,19 +4274,6 @@
     }
   },
   {
-    "id": "george-papatheodorou-blog",
-    "name": "George Papatheodorou Blog",
-    "url": "https://georgepapatheodorou.com/submit-guest-post/",
-    "description": "Contact Page: Write for Us",
-    "submission_pricing": "free",
-    "traffic": null,
-    "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 30,
-      "dr4": 45
-    }
-  },
-  {
     "id": "women-in-technology",
     "name": "Women in Technology",
     "url": "http://witchat.github.io/",
@@ -4852,14 +4293,6 @@
       "dr3": 45,
       "dr4": 36
     }
-  },
-  {
-    "id": "telescope",
-    "name": "Telescope",
-    "url": "http://slack.telescopeapp.org/",
-    "description": "Open-source app platform built with React and powered by Meteor",
-    "submission_pricing": "free",
-    "traffic": null
   },
   {
     "id": "pragprog",

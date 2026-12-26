@@ -1,62 +1,12 @@
 # All launch and promotion sites
 
-All 448 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
+All 398 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
 Domain Rating by [Ahrefs](https://ahrefs.com/).
 
 | Site | Global rank | Estimated monthly visits | DR3 | DR4 |
 | --- | ---: | ---: | ---: | ---: |
-| [American Entrepreneurs (Business Networking in the United States)](https://www.facebook.com/groups/1097268903625200/) | — | — | 100 | 99 |
-| [BILLIONAIRES MINDSET](https://www.facebook.com/groups/137883027053456/) | — | — | 100 | 99 |
-| [Black Entrepreneurs United](https://www.facebook.com/groups/2066801190056697/) | — | — | 100 | 99 |
-| [Black Entrepreneurs Worldwide](https://www.facebook.com/groups/BlackEntrepreneurNetwork) | — | — | 100 | 99 |
-| [Business And Entrepreneurship Ideas – Combating Unemployment](https://www.facebook.com/groups/512513202898373) | — | — | 100 | 99 |
-| [Business from Home](https://www.facebook.com/groups/businessfh/) | — | — | 100 | 99 |
-| [Business Owners in USA/Canada](https://www.facebook.com/groups/500640940273535/) | — | — | 100 | 99 |
-| [Darren Brown's Business Networking Community](https://www.facebook.com/groups/248098146065894) | — | — | 100 | 99 |
-| [Digital Nomad Entrepreneurs](https://www.facebook.com/groups/digitalnomadentrepreneurs/) | — | — | 100 | 99 |
-| [Digital Nomads &amp; Entrepreneurs](https://www.facebook.com/groups/cocktailswithjse/) | — | — | 100 | 99 |
-| [Entrepreneur](https://www.facebook.com/groups/Entrepreneurstory/) | — | — | 100 | 99 |
-| [Entrepreneurs](https://www.facebook.com/groups/entrepreneurA1) | — | — | 100 | 99 |
-| [Entrepreneurs](https://www.facebook.com/groups/entrepreneursonline/) | — | — | 100 | 99 |
-| [Entrepreneurs and Start-Ups](https://www.facebook.com/groups/BOESU/) | — | — | 100 | 99 |
-| [Entrepreneurs Club](https://www.facebook.com/groups/530833123782660/) | — | — | 100 | 99 |
-| [Entrepreneurs of Valuetainment](https://www.facebook.com/groups/242687019576644) | — | — | 100 | 99 |
-| [Entrepreneurs Only](https://www.facebook.com/groups/entrepreneursonly4u/) | — | — | 100 | 99 |
-| [Entrepreneurs Worldwide](https://www.facebook.com/groups/usahawannetworkmarketing/) | — | — | 100 | 99 |
-| [Entrepreneurs – Lets build together](https://www.facebook.com/groups/entrepreneursletsbuildtogether) | — | — | 100 | 99 |
-| [Entrepreneurs, Startup &amp; Business Association of New York](https://www.facebook.com/groups/NYCESN/) | — | — | 100 | 99 |
-| [Entrepreneurship For The Masses](https://www.facebook.com/groups/603124566455283) | — | — | 100 | 99 |
-| [Facebook Blueprint Certification Prep](https://www.facebook.com/groups/1230029890426612) | — | — | 100 | 99 |
-| [Global Entrepreneurs](https://www.facebook.com/groups/754292988056788/) | — | — | 100 | 99 |
-| [Global Entrepreneurs Connect Fellows International](https://www.facebook.com/groups/rccgent/) | — | — | 100 | 99 |
-| [INVESTORS, VENTURE CAPITAL &amp; ANGEL INVESTORS](https://www.facebook.com/groups/163532644363920/) | — | — | 100 | 99 |
-| [IT/MSP Entrepreneurs](https://www.facebook.com/groups/itentrepreneurship/) | — | — | 100 | 99 |
-| [Legit Entrepreneurship 2021](https://www.facebook.com/groups/WorkAtHome2017/) | — | — | 100 | 99 |
-| [London Entrepreneurs and Startup Network](https://www.facebook.com/groups/LONSONESN/) | — | — | 100 | 99 |
-| [Millennial Entrepreneur Community](https://www.facebook.com/groups/7daytrepchallenge/) | — | — | 100 | 99 |
-| [Millionaire Mindset &#124; Entrepreneurs Club](https://www.facebook.com/groups/bizeducator/) | — | — | 100 | 99 |
-| [Small Business Ideas](https://www.facebook.com/groups/1503621453039211/) | — | — | 100 | 99 |
-| [Small Business Networking](https://www.facebook.com/groups/117547242139482) | — | — | 100 | 99 |
-| [Small Business Owners Australia](https://www.facebook.com/groups/1257990327655627/) | — | — | 100 | 99 |
-| [Small Business Owners Networking](https://www.facebook.com/groups/217671642075661/) | — | — | 100 | 99 |
-| [Small Business Owners United](https://www.facebook.com/groups/sbownersunited) | — | — | 100 | 99 |
-| [Small Business USA](https://www.facebook.com/groups/163608897894154) | — | — | 100 | 99 |
-| [Small Businesses](https://www.facebook.com/groups/smallbuz) | — | — | 100 | 99 |
-| [Small Capital Business Ideas Post Here](https://www.facebook.com/groups/SmallCapitalBusinessIdeasPostHere) | — | — | 100 | 99 |
-| [SoCal Business Owners](https://www.facebook.com/groups/socalbusinessowners/) | — | — | 100 | 99 |
-| [Start Up Business Help and Advice UK](https://www.facebook.com/groups/startupbusinesshelp/) | — | — | 100 | 99 |
-| [Start Your Own Business &amp; Project Ideas.](https://www.facebook.com/groups/761188573945900) | — | — | 100 | 99 |
-| [Startups, Small Business, Self Employed, Entrepreneurs, Investors, Fintech](https://www.facebook.com/groups/170655433585219/) | — | — | 100 | 99 |
-| [Success Mindset – Small business Owners, Start-ups &amp; Entrepreneurs](https://www.facebook.com/groups/2115792128697507) | — | — | 100 | 99 |
-| [Successful Female Entrepreneurs](https://www.facebook.com/groups/successfulfemaleentrepreneurs/) | — | — | 100 | 99 |
-| [The Disruptive Entrepreneurs Community](https://www.facebook.com/groups/DisruptiveEntrepreneursCommunity) | — | — | 100 | 99 |
-| [The Rising Tide Society](https://www.facebook.com/groups/therisingtidesociety/) | — | — | 100 | 99 |
-| [Tribe of UNSTOPPABLES](https://www.facebook.com/groups/2080754075505322) | — | — | 100 | 99 |
-| [UK Small Businesses Owners](https://www.facebook.com/groups/uksmallbusinessowners/) | — | — | 100 | 99 |
-| [Women Helping Women Entrepreneurs](https://www.facebook.com/groups/womenbizowners/) | — | — | 100 | 99 |
-| [Gophers Community](https://docs.google.com/forms/d/e/1FAIpQLScNsNXbz2SCLH5hVNoZS0C70nPAXv730SW9F3K1g6iVvlcUTg/viewform?fbzx=4754263898376949596#start=invite) | — | — | 100 | 95 |
 | [/r/thesidehustle/](https://www.reddit.com/r/thesidehustle) | — | — | 95 | 94 |
 | [r/AccountingDepartment](https://www.reddit.com/r/AccountingDepartment) | — | — | 95 | 94 |
 | [r/advancedentrepreneur](https://www.reddit.com/r/advancedentrepreneur) | — | — | 95 | 94 |

@@ -224,7 +224,7 @@ const columns = [
   ["DR3", p => p.domain_rating?.dr3, true],
   ["DR4", p => p.domain_rating?.dr4, true],
 ];
-let places = [], sorted = 3, descending = true, redditOpen = false, redditQuery = "", query = "", pricing = "";
+let places = [], sorted = 3, descending = true, openGroups = new Set(), groupQuery = {}, query = "", pricing = "";
 let pageSize = 25;
 let page = 0, view = "";
 const search = document.getElementById("search");
@@ -250,7 +250,7 @@ const selects = ranges.map(([name, column, options]) => {
     input.name = `range-${column}`;
     input.value = value;
     input.checked = value === "";
-    input.onchange = () => { redditOpen = false; render(); };
+    input.onchange = () => { openGroups.clear(); render(); };
     span.textContent = text;
     label.append(input, span);
     chips.append(label);
@@ -288,7 +288,7 @@ filters.forEach(([value, label]) => {
   button.ariaPressed = value === pricing;
   button.onclick = () => {
     pricing = value;
-    redditOpen = false;
+    openGroups.clear();
     for (const other of button.parentNode.children) other.ariaPressed = other === button;
     render();
   };
@@ -306,7 +306,7 @@ const scrollToTop = () => scrollTo({ top: 0, behavior: matchMedia("(prefers-redu
 
 document.getElementById("page-size").onchange = event => {
   pageSize = Number(event.target.value);
-  redditOpen = false;
+  openGroups.clear();
   render();
   // closing the menu returns focus to the select, which would cancel an immediate scroll
   setTimeout(scrollToTop, 50);
@@ -323,7 +323,7 @@ function renderPages(pages) {
     if (target === page) b.ariaCurrent = "page";
     b.onclick = () => {
       page = target;
-      redditOpen = false;
+      openGroups.clear();
       render();
       document.querySelector("#pages [aria-current]").focus({ preventScroll: true });
       scrollToTop();
@@ -346,8 +346,8 @@ reset.onclick = () => {
 
 search.oninput = () => {
   query = search.value.trim().toLowerCase();
-  redditQuery = "";
-  redditOpen = false;
+  Object.keys(groupQuery).forEach(name => delete groupQuery[name]);
+  openGroups.clear();
   render();
 };
 
@@ -359,28 +359,37 @@ function link(p) {
   return a;
 }
 
-// all Reddit entries share one row, listed in an expandable panel
-function groupReddit(data) {
-  const isReddit = p => /^https?:\/\/([^/]+\.)?reddit\.com(\/|$)/i.test(p.url);
-  const children = data.filter(isReddit).sort((a, b) => a.name.localeCompare(b.name));
-  if (children.length < 2) return data;
-  const pick = key => children.find(p => p[key])?.[key];
-  return [...data.filter(p => !isReddit(p)),
-          { name: "Reddit", children, traffic: pick("traffic"), domain_rating: pick("domain_rating") }];
+// sites with several entries on the same host share one row, listed in an expandable panel
+const groupNames = { "reddit.com": "Reddit", "github.com": "GitHub", "twitter.com": "Twitter", "forbes.com": "Forbes",
+                     "hamsterpad.com": "Hamsterpad", "peerlist.io": "Peerlist", "startupranking.com": "Startup Ranking" };
+
+function groupSites(data) {
+  const hosts = new Map();
+  for (const p of data) {
+    const host = (URL.canParse(p.url) ? new URL(p.url).hostname : p.url).replace(/^www\./, "");
+    hosts.set(host, [...(hosts.get(host) ?? []), p]);
+  }
+  return [...hosts].flatMap(([host, entries]) => {
+    if (entries.length < 2) return entries;
+    const children = entries.sort((a, b) => a.name.localeCompare(b.name));
+    const pick = key => children.find(p => p[key])?.[key];
+    return [{ name: groupNames[host] ?? host, children, traffic: pick("traffic"), domain_rating: pick("domain_rating") }];
+  });
 }
 
 function toggle(group) {
   const button = document.createElement("button"), count = document.createElement("span");
   button.type = "button";
   button.className = "toggle";
-  button.ariaExpanded = redditOpen;
+  button.ariaExpanded = openGroups.has(group.name);
+  button.dataset.group = group.name;
   count.className = "badge";
   count.textContent = group.children.length;
   button.append(group.name, count);
   button.onclick = () => {
-    redditOpen = !redditOpen;
+    if (!openGroups.delete(group.name)) openGroups.add(group.name);
     render();
-    document.querySelector(".toggle").focus({ preventScroll: true });
+    document.querySelector(`.toggle[data-group="${CSS.escape(group.name)}"]`).focus({ preventScroll: true });
   };
   return button;
 }
@@ -392,12 +401,12 @@ function panel(group) {
   tr.className = "panel";
   td.colSpan = columns.length;
   input.type = "search";
-  input.placeholder = "Search subreddits…";
-  input.ariaLabel = "Search subreddits";
-  input.value = redditQuery;
+  input.placeholder = `Search ${group.name}…`;
+  input.ariaLabel = `Search ${group.name}`;
+  input.value = groupQuery[group.name] ?? "";
   list.className = "grid";
   empty.className = "empty";
-  empty.textContent = "No subreddit matches your search.";
+  empty.textContent = "Nothing matches your search.";
   const items = group.children.map(p => {
     const li = document.createElement("li"), a = link(p);
     if (a.href) { a.title = p.description ?? ""; a.target = "_blank"; a.rel = "noopener"; }
@@ -406,8 +415,8 @@ function panel(group) {
   });
   list.append(...items);
   input.oninput = () => {
-    redditQuery = input.value;
-    const query = redditQuery.trim().toLowerCase();
+    groupQuery[group.name] = input.value;
+    const query = input.value.trim().toLowerCase();
     items.forEach(li => li.hidden = !li.textContent.toLowerCase().includes(query));
     empty.hidden = items.some(li => !li.hidden);
   };
@@ -454,7 +463,7 @@ function render() {
         td.textContent = v == null ? "—" : v.toLocaleString("en-US");
       }
     });
-    return p.children && redditOpen ? [tr, panel(p)] : [tr];
+    return p.children && openGroups.has(p.name) ? [tr, panel(p)] : [tr];
   }));
   if (!rows.length) {
     const td = document.querySelector("tbody").insertRow().insertCell();
@@ -582,7 +591,7 @@ fetch("https://api.github.com/repos/Linuxmaster14/where-to-launch/commits/main")
 fetch("places.json")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
   .then(data => {
-    places = groupReddit(data);
+    places = groupSites(data);
     renderStats(data);
     render();
   })

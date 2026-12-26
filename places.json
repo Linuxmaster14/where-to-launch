@@ -344,7 +344,12 @@
     "url": "https://getapp.com",
     "description": "A business software comparison directory where vendors can list products.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 86,
+      "dr4": 86
+    }
   },
   {
     "id": "software-advice",
@@ -418,7 +423,12 @@
     "url": "https://goodfirms.co",
     "description": "A directory that accepts business software and service provider listings.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 87,
+      "dr4": 88
+    }
   },
   {
     "id": "stackshare",
@@ -997,6 +1007,11 @@
         "country_code": "IN",
         "rank": 27916
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 83,
+      "dr4": 78
     }
   },
   {
@@ -1181,7 +1196,12 @@
     "url": "https://github.com/sindresorhus/awesome",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 95
+    }
   },
   {
     "id": "builtwith",
@@ -1271,7 +1291,12 @@
     "url": "https://gitlab.com/explore",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 93,
+      "dr4": 91
+    }
   },
   {
     "id": "oss-insight",
@@ -1374,6 +1399,11 @@
         "country_code": "US",
         "rank": 2047
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 88
     }
   },
   {
@@ -2575,7 +2605,12 @@
     "url": "http://hashtagmotiondesign.com/",
     "description": "Community of designers, animators, illustrators, and all types of digital artists",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 30,
+      "dr4": 2
+    }
   },
   {
     "id": "tutorful",
@@ -2673,6 +2708,11 @@
         "country_code": "US",
         "rank": 19198
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 89,
+      "dr4": 83
     }
   },
   {
@@ -2690,6 +2730,11 @@
         "country_code": "US",
         "rank": 70604
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 74,
+      "dr4": 70
     }
   },
   {
@@ -2922,6 +2967,11 @@
         "country_code": "US",
         "rank": 261610
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 79,
+      "dr4": 76
     }
   },
   {
@@ -3005,7 +3055,12 @@
     "url": "https://gophersinvite.herokuapp.com/",
     "description": "Programming language Go",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 6
+    }
   },
   {
     "id": "money-saving-mom",
@@ -3186,6 +3241,11 @@
         "country_code": "US",
         "rank": 597
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 93
     }
   },
   {
@@ -3202,7 +3262,12 @@
     "url": "https://www.healthresource4u.com/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 20,
+      "dr4": 13
+    }
   },
   {
     "id": "ansible-network",
@@ -3849,7 +3914,12 @@
     "url": "https://globalgrasshopper.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 55,
+      "dr4": 41
+    }
   },
   {
     "id": "inc-magazine",
@@ -3934,7 +4004,12 @@
     "url": "http://hashtagfemalefounders.com/",
     "description": "Startups founded by Female Founders",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 37,
+      "dr4": 3.2
+    }
   },
   {
     "id": "getting-smart",
@@ -3942,7 +4017,12 @@
     "url": "https://www.gettingsmart.com/",
     "description": "Contact Page: Submission Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 75,
+      "dr4": 67
+    }
   },
   {
     "id": "tidy-repo",
@@ -4459,7 +4539,12 @@
     "url": "https://hawkstartup.com/submit/",
     "description": "A startup directory with paid, human-reviewed listings: $19 one-time for a permanent page with a dofollow link, live within 24 hours, or $49 to also be featured on the homepage for 14 days.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 26,
+      "dr4": 1.4
+    }
   },
   {
     "id": "ai-services-index",
@@ -4514,7 +4599,12 @@
     "url": "https://goldmarked.com/submit",
     "description": "A software directory with alternatives and comparison pages. Listings are free; the link is nofollow by default and followed once the site's badge is on your website.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 3.1,
+      "dr4": 3.9
+    }
   },
   {
     "id": "tool-index",
@@ -4530,7 +4620,12 @@
     "url": "https://github.com/nowork-studio/awesome-ai-startups",
     "description": "A curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products). Listings are free via pull request.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 95
+    }
   },
   {
     "id": "stepthrough",
@@ -4564,7 +4659,11 @@
     "description": "A directory of MCP servers with quality scores, tool details, and hosted connectors.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 82,
+      "dr4": 71
+    }
   },
   {
     "id": "mcp-so",
@@ -4600,7 +4699,11 @@
     "description": "Anthropic's reviewed directory of connectors for Claude. Submitting needs a paid Claude plan.",
     "submission_pricing": null,
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 87
+    }
   },
   {
     "id": "chatgpt-plugins-directory",
@@ -4609,7 +4712,11 @@
     "description": "OpenAI's reviewed directory of plugins for ChatGPT and Codex.",
     "submission_pricing": null,
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 94,
+      "dr4": 87
+    }
   },
   {
     "id": "grok-build-directory",
@@ -4618,7 +4725,11 @@
     "description": "A community directory of plugins, MCP servers, and rules, formerly Cursor Directory.",
     "submission_pricing": null,
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 69,
+      "dr4": 33
+    }
   },
   {
     "id": "cline-mcp-marketplace",
@@ -4627,7 +4738,11 @@
     "description": "MCP servers that Cline users can install in one click, submitted through a GitHub issue.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 95
+    }
   },
   {
     "id": "awesome-mcp-servers",
@@ -4636,7 +4751,11 @@
     "description": "A curated GitHub list of MCP servers, open to pull requests.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 95
+    }
   },
   {
     "id": "awesome-remote-mcp-servers",
@@ -4645,7 +4764,11 @@
     "description": "A curated GitHub list of hosted MCP servers, open to pull requests.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 95
+    }
   },
   {
     "id": "n8n-creator-portal",
@@ -4654,7 +4777,11 @@
     "description": "Submit workflow templates and community nodes to the n8n automation library.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 2.1
+    }
   },
   {
     "id": "zapier-app-directory",
@@ -4663,7 +4790,11 @@
     "description": "Publish a public integration so Zapier users can connect your product.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 55
+    }
   },
   {
     "id": "make-app-directory",
@@ -4672,7 +4803,11 @@
     "description": "Publish an app for Make automation scenarios after a review by its team.",
     "submission_pricing": null,
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 41
+    }
   },
   {
     "id": "pipedream",
@@ -4681,7 +4816,11 @@
     "description": "An integration platform that accepts new app components through GitHub pull requests.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 95
+    }
   },
   {
     "id": "wordpress-plugin-directory",
@@ -4708,7 +4847,11 @@
     "description": "The official store for Chrome extensions, with a one-time registration fee.",
     "submission_pricing": "paid",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 91
+    }
   },
   {
     "id": "firefox-add-ons",
@@ -4717,7 +4860,11 @@
     "description": "Mozilla's official directory of Firefox extensions and themes.",
     "submission_pricing": null,
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 96,
+      "dr4": 91
+    }
   },
   {
     "id": "microsoft-edge-add-ons",
@@ -4735,7 +4882,11 @@
     "description": "Publish a GitHub Action where developers search for workflow tools.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 90
+    }
   },
   {
     "id": "postman-api-network",
@@ -4753,7 +4904,11 @@
     "description": "An open directory of public APIs with OpenAPI definitions.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 71,
+      "dr4": 47
+    }
   },
   {
     "id": "apis-io",
@@ -4762,7 +4917,11 @@
     "description": "A search engine for APIs, listed through a form or an APIs.json file.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 59,
+      "dr4": 17
+    }
   },
   {
     "id": "public-apis",
@@ -4771,7 +4930,11 @@
     "description": "A curated GitHub list of APIs with free access, open to pull requests.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 97,
+      "dr4": 95
+    }
   },
   {
     "id": "launchigniter",
@@ -4825,7 +4988,11 @@
     "description": "A directory of AI agents with free listings and paid featured spots.",
     "submission_pricing": "free_option",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 29,
+      "dr4": 11
+    }
   },
   {
     "id": "what-are-you-building-ai",

@@ -132,6 +132,11 @@
         "country_code": "US",
         "rank": 494247
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 86,
+      "dr4": 85
     }
   },
   {
@@ -178,7 +183,12 @@
     "url": "https://earlyhunt.com/submit",
     "description": "A directory where makers can submit new digital products for early visibility.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 66,
+      "dr4": 65
+    }
   },
   {
     "id": "launchaf",
@@ -571,7 +581,12 @@
     "url": "https://www.eu-startups.com/directory/",
     "description": "A directory of European startups where founders can submit company listings.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 79,
+      "dr4": 76
+    }
   },
   {
     "id": "betabound",
@@ -631,7 +646,12 @@
     "url": "https://free-for.dev",
     "description": "A curated directory of developer services with free tiers that accepts contributions.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 57,
+      "dr4": 23
+    }
   },
   {
     "id": "console-dev",
@@ -870,7 +890,12 @@
     "url": "https://financesonline.com/add-product",
     "description": "A business software review site that accepts submissions from SaaS and B2B vendors.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 87,
+      "dr4": 82
+    }
   },
   {
     "id": "inc42",
@@ -1125,6 +1150,11 @@
         "country_code": "US",
         "rank": 32801
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 84,
+      "dr4": 80
     }
   },
   {
@@ -1205,7 +1235,12 @@
     "url": "https://fosspost.org",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 52,
+      "dr4": 50
+    }
   },
   {
     "id": "it-s-foss",
@@ -1311,6 +1346,11 @@
         "country_code": "US",
         "rank": 123932
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 74,
+      "dr4": 70
     }
   },
   {
@@ -1336,6 +1376,11 @@
         "country_code": "US",
         "rank": 3944
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 87
     }
   },
   {
@@ -1424,7 +1469,12 @@
     "url": "https://www.facebook.com/groups/603124566455283",
     "description": "Entrepreneurship for the masses is a Facebook group that helps you start your business through advertisements, tips, and helpful insights.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "legit-entrepreneurship-2021",
@@ -1432,7 +1482,12 @@
     "url": "https://www.facebook.com/groups/WorkAtHome2017/",
     "description": "This entrepreneurship group provides a place for entrepreneurs to post about what they do, advertise their business, and create networks.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "american-entrepreneurs-business-networking-in-the-united-states",
@@ -1440,7 +1495,12 @@
     "url": "https://www.facebook.com/groups/1097268903625200/",
     "description": "This entrepreneurship group is ideal for entrepreneurs seeking business partnerships and/or investments. Browse group discussions and get to know how business life is going on in the USA.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "it-msp-entrepreneurs",
@@ -1448,7 +1508,12 @@
     "url": "https://www.facebook.com/groups/itentrepreneurship/",
     "description": "If you are working with SaaS, apps, or any other digital business type, this entrepreneurship group will be an excellent resource for you to network and read the newest trends within IT.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "digital-nomads-entrepreneurs",
@@ -1456,7 +1521,12 @@
     "url": "https://www.facebook.com/groups/cocktailswithjse/",
     "description": "This entrepreneurs group is for digital nomads looking for guidance, resources, and support to enhance their finances,",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-business-owners-australia",
@@ -1464,7 +1534,12 @@
     "url": "https://www.facebook.com/groups/1257990327655627/",
     "description": "Small Business Australia is an entrepreneurship group dedicated to supporting and helping businesses connect, grow, and prosper in the marketplace.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "digital-nomad-entrepreneurs",
@@ -1472,7 +1547,12 @@
     "url": "https://www.facebook.com/groups/digitalnomadentrepreneurs/",
     "description": "This entrepreneurs group was made for digital nomads looking for business opportunities and tips and tools.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs",
@@ -1480,7 +1560,12 @@
     "url": "https://www.facebook.com/groups/entrepreneurA1",
     "description": "The purpose of this group is for entrepreneurs to find support in starting their own product lines.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "darren-brown-s-business-networking-community",
@@ -1488,7 +1573,12 @@
     "url": "https://www.facebook.com/groups/248098146065894",
     "description": "This group gives entrepreneurs a safe place to ask important questions, share new ideas, and make valuable connections. We are very strict on bullying and trash talk. This is an extremely uplifting and encouraging community.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "facebook-blueprint-certification-prep",
@@ -1496,7 +1586,12 @@
     "url": "https://www.facebook.com/groups/1230029890426612",
     "description": "Group’s mission is to help millions of marketers to have a successful digital marketing career by building community and sharing tips, tricks, and hacks.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-business-networking",
@@ -1504,7 +1599,12 @@
     "url": "https://www.facebook.com/groups/117547242139482",
     "description": "The small business networking group was created to help small businesses grow and increase sales by connecting with other company owners and growth marketers.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "tribe-of-unstoppables",
@@ -1512,7 +1612,12 @@
     "url": "https://www.facebook.com/groups/2080754075505322",
     "description": "This group offers an entrepreneurship community for business owners and entrepreneurs that want to build a profitable, scalable business online.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-lets-build-together",
@@ -1520,7 +1625,12 @@
     "url": "https://www.facebook.com/groups/entrepreneursletsbuildtogether",
     "description": "This group is meant for Business Owners, Entrepreneurs, and people wanting to start a business, to post about their business products, programs, and/or services.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-business-owners-united",
@@ -1528,7 +1638,12 @@
     "url": "https://www.facebook.com/groups/sbownersunited",
     "description": "Entrepreneurs with digital and physical products are welcome to join this group.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-of-valuetainment",
@@ -1536,7 +1651,12 @@
     "url": "https://www.facebook.com/groups/242687019576644",
     "description": "If you have been watching the Valuetainment YouTube channel, you must know about this entrepreneurs group as well.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "billionaires-mindset",
@@ -1544,7 +1664,12 @@
     "url": "https://www.facebook.com/groups/137883027053456/",
     "description": "BILLIONAIRES MINDSET is a motivational Facebook group created to support entrepreneurs by encouraging members to spread every quote and/or motivation.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "the-disruptive-entrepreneurs-community",
@@ -1552,7 +1677,12 @@
     "url": "https://www.facebook.com/groups/DisruptiveEntrepreneursCommunity",
     "description": "This is a community for start-up entrepreneurs, scale-up entrepreneurs, business owners & part-time entrepreneurs.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "success-mindset-small-business-owners-start-ups-entrepreneurs",
@@ -1560,7 +1690,12 @@
     "url": "https://www.facebook.com/groups/2115792128697507",
     "description": "Success Mindset is a group especially for business owners, start-ups, and entrepreneurs. This group exists to help you build your business or take it to the next level by creating a successful mindset.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "black-entrepreneurs-worldwide",
@@ -1568,7 +1703,12 @@
     "url": "https://www.facebook.com/groups/BlackEntrepreneurNetwork",
     "description": "Black Entrepreneurs Worldwide is a business networking community and support group for black small business owners and entrepreneurs.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "black-entrepreneurs-united",
@@ -1576,7 +1716,12 @@
     "url": "https://www.facebook.com/groups/2066801190056697/",
     "description": "Black Entrepreneurs United is all about uniting black entrepreneurs. Come in the group and share your business story with other, likeminded people.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "startups-small-business-self-employed-entrepreneurs-investors-fintech",
@@ -1584,7 +1729,12 @@
     "url": "https://www.facebook.com/groups/170655433585219/",
     "description": "This startup community group is meant to promote one’s business, product, and/or service. People are allowed to share their business pages, to gain some more popularity. NB: Only for UK Entrepreneurs.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "investors-venture-capital-angel-investors",
@@ -1592,7 +1742,12 @@
     "url": "https://www.facebook.com/groups/163532644363920/",
     "description": "Want to know how to invest or get investment? This Facebook group connects investors and young startups seeking funds under one group.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "start-your-own-business-project-ideas",
@@ -1600,7 +1755,12 @@
     "url": "https://www.facebook.com/groups/761188573945900",
     "description": "This Facebook entreprener Group is wonderful for tips on how to start your own business and mingle with other entrepreneurs.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-businesses",
@@ -1608,7 +1768,12 @@
     "url": "https://www.facebook.com/groups/smallbuz",
     "description": "Join this entrepreneurs community, as like-minded members can be an excellent support for your journey. You will also be able to advertise your business for FREE.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-capital-business-ideas-post-here",
@@ -1616,7 +1781,12 @@
     "url": "https://www.facebook.com/groups/SmallCapitalBusinessIdeasPostHere",
     "description": "This is a group for sharing business ideas that can help people start their own business with small capital to make entrepreneurs’ lives a little easier.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "uk-small-businesses-owners",
@@ -1624,7 +1794,12 @@
     "url": "https://www.facebook.com/groups/uksmallbusinessowners/",
     "description": "The UK Small Business Owners group is a place to share ideas, useful content and get support from other business owners in the UK.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-business-owners-networking",
@@ -1632,7 +1807,12 @@
     "url": "https://www.facebook.com/groups/217671642075661/",
     "description": "This is a networking group for all small business owners. You can share your product to help promote and grow your venture.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-business-usa",
@@ -1640,7 +1820,12 @@
     "url": "https://www.facebook.com/groups/163608897894154",
     "description": "This is a Facebook entrepreneurship group where you can post any news about your business, get feedback, and advice.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "small-business-ideas",
@@ -1648,7 +1833,12 @@
     "url": "https://www.facebook.com/groups/1503621453039211/",
     "description": "These type of entrepreneur groups are for sharing business ideas and opportunities. Join this group if you want to expand your network.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "business-from-home",
@@ -1656,7 +1846,12 @@
     "url": "https://www.facebook.com/groups/businessfh/",
     "description": "This Facebook entrepreneurship group is an excellent source of information related to working from home and remote jobs.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "socal-business-owners",
@@ -1664,7 +1859,12 @@
     "url": "https://www.facebook.com/groups/socalbusinessowners/",
     "description": "The SoCal Business Owners Facebook entrepreneur groups is for sharing ideas, and gaining helpful suggestions online.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "business-owners-in-usa-canada",
@@ -1672,7 +1872,12 @@
     "url": "https://www.facebook.com/groups/500640940273535/",
     "description": "In this entrepreneurs group, you can post job opportunities, career development events, networking events, and business opportunities.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "start-up-business-help-and-advice-uk",
@@ -1680,7 +1885,12 @@
     "url": "https://www.facebook.com/groups/startupbusinesshelp/",
     "description": "This entrepreneurship group is made as a resource of help and advice for new and recent businesses.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "r-marketing",
@@ -2254,7 +2464,12 @@
     "url": "http://www.forbes.com/technology/",
     "description": "Tech news and insights from Forbes.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 94,
+      "dr4": 93
+    }
   },
   {
     "id": "guardian-technology",
@@ -2313,6 +2528,11 @@
         "country_code": "US",
         "rank": 4775
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 91
     }
   },
   {
@@ -2783,7 +3003,12 @@
     "url": "http://freeappsarcade.com/",
     "description": "Bringing you a new free app every day.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 4.1,
+      "dr4": 0.5
+    }
   },
   {
     "id": "ifanzine",
@@ -2874,7 +3099,12 @@
     "url": "https://www.facebook.com/groups/512513202898373",
     "description": "This group has been created to discuss various entrepreneurial ideas that anyone could start to earn some extra income or even use as a primary source of income.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "the-rising-tide-society",
@@ -2882,7 +3112,12 @@
     "url": "https://www.facebook.com/groups/therisingtidesociety/",
     "description": "The group is dedicated to “educating and empowering creative entrepreneurs to thrive in the spirit of community over competition,” and for members to “engage in healthy, robust conversations about business-related topics.”",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneur",
@@ -2890,7 +3125,12 @@
     "url": "https://www.facebook.com/groups/Entrepreneurstory/",
     "description": "This entrepreneurship group is for those people who “Dare to be different“. The most obvious form of entrepreneurship is that of starting new businesses.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-startup-business-association-of-new-york",
@@ -2898,7 +3138,12 @@
     "url": "https://www.facebook.com/groups/NYCESN/",
     "description": "A place for all who are looking for co-founders, partners, coaches, or core team members for their start-up.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "successful-female-entrepreneurs",
@@ -2906,7 +3151,12 @@
     "url": "https://www.facebook.com/groups/successfulfemaleentrepreneurs/",
     "description": "This is a group for female entrepreneurs looking for a networking entrepreneur community of ambitious women.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "global-entrepreneurs-connect-fellows-international",
@@ -2914,7 +3164,12 @@
     "url": "https://www.facebook.com/groups/rccgent/",
     "description": "This is an entrepreneurs group for promoting your businesses, celebrating the entrepreneurial spirit, and sharing entrepreneur stories.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "global-entrepreneurs",
@@ -2922,7 +3177,12 @@
     "url": "https://www.facebook.com/groups/754292988056788/",
     "description": "Join this entrepreneurs group if you are in need of different tips and/or to advertise your business, service, or product.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "london-entrepreneurs-and-startup-network",
@@ -2930,7 +3190,12 @@
     "url": "https://www.facebook.com/groups/LONSONESN/",
     "description": "This group is for those just starting out in the world of business, as well as those working on business number one-hundred.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-2",
@@ -2938,7 +3203,12 @@
     "url": "https://www.facebook.com/groups/entrepreneursonline/",
     "description": "This entrepreneurs group is a dynamic, global network made of more than just business owners.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-club",
@@ -2946,7 +3216,12 @@
     "url": "https://www.facebook.com/groups/530833123782660/",
     "description": "Facebook group for Entrepreneur",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "women-helping-women-entrepreneurs",
@@ -2954,7 +3229,12 @@
     "url": "https://www.facebook.com/groups/womenbizowners/",
     "description": "Facebook group for Entrepreneur",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "millennial-entrepreneur-community",
@@ -2962,7 +3242,12 @@
     "url": "https://www.facebook.com/groups/7daytrepchallenge/",
     "description": "Facebook group for Entrepreneur",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "millionaire-mindset-entrepreneurs-club",
@@ -2970,7 +3255,12 @@
     "url": "https://www.facebook.com/groups/bizeducator/",
     "description": "Facebook group for Entrepreneurs",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-worldwide",
@@ -2978,7 +3268,12 @@
     "url": "https://www.facebook.com/groups/usahawannetworkmarketing/",
     "description": "Facebook group for Entrepreneurs",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-and-start-ups",
@@ -2986,7 +3281,12 @@
     "url": "https://www.facebook.com/groups/BOESU/",
     "description": "Tekpon is a SaaS marketplace",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "entrepreneurs-only",
@@ -2994,7 +3294,12 @@
     "url": "https://www.facebook.com/groups/entrepreneursonly4u/",
     "description": "Facebook group for Entrpreneurs",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 100,
+      "dr4": 99
+    }
   },
   {
     "id": "investing",
@@ -3028,6 +3333,11 @@
         "country_code": "US",
         "rank": 64198
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 79,
+      "dr4": 73
     }
   },
   {
@@ -3065,7 +3375,12 @@
     "url": "https://ember-community-slackin.herokuapp.com/",
     "description": "Open-source JavaScript web framework, based on the Model–view–viewmodel (MVVM) pattern",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 1.7
+    }
   },
   {
     "id": "motiondesign",
@@ -3282,6 +3597,11 @@
         "country_code": "US",
         "rank": 87250
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 79,
+      "dr4": 77
     }
   },
   {
@@ -3362,7 +3682,12 @@
     "url": "https://gcp-slack.appspot.com/",
     "description": "GCP lets you build and host applications, store and analyze data on Google’s scalable infrastructure",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 13
+    }
   },
   {
     "id": "startup-chat",
@@ -3662,6 +3987,11 @@
         "country_code": "US",
         "rank": 410
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 94,
+      "dr4": 93
     }
   },
   {
@@ -3708,7 +4038,12 @@
     "url": "http://frontenddevelopers.org/",
     "description": "Frontend global scene",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 40,
+      "dr4": 41
+    }
   },
   {
     "id": "mother-earth-living",
@@ -3749,6 +4084,11 @@
         "country_code": "US",
         "rank": 15867
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 21,
+      "dr4": 5
     }
   },
   {
@@ -3936,7 +4276,12 @@
     "url": "https://elearnmag.acm.org/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 37
+    }
   },
   {
     "id": "money-crashers",
@@ -4043,6 +4388,11 @@
         "country_code": "US",
         "rank": 17349
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 90
     }
   },
   {
@@ -4145,7 +4495,12 @@
     "url": "https://www.foodmatters.com/",
     "description": "Contact Page: Contribute",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 72,
+      "dr4": 63
+    }
   },
   {
     "id": "startupbros-blog",
@@ -4635,7 +4990,12 @@
     "url": "https://firebase-community.appspot.com/",
     "description": "Cloud services provider and backend as a service company",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 3.1
+    }
   },
   {
     "id": "inc-magazine",
@@ -4861,6 +5221,11 @@
         "country_code": "ZA",
         "rank": 1084
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 65,
+      "dr4": 64
     }
   },
   {
@@ -4899,7 +5264,12 @@
     "url": "http://foundedx.com/",
     "description": "Global community of startup founders",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 33,
+      "dr4": 0.4
+    }
   },
   {
     "id": "fox-nomad",
@@ -4907,7 +5277,12 @@
     "url": "https://foxnomad.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 51,
+      "dr4": 46
+    }
   },
   {
     "id": "the-planet-d",
@@ -5100,7 +5475,12 @@
     "url": "https://georgepapatheodorou.com/submit-guest-post/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 30,
+      "dr4": 45
+    }
   },
   {
     "id": "women-in-technology",
@@ -5209,6 +5589,11 @@
         "country_code": "US",
         "rank": 292236
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 76,
+      "dr4": 73
     }
   },
   {
@@ -5249,7 +5634,12 @@
     "url": "https://www.findstack.com/products/add/new",
     "description": "A B2B software directory where buyers compare SaaS and AI tools by reviews, pricing and features. Makers can submit a free listing, which is reviewed before it goes live.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 77,
+      "dr4": 75
+    }
   },
   {
     "id": "codetrendy",
@@ -5315,7 +5705,12 @@
     "url": "https://finderlaunch.com/submit",
     "description": "A launch platform and directory for new startup products with upvotes, comments and a weekly leaderboard. Free launches go live 65 or more days after submitting, with a dofollow link and no badge needed; a $4.99 one-time Premium launch can go live on any day.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 9,
+      "dr4": 0
+    }
   },
   {
     "id": "ai-agency-search",

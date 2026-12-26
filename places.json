@@ -140,7 +140,12 @@
     "url": "https://auraplusplus.com",
     "description": "A launch directory for startups, software, and digital products.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 74,
+      "dr4": 74
+    }
   },
   {
     "id": "earlyhunt",
@@ -252,7 +257,12 @@
     "url": "https://alternativeto.net",
     "description": "A crowdsourced software directory where contributors can add apps and suggest alternatives.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 83,
+      "dr4": 80
+    }
   },
   {
     "id": "saashub",
@@ -551,7 +561,12 @@
     "url": "https://apilist.fun",
     "description": "A directory that accepts submissions for public APIs.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 37,
+      "dr4": 18
+    }
   },
   {
     "id": "rapidapi-hub",
@@ -584,7 +599,12 @@
     "url": "https://awesome-selfhosted.net/",
     "description": "A directory of self-hostable open-source software that accepts project submissions.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 56,
+      "dr4": 38
+    }
   },
   {
     "id": "libhunt",
@@ -1812,6 +1832,11 @@
         "country_code": "US",
         "rank": 34410
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 78,
+      "dr4": 70
     }
   },
   {
@@ -2045,7 +2070,12 @@
     "url": "http://appshopper.com/",
     "description": "latest iPhone, iPad, Mac app updates, price changes, & reviews.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 64,
+      "dr4": 42
+    }
   },
   {
     "id": "maclife",
@@ -2061,7 +2091,12 @@
     "url": "http://www.appbite.com/",
     "description": "Latest in iPad, iPod, iPhone apps, Apple News, Developer profiles.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 22,
+      "dr4": 12
+    }
   },
   {
     "id": "razorianfly",
@@ -2077,7 +2112,12 @@
     "url": "http://applenapps.com/",
     "description": "offers most current, critical, concise & consistent app reviews.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 42,
+      "dr4": 37
+    }
   },
   {
     "id": "148-apps",
@@ -2085,7 +2125,12 @@
     "url": "http://www.148apps.com/",
     "description": "offers news, recommendations, & reviews on iOS application.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 71,
+      "dr4": 72
+    }
   },
   {
     "id": "apple-insider",
@@ -2102,6 +2147,11 @@
         "country_code": "US",
         "rank": 15680
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 84,
+      "dr4": 87
     }
   },
   {
@@ -2193,7 +2243,12 @@
     "url": "http://www.askyourandroid.com/",
     "description": "In-Depth Android App Reviews.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 16,
+      "dr4": 8
+    }
   },
   {
     "id": "android-apps-review",
@@ -2201,7 +2256,12 @@
     "url": "http://www.androidappsreview.com/",
     "description": "Best Android Apps Reviews.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 26,
+      "dr4": 28
+    }
   },
   {
     "id": "android-rundown",
@@ -2209,7 +2269,12 @@
     "url": "http://www.androidrundown.com/",
     "description": "Giving you the rundown on Android games and apps.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 38,
+      "dr4": 26
+    }
   },
   {
     "id": "androidpit",
@@ -2217,7 +2282,12 @@
     "url": "https://www.androidpit.com/",
     "description": "Source for Android smartphone news, reviews, apps, tips + tricks.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 71,
+      "dr4": 70
+    }
   },
   {
     "id": "android-police",
@@ -2234,6 +2304,11 @@
         "country_code": "US",
         "rank": 6670
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 83,
+      "dr4": 79
     }
   },
   {
@@ -2268,6 +2343,11 @@
         "country_code": "US",
         "rank": 6069
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 86,
+      "dr4": 84
     }
   },
   {
@@ -2284,7 +2364,12 @@
     "url": "http://www.appsandhats.com/",
     "description": "Quirky iPhone app review show.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 14,
+      "dr4": 0
+    }
   },
   {
     "id": "pocket-full-of-apps",
@@ -2577,7 +2662,12 @@
     "url": "https://www.angularattack.com/slack",
     "description": "Angular Hackathon community",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 27,
+      "dr4": 0
+    }
   },
   {
     "id": "emberjs",
@@ -2775,7 +2865,12 @@
     "url": "https://aframevr-slack.herokuapp.com/",
     "description": "Open-source framework for creating WebVR experiences with HTML",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 13
+    }
   },
   {
     "id": "elephant-journal",
@@ -2830,7 +2925,12 @@
     "url": "http://android-united.community/",
     "description": "Community of professional Android developers",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 16,
+      "dr4": 6
+    }
   },
   {
     "id": "monax-library",
@@ -2968,6 +3068,11 @@
         "country_code": "US",
         "rank": 642
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 77
     }
   },
   {
@@ -3296,7 +3401,12 @@
     "url": "http://www.ansiblenetwork.org/",
     "description": "Cross-company SMB communications based on Slack",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 0.5,
+      "dr4": 0
+    }
   },
   {
     "id": "cosmobc",
@@ -3436,6 +3546,11 @@
         "country_code": "US",
         "rank": 397250
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 69,
+      "dr4": 66
     }
   },
   {
@@ -3696,7 +3811,12 @@
     "url": "https://androidchat.co/",
     "description": "Place for conversation between developers, idealists, entrepreneurs or geeks",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 7,
+      "dr4": 0
+    }
   },
   {
     "id": "oilprice",
@@ -3860,7 +3980,12 @@
     "url": "http://www.artisans.digital/",
     "description": "Place where pixel artists, code poets, copywriting wordsmiths and masters of the digital arts can escape the confines of solitude and aid in each others enlightenment",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 2.5,
+      "dr4": 0
+    }
   },
   {
     "id": "data-discourse",
@@ -3893,6 +4018,11 @@
         "country_code": "US",
         "rank": 13216
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 83,
+      "dr4": 80
     }
   },
   {
@@ -4007,7 +4137,12 @@
     "url": "http://amateurpreneur-invite.herokuapp.com/",
     "description": "Small and medium business and businessmen",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 3.4
+    }
   },
   {
     "id": "firebase",
@@ -4619,7 +4754,12 @@
     "url": "https://aiservicesindex.com/submit",
     "description": "A categorized directory of AI tools and services. Listings are free and reviewed by hand; a badge on your homepage is required, and listings get a dofollow link.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 34,
+      "dr4": 8
+    }
   },
   {
     "id": "sectools-dev",
@@ -4643,7 +4783,12 @@
     "url": "https://aiagencysearch.com/submit",
     "description": "A directory of AI agencies and consultancies, searchable by service, city and industry. Only for companies that sell AI services; a basic listing is free with no badge needed, and paid plans add a followed link and higher placement.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 26,
+      "dr4": 12
+    }
   },
   {
     "id": "goldmarked",

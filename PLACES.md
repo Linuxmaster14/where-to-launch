@@ -1,6 +1,6 @@
 # All launch and promotion sites
 
-All 398 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
+All 388 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
 Domain Rating by [Ahrefs](https://ahrefs.com/).
@@ -66,17 +66,9 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Crunchbase](https://crunchbase.com) | — | — | 91 | 90 |
 | [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | 91 | 89 |
 | [DEV Community](https://dev.to/t/showdev) | — | — | 91 | 87 |
-| [A-Frame](https://aframevr-slack.herokuapp.com/) | — | — | 91 | 13 |
-| [Amateurpreneur](http://amateurpreneur-invite.herokuapp.com/) | — | — | 91 | 3.4 |
-| [EmberJS](https://ember-community-slackin.herokuapp.com/) | — | — | 91 | 1.7 |
-| [Data Discourse](https://datadiscourse.herokuapp.com/) | — | — | 91 | 1.2 |
-| [Dataparis](http://datageeks.herokuapp.com/) | — | — | 91 | 0 |
-| [Django Developers](http://django-developers.herokuapp.com/) | — | — | 91 | 0 |
 | [Engadget](http://www.engadget.com/) | 11,706 | 6,600,000 | 90 | 87 |
 | [Codeberg](https://codeberg.org) | 26,204 | 2,200,000 | 90 | 85 |
 | [Arizona State University](https://www.asu.edu/) | 2,711 | 15,200,000 | 90 | 77 |
-| [Google Cloud Platform Community](https://gcp-slack.appspot.com/) | — | — | 90 | 13 |
-| [Firebase](https://firebase-community.appspot.com/) | — | — | 90 | 3.1 |
 | [Content Marketing Institute](https://contentmarketinginstitute.com/blog/blog-guidelines/) | 559,946 | 67,200 | 89 | 85 |
 | [FinancesOnline](https://financesonline.com/add-product) | — | — | 87 | 82 |
 | [BuiltWith](https://builtwith.com) | 39,983 | 1,400,000 | 87 | 81 |
@@ -105,6 +97,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Peerlist](https://peerlist.io/scroll) | — | — | 78 | 73 |
 | [Creately](https://creately.com) | — | 908,900 | 78 | 71 |
 | [AngelList](https://www.angellist.com/) | 108,999 | 390,700 | 78 | 70 |
+| [Findstack](https://www.findstack.com/products/add/new) | — | — | 77 | 75 |
 | [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | 77 | 74 |
 | [BetaList](https://betalist.com) | 146,676 | 274,200 | 77 | 72 |
 | [Foundr](https://foundr.com) | 390,774 | 94,900 | 76 | 73 |
@@ -127,7 +120,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [BetaBound](https://www.centercode.com/betabound) | — | — | 67 | 58 |
 | [EarlyHunt](https://earlyhunt.com/submit) | — | — | 66 | 65 |
 | [Edreams](https://www.edreams.com/) | 20,133 | 2,200,000 | 65 | 64 |
-| [App shopper](http://appshopper.com/) | — | — | 64 | 42 |
+| [CodeTrendy](https://codetrendy.com/) | — | — | 65 | 60 |
 | [B2B Stack](https://b2bstack.com.br) | — | — | 62 | 63 |
 | [Console.dev](https://console.dev) | 2,076,329 | — | 62 | 36 |
 | [Craft Gossip](https://craftgossip.com) | 141,663 | 394,700 | 60 | 40 |
@@ -140,31 +133,24 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Fox nomad](https://foxnomad.com/) | — | — | 51 | 46 |
 | [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | 48 | 36 |
 | [CreativeTribes](http://creativetribes.co/) | — | — | 45 | 36 |
-| [Apple n Apps](http://applenapps.com/) | — | — | 42 | 37 |
-| [Blissfully Domestic](http://blissfullydomestic.com/) | — | — | 42 | 25 |
 | [Frontend Developers](http://frontenddevelopers.org/) | — | — | 40 | 41 |
 | [Bizglide](https://bizglide.in/write-for-us.php) | — | — | 39 | 45 |
-| [Android Rundown](http://www.androidrundown.com/) | — | — | 38 | 26 |
 | [API List](https://apilist.fun) | — | — | 37 | 18 |
 | [Crazy About Starup](http://crazyaboutstartups.com/) | — | — | 35 | 27 |
+| [AI Services Index](https://aiservicesindex.com/submit) | — | — | 34 | 8 |
 | [CosmoBC](https://cosmobc.com/) | — | — | 33 | 0.9 |
-| [Founded X](http://foundedx.com/) | — | — | 33 | 0.4 |
-| [George Papatheodorou Blog](https://georgepapatheodorou.com/submit-guest-post/) | — | — | 30 | 45 |
 | [Beezzly](https://beezzly.com) | — | — | 27 | 19 |
-| [AngularAttack](https://www.angularattack.com/slack) | — | — | 27 | 0 |
 | [deasilex.com](https://deasilex.com) | — | — | 26 | 32 |
-| [Android Apps Review](http://www.androidappsreview.com/) | — | — | 26 | 28 |
+| [AI Agency Search](https://aiagencysearch.com/submit) | — | — | 26 | 12 |
 | [Digital Gpoint](https://www.digitalgpoint.com/submit-your-post-with-us/) | — | — | 26 | 0 |
 | [Appbite](http://www.appbite.com/) | — | — | 22 | 12 |
-| [Edutopia](https://edutopia.com) | 58,483 | 1,200,000 | 21 | 5 |
+| [Edutopia](https://www.edutopia.org/) | 58,483 | 1,200,000 | 21 | 5 |
 | [Ask Your Android:](http://www.askyourandroid.com/) | — | — | 16 | 8 |
 | [Android United](http://android-united.community/) | — | — | 16 | 6 |
-| [Apps and Hats](http://www.appsandhats.com/) | — | — | 14 | 0 |
 | [Dev Resources](https://devresources.info) | — | — | 11 | 0.8 |
 | [DevSuite](https://devsuite.com) | — | — | 10 | 2.9 |
+| [FinderLaunch](https://finderlaunch.com/submit) | — | — | 9 | 0 |
 | [Android Chat](https://androidchat.co/) | — | — | 7 | 0 |
-| [Free Apps Arcade](http://freeappsarcade.com/) | — | — | 4.1 | 0.5 |
-| [CollabHub](http://collabhub.techjobs.me/) | — | — | 2.6 | 0 |
 | [Digital Artisans](http://www.artisans.digital/) | — | — | 2.5 | 0 |
 | [Ansible Network](http://www.ansiblenetwork.org/) | — | — | 0.5 | 0 |
 | [CuteHR](https://cutehr.com) | — | — | 0.1 | 0 |
@@ -191,7 +177,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Getresponse](https://getresponse.com) | 23,704 | 2,200,000 | — | — |
 | [The Register UK](http://www.theregister.co.uk/) | 26,669 | 2,800,000 | — | — |
 | [Mind Body Green](https://www.mindbodygreen.com/) | 27,732 | 2,500,000 | — | — |
-| [Mamamia](https://mamamia.com) | 33,836 | 2,100,000 | — | — |
+| [Mamamia](https://www.mamamia.com.au/) | 33,836 | 2,100,000 | — | — |
 | [StackSocial](https://www.stackcommerce.com/advertise) | 42,543 | 1,200,000 | — | — |
 | [Mercola](https://www.mercola.com/) | 44,535 | 1,400,000 | — | — |
 | [Macworld](http://www.macworld.co.uk/) | 48,960 | 1,600,000 | — | — |
@@ -204,7 +190,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Go Abroad](https://goabroad.com) | 137,059 | 358,700 | — | — |
 | [Money Saving Mom](https://moneysavingmom.com/) | 143,395 | 338,300 | — | — |
 | [LibHunt](https://libhunt.com) | 168,074 | 247,000 | — | — |
-| [Tutorful](https://tutorful.com) | 169,304 | 237,400 | — | — |
+| [Tutorful](https://www.tutorful.co.uk/) | 169,304 | 237,400 | — | — |
 | [iphone Life](http://www.iphonelife.com/) | 170,871 | 329,100 | — | — |
 | [The Pie News](https://thepienews.com/) | 228,384 | 225,800 | — | — |
 | [Redmondpie](http://www.redmondpie.com/) | 252,726 | 200,400 | — | — |
@@ -213,7 +199,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Mac Stories](http://www.macstories.net/) | 301,240 | 166,800 | — | — |
 | [Kevin MD](https://www.kevinmd.com/) | 339,789 | 132,100 | — | — |
 | [Wise Bread](https://wisebread.com) | 345,192 | 134,700 | — | — |
-| [Social Media Examiner](https://www.socialmediaexaminer.com/writers/) | 373,605 | 112,000 | — | — |
+| [Social Media Examiner](https://www.socialmediaexaminer.com/) | 373,605 | 112,000 | — | — |
 | [OSS Insight](https://ossinsight.io) | 385,620 | 97,200 | — | — |
 | [TinyLaunch](https://www.tinylaunch.com/) | 423,785 | 89,500 | — | — |
 | [Mactrast](http://www.mactrast.com/) | 452,560 | 70,600 | — | — |
@@ -232,30 +218,39 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Outbrain](https://www.outbrain.com/) | — | 145,900,000 | — | — |
 | [Mailjet](https://www.mailjet.com/contributor-guidelines/) | — | 658,300 | — | — |
 | [KillerStartups](https://killerstartups.com/how-to-submit/) | — | 255 | — | — |
-| [Android App Makers](https://www.hamsterpad.com/chat/androidappmakers) | — | — | — | — |
-| [AngularBeers](http://slackin.angularbeers.org/) | — | — | — | — |
-| [AWS](https://www.hamsterpad.com/chat/reinvent2015) | — | — | — | — |
+| [AI Agents Info](https://www.aiagentsinfo.com/submit) | — | — | — | — |
+| [APIs.guru](https://apis.guru/add-api/) | — | — | — | — |
+| [APIs.io](https://apis.io/add/) | — | — | — | — |
+| [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) | — | — | — | — |
+| [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | — | — | — | — |
+| [Awesome Remote MCP Servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | — | — | — | — |
 | [BabelJS](https://slack.babeljs.io/) | — | — | — | — |
 | [BoroJS](http://slack.borojs.com/) | — | — | — | — |
 | [Build In Public](https://twitter.com/i/communities/1495042358068477955) | — | — | — | — |
+| [ChatGPT Plugins Directory](https://developers.openai.com/apps-sdk/deploy/submission) | — | — | — | — |
+| [Chrome Web Store](https://developer.chrome.com/docs/webstore/register) | — | — | — | — |
+| [Claude Connectors Directory](https://claude.com/docs/connectors/building/submission) | — | — | — | — |
+| [Cline MCP Marketplace](https://github.com/cline/mcp-marketplace) | — | — | — | — |
 | [Cloud Foundry](https://slack.cloudfoundry.org/) | — | — | — | — |
 | [Cloud Native Computing Foundation](https://slack.cncf.io/) | — | — | — | — |
-| [EdgeJS](https://webtask.it.auth0.com/api/run/tjanczuk/edgejs-slack-invite) | — | — | — | — |
 | [FemaleFounders](http://hashtagfemalefounders.com/) | — | — | — | — |
+| [Firefox Add-ons](https://addons.mozilla.org/developers/) | — | — | — | — |
 | [GetApp](https://getapp.com) | — | — | — | — |
 | [Getting Smart](https://www.gettingsmart.com/) | — | — | — | — |
 | [GitHub Awesome Lists](https://github.com/sindresorhus/awesome) | — | — | — | — |
+| [GitHub Marketplace](https://docs.github.com/en/actions/how-tos/create-and-publish-actions/publish-in-github-marketplace) | — | — | — | — |
 | [GitLab Explore](https://gitlab.com/explore) | — | — | — | — |
+| [Glama](https://glama.ai/mcp/servers) | — | — | — | — |
 | [Global Grass Hopper](https://globalgrasshopper.com/) | — | — | — | — |
+| [Goldmarked](https://goldmarked.com/submit) | — | — | — | — |
 | [GoodFirms](https://goodfirms.co) | — | — | — | — |
 | [Gophers](https://gophersinvite.herokuapp.com/) | — | — | — | — |
+| [Grok Build Directory](https://grok-build.directory/plugins/new) | — | — | — | — |
 | [Guardian Technology](http://www.theguardian.com/uk/technology) | — | — | — | — |
 | [HackClub](https://slack.hackclub.com/) | — | — | — | — |
 | [Hardware Theory](https://notiontheory.typeform.com/to/ulowZV) | — | — | — | — |
-| [HashtagAndroid](http://www.hashtagandroid.net/) | — | — | — | — |
+| [Hawk Startup](https://hawkstartup.com/submit/) | — | — | — | — |
 | [Health Resource 4u](https://www.healthresource4u.com/) | — | — | — | — |
-| [Hostel Bookers](https://hostelbookers.com) | — | — | — | — |
-| [iamwire](http://www.iamwire.com/) | — | — | — | — |
 | [ifanzine](http://ifanzine.com/) | — | — | — | — |
 | [imore](http://www.imore.com/) | — | — | — | — |
 | [Income Diary](https://www.incomediary.com/) | — | — | — | — |
@@ -265,64 +260,61 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Infed.org](https://infed.org) | — | — | — | — |
 | [Inspiration Feed](https://inspirationfeed.com/) | — | — | — | — |
 | [iOS Developers HQ](https://ios-developers.io/) | — | — | — | — |
-| [iosstack-friends](https://iosstack-friends.signup.team/) | — | — | — | — |
 | [iTechCode](https://itechcode.com) | — | — | — | — |
 | [Keyanalyzer](https://www.keyanalyzer.com/submit-guest-posts/) | — | — | — | — |
-| [Killer App Review](http://www.killerappreview.com/) | — | — | — | — |
 | [kumu. io](https://kumu.io/) | — | — | — | — |
-| [Launch](https://launch.chat/) | — | — | — | — |
 | [LaunchAF](https://launchaf.com) | — | — | — | — |
-| [Launched!](https://launched.io) | — | — | — | — |
+| [LaunchIgniter](https://launchigniter.com/submit) | — | — | — | — |
 | [Launching Next](https://www.launchingnext.com/) | — | — | — | — |
 | [Launchit](https://launchit.site) | — | — | — | — |
 | [LaunchRanked](https://launchranked.com) | — | — | — | — |
 | [Life in lofi](http://lifeinlofi.com/) | — | — | — | — |
 | [Lifehacks](https://lifehacks.com) | — | — | — | — |
 | [LinuxLinks](https://linuxlinks.com) | — | — | — | — |
-| [Machine Learning Group](https://machine-learning-group.herokuapp.com/) | — | — | — | — |
+| [LobeHub MCP Marketplace](https://lobehub.com/mcp) | — | — | — | — |
 | [Maclife](http://www.maclife.com/) | — | — | — | — |
+| [Make App Directory](https://developers.make.com/custom-apps-documentation/app-review) | — | — | — | — |
 | [Making Different](https://www.makingdifferent.com/) | — | — | — | — |
+| [MCP Market](https://mcpmarket.com/submit) | — | — | — | — |
+| [MCP.so](https://mcp.so/submit) | — | — | — | — |
+| [MediaProNet](https://mediapronet.com/) | — | — | — | — |
 | [Menuism](https://www.menuism.com/) | — | — | — | — |
-| [Metalsmith](https://metalsmith-slack.herokuapp.com/) | — | — | — | — |
-| [Meteor Chef](http://slack.themeteorchef.com/) | — | — | — | — |
 | [MicroLaunch](https://microlaunch.net) | — | — | — | — |
-| [Microsoft Azure](https://www.hamsterpad.com/chat/azured) | — | — | — | — |
 | [Microsoft Dev Chat](http://msdev.chat/) | — | — | — | — |
-| [MindTheProduct](http://slack.mindtheproduct.com/) | — | — | — | — |
-| [Monax Library](https://monax.io/2016/08/08/the-marmot-den-open-for-business/) | — | — | — | — |
+| [Microsoft Edge Add-ons](https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account) | — | — | — | — |
 | [Money Mini Blog](https://moneyminiblog.com/) | — | — | — | — |
-| [Mookychick](https://mookychick.com) | — | — | — | — |
 | [Mother Earth Living](https://www.motherearthliving.com/) | — | — | — | — |
 | [MotionDesign](http://hashtagmotiondesign.com/) | — | — | — | — |
+| [n8n Creator Portal](https://creators.n8n.io/) | — | — | — | — |
 | [NachoNacho](https://nachonacho.com/seller) | — | — | — | — |
 | [Netted](https://www.netted.net/) | — | — | — | — |
 | [New-Startups](http://www.new-startups.com/) | — | — | — | — |
+| [NewLaunch](https://newlaunch.app/submit) | — | — | — | — |
 | [NextBigWhat](https://submit.nextbigwhat.com/) | — | — | — | — |
 | [Nocode](https://twitter.com/i/communities/1471364264388669440) | — | — | — | — |
-| [Node.js](http://nodeslackers.io/) | — | — | — | — |
 | [Northcutt](https://northcutt.com/guest-editorial-policies/) | — | — | — | — |
+| [Official MCP Registry](https://modelcontextprotocol.io/registry/quickstart) | — | — | — | — |
 | [One Green Planet](https://www.onegreenplanet.org/) | — | — | — | — |
 | [Open Hub](https://openhub.net) | — | — | — | — |
 | [Open Launch](https://open-launch.com) | — | — | — | — |
-| [Open Minded Innovations](http://join.openmindedinnovations.com/) | — | — | — | — |
 | [Open Source Software Directory](https://opensourcesoftwaredirectory.com) | — | — | — | — |
-| [Open Swift](http://slack.swiftx.io/) | — | — | — | — |
 | [OpenAlternative](https://openalternative.co) | — | — | — | — |
-| [OpenContrail](http://slack.opencontrail.org/) | — | — | — | — |
 | [Pando Daily](https://pando.com/) | — | — | — | — |
+| [Penguin Startup](https://penguinstartup.com/submit) | — | — | — | — |
 | [Pick The Brain](https://www.pickthebrain.com/blog/) | — | — | — | — |
+| [Pipedream](https://github.com/PipedreamHQ/pipedream) | — | — | — | — |
 | [PitchWall](https://pitchwall.co/) | — | — | — | — |
 | [Platform.sh](https://platform.sh) | — | — | — | — |
 | [Pocket full of Apps](http://pocketfullofapps.com/) | — | — | — | — |
 | [Pole Position Marketing](https://www.polepositionmarketing.com/emp/write-for-us/) | — | — | — | — |
+| [Postman API Network](https://www.postman.com/explore) | — | — | — | — |
 | [PouchDB](http://slack.pouchdb.com/) | — | — | — | — |
+| [PoweredByAI](https://poweredbyai.app/submit-tool) | — | — | — | — |
 | [Product Hunt Slack Community](http://www.phglobal.co/) | — | — | — | — |
 | [Product Manager HQ](https://www.productmanagerhq.com/join-the-community/) | — | — | — | — |
 | [Product School](https://www.productschool.com/slack-community/) | — | — | — | — |
-| [Python Developers](https://pythondevelopers.herokuapp.com/) | — | — | — | — |
-| [Razorianfly](http://razorianfly.com/) | — | — | — | — |
-| [ReactJS](https://slack.reactjsnews.com/) | — | — | — | — |
-| [Reindex](http://slack.reindex.io/) | — | — | — | — |
+| [Public APIs](https://github.com/public-apis/public-apis) | — | — | — | — |
+| [RankCert](https://rankcert.com/) | — | — | — | — |
 | [Remote Tools](https://remote.tools/) | — | — | — | — |
 | [SaaS Comunity](http://saasalliance.com/) | — | — | — | — |
 | [SaaS Cubes](https://saascubes.com) | — | — | — | — |
@@ -333,17 +325,18 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [SaaSworthy](https://saasworthy.com) | — | — | — | — |
 | [Scotch.io](https://scotch.io) | — | — | — | — |
 | [Search Engine People](https://www.searchenginepeople.com/blog) | — | — | — | — |
+| [SecTools.dev](https://sectools.dev/submit) | — | — | — | — |
 | [Sheswanderful](https://sheswanderful.com/) | — | — | — | — |
 | [Shilpa Ahuja](https://shilpaahuja.com/) | — | — | — | — |
+| [Shopify App Store](https://shopify.dev/docs/apps/launch/distribution) | — | — | — | — |
 | [Shout Me Loud](https://www.shoutmeloud.com/) | — | — | — | — |
 | [Sidehunt](https://sidehunt.io/) | — | — | — | — |
 | [SideProjectors](https://sideprojectors.com) | — | — | — | — |
 | [SignUpFirst](https://www.startupranking.com/signupfirst) | — | — | — | — |
 | [Silicon Prairie Tech](http://siliconprairietech.com/invite) | — | — | — | — |
+| [SitePatent](https://sitepatent.com/submit) | — | — | — | — |
 | [Slant](https://slant.co) | — | — | — | — |
 | [Slate Technology](http://www.slate.com/) | — | — | — | — |
-| [Smaillbiz](http://hashtagsmallbiz.com/) | — | — | — | — |
-| [SmallBizClub](https://smallbizclub.com) | — | — | — | — |
 | [Smol Launch](https://smollaunch.com) | — | — | — | — |
 | [Socket.io](https://socket.io) | — | — | — | — |
 | [Software Advice](https://softwareadvice.com) | — | — | — | — |
@@ -351,7 +344,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Spec Network](https://spec.fm/) | — | — | — | — |
 | [Springwise](https://springwise.com/submit-an-innovation/) | — | — | — | — |
 | [StackShare](https://stackshare.io) | — | — | — | — |
-| [Stamplay](https://slackinvites.stamplayapp.com/) | — | — | — | — |
 | [Startup Buffer](https://startupbuffer.com) | — | — | — | — |
 | [Startup Chat](http://startupfoundation.co/chat/) | — | — | — | — |
 | [Startup Community](https://twitter.com/i/communities/1471580197908586507) | — | — | — | — |
@@ -363,45 +355,43 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [StartupBros Blog](https://startupbros.com) | — | — | — | — |
 | [startupresources.io](https://startupresources.io/) | — | — | — | — |
 | [Startups.fyi](https://startups.fyi) | — | — | — | — |
-| [StartupWizz](http://www.startupwizz.com/submit-a-startup/) | — | — | — | — |
+| [Stepthrough](https://ynteractive.com/content/ai-tools/submit) | — | — | — | — |
 | [Stompstart](https://stompstart.com/) | — | — | — | — |
 | [SuperLaunch](https://superlaunch.io) | — | — | — | — |
-| [Support Driven](https://supportdriven.com/support-driven-chat/) | — | — | — | — |
-| [Swift-lang](http://swift-lang.schwa.io/) | — | — | — | — |
+| [Support Driven](https://www.supportdriven.com/) | — | — | — | — |
 | [Teach.com](https://teach.com) | — | — | — | — |
 | [Techli:](http://techli.com/) | — | — | — | — |
 | [TechLila](https://techlila.com) | — | — | — | — |
 | [TechMaster](https://techmasters.chat/) | — | — | — | — |
 | [Techmod](https://techmod.com) | — | — | — | — |
-| [Telescope](http://slack.telescopeapp.org/) | — | — | — | — |
-| [The Foodellers](https://thefoodellers.com/en/) | — | — | — | — |
-| [The Master Cleanse](https://themastercleanse.com/) | — | — | — | — |
+| [That AI Collection](https://thataicollection.com/submit) | — | — | — | — |
+| [The Foodellers](https://thefoodellers.com/) | — | — | — | — |
 | [The SITS Girls](https://www.thesitsgirls.com/submit-blog-post-get-featured/) | — | — | — | — |
 | [The Tech Block](http://thetechblock.com/) | — | — | — | — |
 | [ThemeCircle](https://themecircle.com) | — | — | — | — |
+| [There's An AI For That](https://theresanaiforthat.com/launch/) | — | — | — | — |
 | [Tidy Repo](https://tidyrepo.com/) | — | — | — | — |
+| [TiorAI](https://tiorai.com/submit/) | — | — | — | — |
 | [Todays Mama](https://todaysmama.com) | — | — | — | — |
-| [ToolFinder](https://toolfinder.wiki) | — | — | — | — |
-| [ToolsForCreators](https://toolsforcreators.com) | — | — | — | — |
-| [Touch Arcade.com](http://toucharcade.com/) | — | — | — | — |
+| [Tool Index](https://toolindex.net/submit) | — | — | — | — |
+| [TopAI.tools](https://topai.tools/submit) | — | — | — | — |
 | [Touch my Apps](http://www.touchmyapps.com/) | — | — | — | — |
-| [Trello Community on Slack](http://info.trello.com/community/) | — | — | — | — |
 | [Tricky Enough](https://www.trickyenough.com/write-for-us/) | — | — | — | — |
 | [TrustRadius](https://www.trustradius.com/) | — | — | — | — |
 | [tvOS](http://tvos-developers.github.io/) | — | — | — | — |
 | [UNDER CONSTRUCTION PAGE](https://underconstructionpage.com/) | — | — | — | — |
 | [Uno Directory](https://uno.directory) | — | — | — | — |
-| [UpLabs](http://www.uplabs.com/chat) | — | — | — | — |
 | [Venture Village](http://venturevillage.eu/) | — | — | — | — |
 | [VentureBeat Profiles](https://www.vbprofiles.com/) | — | — | — | — |
 | [VueJS](https://vueslack.com/) | — | — | — | — |
 | [WebCurate](https://webcurate.co) | — | — | — | — |
 | [Well-being secrets](https://www.well-beingsecrets.com/) | — | — | — | — |
+| [WhatAreYouBuilding.AI](https://whatareyoubuilding.ai/submit) | — | — | — | — |
 | [WhrMarketing](https://www.whrmarketing.com/write-for-us/) | — | — | — | — |
 | [Women in Technology](http://witchat.github.io/) | — | — | — | — |
+| [WordPress Plugin Directory](https://wordpress.org/plugins/developers/add/) | — | — | — | — |
 | [Working Mother](https://workingmother.com) | — | — | — | — |
 | [WP Newsify](https://wpnewsify.com/) | — | — | — | — |
 | [WP Sauce](https://wpsauce.com/) | — | — | — | — |
-| [WВC](http://wdc-slack-inviter.mybluemix.net/) | — | — | — | — |
+| [Zapier App Directory](https://docs.zapier.com/platform/publish/public-integration) | — | — | — | — |
 | [zeit.co](https://zeit.chat/) | — | — | — | — |
-| [Zewo](http://slack.zewo.io/) | — | — | — | — |

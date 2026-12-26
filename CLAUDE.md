@@ -1,7 +1,8 @@
 # CLAUDE.md
 
 A list of places to launch a startup. `places.json` is the data, `index.html` is the site
-(one file, no build). README.md defines the data format; follow it.
+(one file, no build). README.md defines the data format and
+CONTRIBUTING.md the steps; follow both.
 
 ## Adding or updating a place
 - Change only `places.json`. One object per place, 2-space indent.
@@ -21,6 +22,7 @@ A list of places to launch a startup. `places.json` is the data, `index.html` is
 - A 403, 429, timeout or 5xx does not mean dead. Check in a browser or try another day.
 
 ## Before a pull request
-- `places.json` is valid JSON, with no repeated `id` or `url`.
+- `python3 scripts/validate.py` passes.
+- Never edit `PLACES.md` by hand. `python3 scripts/build_places.py` builds it.
 - Open the site locally and check that the list loads.
 - One topic per pull request, with a `feat:`, `fix:` or `docs:` title. Never push to `main`.

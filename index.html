@@ -128,6 +128,15 @@
     #page-size option:checked { font-weight: 600; }
   }
   #page-info { font-size: .8125rem; color: var(--muted-foreground); }
+  .desc { margin: .125rem 0 0; max-width: min(22rem, 45vw); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: .8125rem; line-height: 1.4; color: var(--muted-foreground); }
+  /* both labels share one grid cell, so the button keeps the width of the longer one */
+  #share { margin-left: auto; display: inline-grid; justify-items: center; height: 2.25rem; padding: 0 .875rem; font: inherit; font-weight: 500;
+           align-items: center; color: var(--background); background: var(--foreground); border: 0; border-radius: calc(var(--radius) - 2px); cursor: pointer; }
+  #share:hover { opacity: .9; }
+  #share span { grid-area: 1 / 1; display: inline-flex; align-items: center; gap: .5rem; white-space: nowrap; }
+  #share svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  #share .done, #share.copied .idle { visibility: hidden; }
+  #share.copied .done { visibility: visible; }
   footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); text-align: center; }
   .repo { display: inline-block; text-decoration: none; margin-top: .75rem; padding: .5rem 1rem; border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
   a.repo:hover { background: var(--muted); text-decoration: none; }
@@ -143,6 +152,10 @@
 <header>
   <h1>Where to Launch</h1>
   <span class="badge" id="status" role="status">Loading…</span>
+  <button type="button" id="share" aria-live="polite">
+    <span class="idle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Share your search</span>
+    <span class="done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Link copied</span>
+  </button>
 </header>
 <p>Places to launch and promote your startup. Click a column heading to sort; click it again to reverse.</p>
 <div class="toolbar">
@@ -404,9 +417,10 @@ function render() {
   });
   // a new sort, search or filter starts again at the first page
   const state = JSON.stringify([sorted, descending, query, pricing, selects.map(select => select.value), pageSize]);
-  if (state !== view) page = 0;
+  if (view && state !== view) page = 0;
   view = state;
   const pages = Math.ceil(rows.length / pageSize);
+  page = Math.max(0, Math.min(page, pages - 1));
   document.querySelector(".pager").hidden = rows.length <= 25;
   document.getElementById("pages").hidden = pages < 2;
   document.getElementById("page-info").textContent =
@@ -419,6 +433,12 @@ function render() {
       const td = tr.insertCell(), v = value(p);
       if (i === 0) {
         td.append(p.children ? toggle(p) : link(p));
+        if (p.description) {
+          const description = document.createElement("p");
+          description.className = "desc";
+          description.textContent = description.title = p.description;
+          td.append(description);
+        }
       } else {
         td.textContent = v == null ? "—" : v.toLocaleString("en-US");
       }
@@ -435,6 +455,7 @@ function render() {
     document.getElementById("status").textContent =
       query || filtering() ? `${countSites(rows)} of ${countSites(places)} sites` : `${countSites(places)} sites`;
   reset.disabled = !filtering();
+  if (places.length) saveUrl();
   const active = selects.filter(select => select.value).length, badge = document.querySelector("#advanced .badge");
   badge.textContent = active;
   badge.hidden = !active;
@@ -454,6 +475,66 @@ columns.forEach(([label, , startDescending], i) => {
   th.append(button);
   document.querySelector("thead tr").append(th);
 });
+
+// URL names of the sortable columns and of the four range filters, in order
+const sortKeys = ["name", "rank", "visits", "dr3", "dr4"];
+const rangeKeys = ["max_rank", "min_visits", "min_dr3", "min_dr4"];
+
+function saveUrl() {
+  const params = new URLSearchParams();
+  const set = (key, value, fallback = "") => String(value) !== String(fallback) && params.set(key, value);
+  set("q", search.value.trim());
+  set("pricing", pricing);
+  selects.forEach((select, i) => set(rangeKeys[i], select.value));
+  set("sort", sortKeys[sorted], "dr3");
+  set("order", descending ? "desc" : "asc", columns[sorted][2] ? "desc" : "asc");
+  set("page", page + 1, 1);
+  set("per_page", pageSize, 25);
+  const text = params.toString();
+  history.replaceState(null, "", text ? `?${text}` : location.pathname);
+}
+
+// anything unrecognised in a shared link is ignored
+function loadUrl() {
+  const params = new URLSearchParams(location.search);
+  search.value = params.get("q") ?? "";
+  query = search.value.trim().toLowerCase();
+  const wanted = filters.findIndex(([value]) => value === params.get("pricing"));
+  if (wanted > 0) {
+    pricing = filters[wanted][0];
+    [...document.getElementById("pricing").children].forEach((button, i) => button.ariaPressed = i === wanted);
+  }
+  selects.forEach((select, i) => {
+    const value = params.get(rangeKeys[i]);
+    if (ranges[i][2].some(([, option]) => String(option) === value)) select.value = value;
+  });
+  if (selects.some(select => select.value)) advanced.click();
+  const column = sortKeys.indexOf(params.get("sort"));
+  if (column >= 0) sorted = column;
+  const order = params.get("order");
+  descending = order === "asc" || order === "desc" ? order === "desc" : columns[sorted][2];
+  page = Math.max(0, (parseInt(params.get("page"), 10) || 1) - 1);
+  if (["50", "100"].includes(params.get("per_page"))) {
+    pageSize = Number(params.get("per_page"));
+    document.getElementById("page-size").value = params.get("per_page");
+  }
+}
+
+loadUrl();
+
+// the address bar already holds the current search, so sharing it is enough
+const share = document.getElementById("share");
+let shareTimer;
+share.onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(location.href);
+    share.classList.add("copied");
+    clearTimeout(shareTimer);
+    shareTimer = setTimeout(() => share.classList.remove("copied"), 2000);
+  } catch {
+    prompt("Copy this link:", location.href);
+  }
+};
 
 fetch("places.json")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))

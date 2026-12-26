@@ -287,7 +287,12 @@
     "url": "https://pitchwall.co/",
     "description": "A directory where makers can submit AI products for discovery.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 79,
+      "dr4": 59
+    }
   },
   {
     "id": "launching-next",
@@ -324,7 +329,12 @@
     "url": "https://open-launch.com",
     "description": "A product launch platform for makers to present their projects.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 71,
+      "dr4": 69
+    }
   },
   {
     "id": "alternativeto",
@@ -809,7 +819,12 @@
     "url": "https://openalternative.co",
     "description": "A directory where makers can submit open-source alternatives to proprietary software.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 62,
+      "dr4": 43
+    }
   },
   {
     "id": "open-hub",
@@ -817,7 +832,12 @@
     "url": "https://openhub.net",
     "description": "A directory where contributors can add public open-source projects and connect their code repositories.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 78,
+      "dr4": 71
+    }
   },
   {
     "id": "linuxlinks",
@@ -1326,7 +1346,12 @@
     "url": "https://opensourcesoftwaredirectory.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 22,
+      "dr4": 2.8
+    }
   },
   {
     "id": "codeberg",
@@ -1378,6 +1403,11 @@
         "country_code": "US",
         "rank": 388792
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 69,
+      "dr4": 46
     }
   },
   {
@@ -1395,6 +1425,11 @@
         "country_code": "VN",
         "rank": 43682
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 70,
+      "dr4": 36
     }
   },
   {
@@ -1517,7 +1552,12 @@
     "url": "https://pando.com/",
     "description": "Speaking truth to the new power.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 74,
+      "dr4": 67
+    }
   },
   {
     "id": "readwrite",
@@ -1534,6 +1574,11 @@
         "country_code": "US",
         "rank": 579787
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 85,
+      "dr4": 76
     }
   },
   {
@@ -2219,7 +2264,12 @@
     "url": "http://www.new-startups.com/",
     "description": "Showcasing the brightest new startup ideas.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 29,
+      "dr4": 5
+    }
   },
   {
     "id": "venturebeat-profiles",
@@ -2456,6 +2506,11 @@
         "country_code": "US",
         "rank": 139919
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 71,
+      "dr4": 58
     }
   },
   {
@@ -2572,7 +2627,12 @@
     "url": "http://pocketfullofapps.com/",
     "description": "iOS news, reviews, giveaways, and more in your Pocket.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 29,
+      "dr4": 22
+    }
   },
   {
     "id": "ifanzine",
@@ -3161,7 +3221,12 @@
     "url": "https://platform.sh",
     "description": "Continuous deployment cloud hosting",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 76,
+      "dr4": 76
+    }
   },
   {
     "id": "pouchdb",
@@ -3250,7 +3315,12 @@
     "url": "https://northcutt.com/guest-editorial-policies/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 51,
+      "dr4": 36
+    }
   },
   {
     "id": "forbes",
@@ -3704,7 +3774,12 @@
     "url": "https://www.polepositionmarketing.com/emp/write-for-us/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 62,
+      "dr4": 73
+    }
   },
   {
     "id": "scotch-io",
@@ -3747,6 +3822,11 @@
       "monthly_visits": 145900000,
       "global_rank": null,
       "country_rank": null
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 88,
+      "dr4": 83
     }
   },
   {
@@ -3859,6 +3939,11 @@
         "country_code": "US",
         "rank": 3368
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 81,
+      "dr4": 75
     }
   },
   {
@@ -3889,7 +3974,12 @@
     "url": "https://www.pickthebrain.com/blog/",
     "description": "Contact Page: Write for us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 70,
+      "dr4": 50
+    }
   },
   {
     "id": "the-university-of-texas",
@@ -3976,6 +4066,11 @@
         "country_code": "US",
         "rank": 850
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 93,
+      "dr4": 92
     }
   },
   {
@@ -4097,7 +4192,12 @@
     "url": "https://notiontheory.typeform.com/to/ulowZV",
     "description": "Discuss the latest in IoT, robotics, 3D printing, and everything else hardware",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 93,
+      "dr4": 0
+    }
   },
   {
     "id": "inspiration-feed",
@@ -4126,7 +4226,12 @@
     "url": "https://www.onegreenplanet.org/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 78,
+      "dr4": 75
+    }
   },
   {
     "id": "global-grass-hopper",
@@ -4307,7 +4412,12 @@
     "url": "https://www.productmanagerhq.com/join-the-community/",
     "description": "Chat, and learn from the world’s largest Slack product community with people around the world",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 50,
+      "dr4": 37
+    }
   },
   {
     "id": "tvos",
@@ -4388,7 +4498,12 @@
     "url": "https://www.productschool.com/slack-community/",
     "description": "Product Management courses in San Francisco, Silicon Valley, and New York",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 75,
+      "dr4": 70
+    }
   },
   {
     "id": "fox-nomad",
@@ -4557,7 +4672,12 @@
     "url": "http://www.phglobal.co/",
     "description": "Official ProductHunt community on Slack",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 6,
+      "dr4": 0
+    }
   },
   {
     "id": "digital-gpoint",
@@ -4649,6 +4769,11 @@
         "country_code": "US",
         "rank": 366598
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 81,
+      "dr4": 74
     }
   },
   {
@@ -4759,7 +4884,12 @@
     "url": "https://newlaunch.app/submit",
     "description": "A daily launch platform where makers launch products and the community upvotes them. A new board starts every day at midnight UTC.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 2.7,
+      "dr4": 0
+    }
   },
   {
     "id": "findstack",
@@ -4793,7 +4923,12 @@
     "url": "https://rankcert.com/",
     "description": "A weekly launch board for indie makers and SaaS founders. Up to 20 free launches go live each week with a permanent product page; a paid Premium launch goes live the same day.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 44,
+      "dr4": 39
+    }
   },
   {
     "id": "penguin-startup",
@@ -4801,7 +4936,12 @@
     "url": "https://penguinstartup.com/submit",
     "description": "A startup directory with daily launches. Listings are free and reviewed by hand; the form needs a small badge on your homepage, and every listed startup gets a dofollow link.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 39,
+      "dr4": 20
+    }
   },
   {
     "id": "hawk-startup",
@@ -5185,7 +5325,11 @@
     "description": "A public network where companies share API collections and documentation.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 86
+    }
   },
   {
     "id": "apis-guru",
@@ -5273,7 +5417,11 @@
     "description": "A directory of AI tools with free and paid listings.",
     "submission_pricing": "free_option",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 46,
+      "dr4": 23
+    }
   },
   {
     "id": "ai-agents-info",

@@ -1,8 +1,10 @@
 # Where to Launch
 
+**Live site:** [linuxmaster14.github.io/where-to-launch](https://linuxmaster14.github.io/where-to-launch/) (sortable list)
+
 A curated JSON directory of places to launch and promote your startup, with traffic estimates and Domain Rating where available.
 
-The dataset lives in [places.json](places.json). Browse the [full directory](PLACES.md) for all launch and promotion sites. Or [sort the list online](https://linuxmaster14.github.io/where-to-launch/).
+The dataset lives in [places.json](places.json). Browse the [full directory](PLACES.md) for all launch and promotion sites.
 
 ## Recommended sites
 

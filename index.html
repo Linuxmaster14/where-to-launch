@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where to Launch</title>
+<style>
+  /* shadcn/ui neutral theme tokens */
+  :root {
+    color-scheme: light dark;
+    --background: light-dark(#fff, #0a0a0a);
+    --foreground: light-dark(#0a0a0a, #fafafa);
+    --card: light-dark(#fff, #171717);
+    --muted: light-dark(#f5f5f5, #262626);
+    --muted-foreground: light-dark(#737373, #a1a1a1);
+    --border: light-dark(#e5e5e5, #2e2e2e);
+    --ring: light-dark(#a1a1a1, #737373);
+    --radius: .625rem;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--foreground);
+         font: 14px/1.5 Geist, Inter, ui-sans-serif, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 960px; margin: 0 auto; padding: 3rem 1rem 4.5rem; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+  h1 { margin: 0; font-size: 1.875rem; font-weight: 600; letter-spacing: -.025em; }
+  .badge { background: var(--muted); border-radius: 999px; padding: .125rem .625rem; font-size: .75rem; font-weight: 500; }
+  p { margin: .5rem 0 0; color: var(--muted-foreground); }
+  a { color: var(--foreground); font-weight: 500; text-underline-offset: 4px; }
+  td a { text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .card { margin: 1.5rem 0 .75rem; border: 1px solid var(--border); border-radius: var(--radius);
+          background: var(--card); overflow-x: auto; box-shadow: 0 1px 2px #0000000d; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { height: 2.75rem; padding: .5rem .75rem; text-align: right; white-space: nowrap;
+           font-variant-numeric: tabular-nums; }
+  th { border-bottom: 1px solid var(--border); }
+  tbody tr + tr { border-top: 1px solid var(--border); }
+  tbody tr:hover { background: color-mix(in srgb, var(--muted) 50%, transparent); }
+  th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 12rem; }
+  th button { display: inline-flex; align-items: center; gap: .375rem; height: 2rem; padding: 0 .5rem; margin: 0 -.5rem;
+              font: inherit; font-weight: 500; color: var(--muted-foreground); background: none; border: 0;
+              border-radius: calc(var(--radius) - 4px); cursor: pointer; }
+  th button:hover { background: var(--muted); color: var(--foreground); }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+  th button::after { content: "↕"; opacity: .4; }
+  th[aria-sort] button { color: var(--foreground); }
+  th[aria-sort=ascending] button::after { content: "↑"; opacity: 1; }
+  th[aria-sort=descending] button::after { content: "↓"; opacity: 1; }
+  footer p { font-size: .8125rem; }
+  #theme { position: fixed; left: 1rem; bottom: 1rem; width: 2.25rem; height: 2.25rem; font: 1rem/1 system-ui;
+           color: var(--foreground); background: var(--card); border: 1px solid var(--border);
+           border-radius: calc(var(--radius) - 2px); box-shadow: 0 1px 2px #0000000d; cursor: pointer; }
+  #theme:hover { background: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Where to Launch</h1>
+  <span class="badge" id="status" role="status">Loading…</span>
+</header>
+<p>Places to launch and promote your startup. Click a column heading to sort; click it again to reverse.</p>
+<div class="card">
+<table>
+  <thead><tr></tr></thead>
+  <tbody></tbody>
+</table>
+</div>
+<footer>
+  <p>A dash indicates an unavailable figure. Domain Rating by <a href="https://ahrefs.com/">Ahrefs</a>.</p>
+  <p><a href="https://github.com/Linuxmaster14/where-to-launch">View the repository on GitHub</a></p>
+</footer>
+</main>
+<button id="theme" type="button"></button>
+<script>
+const root = document.documentElement, themeButton = document.getElementById("theme");
+const prefersDark = matchMedia("(prefers-color-scheme: dark)");
+// follows the system until the visitor picks a theme
+let theme = null;
+try { theme = localStorage.getItem("theme"); } catch {}
+function applyTheme() {
+  const dark = theme ? theme === "dark" : prefersDark.matches;
+  root.style.colorScheme = dark ? "dark" : "light";
+  themeButton.textContent = dark ? "☀" : "☾";
+  themeButton.ariaLabel = themeButton.title = `Switch to ${dark ? "light" : "dark"} theme`;
+}
+themeButton.onclick = () => {
+  theme = root.style.colorScheme === "dark" ? "light" : "dark";
+  try { localStorage.setItem("theme", theme); } catch {}
+  applyTheme();
+};
+prefersDark.onchange = applyTheme;
+applyTheme();
+
+// [label, value, first click is descending]
+const columns = [
+  ["Site", p => p.name, false],
+  ["Global rank", p => p.traffic?.global_rank, false],
+  ["Monthly visits", p => p.traffic?.monthly_visits, true],
+  ["DR3", p => p.domain_rating?.dr3, true],
+  ["DR4", p => p.domain_rating?.dr4, true],
+];
+let places = [], sorted = 3, descending = true;
+
+function render() {
+  const get = columns[sorted][1];
+  const rows = [...places].sort((a, b) => {
+    const x = get(a), y = get(b);
+    // missing values stay last in both directions
+    if (x == null || y == null) return (x == null) - (y == null) || a.name.localeCompare(b.name);
+    const order = typeof x === "string" ? x.localeCompare(y) : x - y;
+    return (descending ? -order : order) || a.name.localeCompare(b.name);
+  });
+  document.querySelector("tbody").replaceChildren(...rows.map(p => {
+    const tr = document.createElement("tr");
+    columns.forEach(([, value], i) => {
+      const td = tr.insertCell(), v = value(p);
+      if (i === 0 && /^https?:\/\//i.test(p.url)) {
+        const a = document.createElement("a");
+        a.href = p.url;
+        a.textContent = v;
+        td.append(a);
+      } else {
+        td.textContent = v == null ? "—" : v.toLocaleString("en-US");
+      }
+    });
+    return tr;
+  }));
+  document.querySelectorAll("th").forEach((th, i) =>
+    i === sorted ? th.setAttribute("aria-sort", descending ? "descending" : "ascending")
+                 : th.removeAttribute("aria-sort"));
+}
+
+columns.forEach(([label, , startDescending], i) => {
+  const th = document.createElement("th"), button = document.createElement("button");
+  button.textContent = label;
+  button.onclick = () => {
+    descending = i === sorted ? !descending : startDescending;
+    sorted = i;
+    render();
+  };
+  th.append(button);
+  document.querySelector("thead tr").append(th);
+});
+
+fetch("places.json")
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(data => {
+    places = data;
+    document.getElementById("status").textContent = `${data.length} sites`;
+    render();
+  })
+  .catch(() => document.getElementById("status").textContent =
+    "Could not load places.json. Serve this folder over HTTP instead of opening the file directly.");
+</script>
+</body>
+</html>

@@ -5444,5 +5444,18 @@
     "submission_pricing": "free",
     "traffic": null,
     "domain_rating": null
+  },
+  {
+    "id": "bestaffiliateprograms-cc",
+    "name": "BestAffiliatePrograms.cc",
+    "url": "https://bestaffiliateprograms.cc/list-your-program",
+    "description": "A directory of affiliate programs that lists products with a public affiliate program.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 8,
+      "dr4": 0.3
+    }
   }
 ]

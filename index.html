@@ -88,10 +88,13 @@
   .panel td { text-align: left; white-space: normal; padding: .75rem; }
   .panel input { width: 100%; max-width: 18rem; height: 2.25rem; padding: 0 .75rem; font: inherit; color: inherit;
                  background: var(--background); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem;
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); gap: .5rem;
           margin: .75rem 0 0; padding: 2px; list-style: none; }
-  .grid a { display: flex; justify-content: space-between; gap: .5rem; padding: .5rem .75rem; overflow-wrap: anywhere;
+  .grid li { min-width: 0; }
+  .grid a { display: flex; justify-content: space-between; gap: .5rem; padding: .5rem .75rem;
             background: var(--card); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
+  /* one line per link; a longer name ends in an ellipsis and shows in full on hover */
+  .grid a span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
   .grid a::after { content: "↗"; color: var(--muted-foreground); }
   .grid a:hover { background: var(--muted); border-color: var(--ring); text-decoration: none; }
   .empty { margin: .75rem 0 0; }
@@ -423,7 +426,14 @@ function panel(group) {
   empty.textContent = "Nothing matches your search.";
   const items = group.children.map(p => {
     const li = document.createElement("li"), a = link(p);
-    if (a.href) { a.title = p.description ?? ""; a.target = "_blank"; a.rel = "noopener"; }
+    if (a.href) {
+      const name = document.createElement("span");
+      name.textContent = p.name;
+      a.replaceChildren(name);
+      a.title = [p.name, p.description].filter(Boolean).join(" — ");
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
     li.append(a);
     return li;
   });

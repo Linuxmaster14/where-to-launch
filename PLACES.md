@@ -7,6 +7,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 
 | Site | Global rank | Estimated monthly visits | DR3 | DR4 |
 | --- | ---: | ---: | ---: | ---: |
+| [Gophers Community](https://docs.google.com/forms/d/e/1FAIpQLScNsNXbz2SCLH5hVNoZS0C70nPAXv730SW9F3K1g6iVvlcUTg/viewform?fbzx=4754263898376949596#start=invite) | — | — | 100 | 95 |
 | [/r/thesidehustle/](https://www.reddit.com/r/thesidehustle) | — | — | 95 | 94 |
 | [r/AccountingDepartment](https://www.reddit.com/r/AccountingDepartment) | — | — | 95 | 94 |
 | [r/advancedentrepreneur](https://www.reddit.com/r/advancedentrepreneur) | — | — | 95 | 94 |
@@ -58,13 +59,21 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Clutch](https://clutch.co) | 27,597 | 2,300,000 | 91 | 91 |
 | [Capterra](https://capterra.com) | — | — | 91 | 91 |
 | [G2](https://www.g2.com/) | — | — | 91 | 91 |
+| [Crunchbase](https://crunchbase.com) | — | — | 91 | 90 |
 | [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | 91 | 89 |
+| [DEV Community](https://dev.to/t/showdev) | — | — | 91 | 87 |
 | [A-Frame](https://aframevr-slack.herokuapp.com/) | — | — | 91 | 13 |
 | [Amateurpreneur](http://amateurpreneur-invite.herokuapp.com/) | — | — | 91 | 3.4 |
+| [Data Discourse](https://datadiscourse.herokuapp.com/) | — | — | 91 | 1.2 |
+| [Dataparis](http://datageeks.herokuapp.com/) | — | — | 91 | 0 |
+| [Django Developers](http://django-developers.herokuapp.com/) | — | — | 91 | 0 |
 | [Codeberg](https://codeberg.org) | 26,204 | 2,200,000 | 90 | 85 |
 | [Arizona State University](https://www.asu.edu/) | 2,711 | 15,200,000 | 90 | 77 |
+| [Content Marketing Institute](https://contentmarketinginstitute.com/blog/blog-guidelines/) | 559,946 | 67,200 | 89 | 85 |
 | [BuiltWith](https://builtwith.com) | 39,983 | 1,400,000 | 87 | 81 |
 | [Android Authority](http://androidauthority.com/) | 14,120 | 5,800,000 | 86 | 84 |
+| [Creative bloq](https://www.creativebloq.com/) | 42,893 | 1,800,000 | 86 | 81 |
+| [CoSchedule](https://coschedule.com/blog/write-for-us) | 222,478 | 163,100 | 85 | 82 |
 | [Apple Insider](http://appleinsider.com/) | 38,322 | 1,900,000 | 84 | 87 |
 | [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | 84 | 78 |
 | [Benchmark](https://www.benchmarkemail.com/) | — | 242,500 | 83 | 88 |
@@ -75,43 +84,63 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | 83 | 11 |
 | [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | 82 | 78 |
 | [Indie Hackers](https://www.indiehackers.com/products) | — | — | 82 | 76 |
+| [Daily News](https://dailynews.com) | 87,009 | 772,400 | 81 | 76 |
 | [Biggerpockets](https://biggerpockets.com) | 69,368 | 672,200 | 80 | 80 |
 | [PeerPush](https://peerpush.com) | — | — | 80 | 78 |
 | [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | 78 | 73 |
 | [Peerlist](https://peerlist.io/scroll) | — | — | 78 | 73 |
+| [Creately](https://creately.com) | — | 908,900 | 78 | 71 |
 | [AngelList](https://www.angellist.com/) | 108,999 | 390,700 | 78 | 70 |
 | [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | 77 | 74 |
 | [BetaList](https://betalist.com) | 146,676 | 274,200 | 77 | 72 |
 | [B2Bmarketing](https://www.b2bmarketing.net/en-gb/get-involved) | — | — | 76 | 71 |
 | [Cafemom](https://cafemom.com) | 72,432 | 790,800 | 76 | 70 |
+| [Crozdesk](https://crozdesk.com) | — | — | 75 | 75 |
 | [Aura++](https://auraplusplus.com) | — | — | 74 | 74 |
+| [Data Quest](https://www.dataquest.io/chat) | — | — | 74 | 60 |
 | [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | 73 | 66 |
 | [DevHunt](https://devhunt.org) | 370,668 | 106,900 | 72 | 68 |
 | [Boarding Area](https://boardingarea.com/) | 105,603 | 618,400 | 72 | 51 |
 | [148 Apps](http://www.148apps.com/) | — | — | 71 | 72 |
 | [Androidpit](https://www.androidpit.com/) | — | — | 71 | 70 |
 | [Addicted 2 Success](https://addicted2success.com/) | 513,581 | 76,100 | 69 | 66 |
+| [Disney Food Blog](https://www.disneyfoodblog.com/) | 59,662 | 1,000,000 | 69 | 58 |
+| [Designer News](https://designernews.co/submit) | — | — | 69 | 53 |
 | [The Blog Herald](https://www.blogherald.com/contact-us/) | — | — | 68 | 73 |
 | [BetaBound](https://www.centercode.com/betabound) | — | — | 67 | 58 |
 | [App shopper](http://appshopper.com/) | — | — | 64 | 42 |
 | [B2B Stack](https://b2bstack.com.br) | — | — | 62 | 63 |
+| [Console.dev](https://console.dev) | 2,076,329 | — | 62 | 36 |
+| [Craft Gossip](https://craftgossip.com) | 141,663 | 394,700 | 60 | 40 |
+| [Direct2App](https://www.direct2app.com/) | — | — | 57 | 42 |
 | [Awesome Self-Hosted](https://awesome-selfhosted.net/) | — | — | 56 | 38 |
+| [ConfettiSaaS](https://confettisaas.com) | — | — | 55 | 50 |
+| [Craftbits](https://craftbits.com) | — | — | 54 | 44 |
 | [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | 48 | 36 |
+| [CreativeTribes](http://creativetribes.co/) | — | — | 45 | 36 |
 | [Apple n Apps](http://applenapps.com/) | — | — | 42 | 37 |
 | [Blissfully Domestic](http://blissfullydomestic.com/) | — | — | 42 | 25 |
 | [Bizglide](https://bizglide.in/write-for-us.php) | — | — | 39 | 45 |
 | [Android Rundown](http://www.androidrundown.com/) | — | — | 38 | 26 |
 | [API List](https://apilist.fun) | — | — | 37 | 18 |
+| [Crazy About Starup](http://crazyaboutstartups.com/) | — | — | 35 | 27 |
+| [CosmoBC](https://cosmobc.com/) | — | — | 33 | 0.9 |
 | [Beezzly](https://beezzly.com) | — | — | 27 | 19 |
 | [AngularAttack](https://www.angularattack.com/slack) | — | — | 27 | 0 |
+| [deasilex.com](https://deasilex.com) | — | — | 26 | 32 |
 | [Android Apps Review](http://www.androidappsreview.com/) | — | — | 26 | 28 |
+| [Digital Gpoint](https://www.digitalgpoint.com/submit-your-post-with-us/) | — | — | 26 | 0 |
 | [Appbite](http://www.appbite.com/) | — | — | 22 | 12 |
 | [Ask Your Android:](http://www.askyourandroid.com/) | — | — | 16 | 8 |
 | [Android United](http://android-united.community/) | — | — | 16 | 6 |
 | [Apps and Hats](http://www.appsandhats.com/) | — | — | 14 | 0 |
+| [Dev Resources](https://devresources.info) | — | — | 11 | 0.8 |
+| [DevSuite](https://devsuite.com) | — | — | 10 | 2.9 |
 | [Android Chat](https://androidchat.co/) | — | — | 7 | 0 |
+| [CollabHub](http://collabhub.techjobs.me/) | — | — | 2.6 | 0 |
 | [Digital Artisans](http://www.artisans.digital/) | — | — | 2.5 | 0 |
 | [Ansible Network](http://www.ansiblenetwork.org/) | — | — | 0.5 | 0 |
+| [CuteHR](https://cutehr.com) | — | — | 0.1 | 0 |
 | [Investing](https://investing.com) | 446 | 124,500,000 | — | — |
 | [HubSpot](https://hubspot.com) | 562 | 44,100,000 | — | — |
 | [Trustpilot](https://trustpilot.com) | 634 | 81,100,000 | — | — |
@@ -142,29 +171,24 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Mamamia](https://mamamia.com) | 33,836 | 2,100,000 | — | — |
 | [StackSocial](https://www.stackcommerce.com/advertise) | 42,543 | 1,200,000 | — | — |
 | [F6S](https://f6s.com) | 42,681 | 1,100,000 | — | — |
-| [Creative bloq](https://www.creativebloq.com/) | 42,893 | 1,800,000 | — | — |
 | [Mercola](https://www.mercola.com/) | 44,535 | 1,400,000 | — | — |
 | [Entrepreneur](https://entrepreneur.com) | 44,841 | 1,600,000 | — | — |
 | [Macworld](http://www.macworld.co.uk/) | 48,960 | 1,600,000 | — | — |
 | [Edutopia](https://edutopia.com) | 58,483 | 1,200,000 | — | — |
-| [Disney Food Blog](https://www.disneyfoodblog.com/) | 59,662 | 1,000,000 | — | — |
 | [VentureBeat](https://venturebeat.com) | 74,011 | 921,300 | — | — |
 | [It's FOSS](https://itsfoss.com) | 82,930 | 758,800 | — | — |
-| [Daily News](https://dailynews.com) | 87,009 | 772,400 | — | — |
 | [Futurepedia](https://futurepedia.io) | 97,322 | 527,700 | — | — |
 | [Tech in Asia](https://www.techinasia.com/) | 100,903 | 475,400 | — | — |
 | [Hashnode](https://hashnode.com) | 108,534 | 344,900 | — | — |
 | [T Nation.](https://www.t-nation.com/) | 117,473 | 394,400 | — | — |
 | [Saveur](https://www.saveur.com/) | 120,830 | 439,000 | — | — |
 | [Go Abroad](https://goabroad.com) | 137,059 | 358,700 | — | — |
-| [Craft Gossip](https://craftgossip.com) | 141,663 | 394,700 | — | — |
 | [Money Saving Mom](https://moneysavingmom.com/) | 143,395 | 338,300 | — | — |
 | [Elephant Journal](https://www.elephantjournal.com/) | 152,761 | 346,900 | — | — |
 | [LibHunt](https://libhunt.com) | 168,074 | 247,000 | — | — |
 | [Tutorful](https://tutorful.com) | 169,304 | 237,400 | — | — |
 | [iphone Life](http://www.iphonelife.com/) | 170,871 | 329,100 | — | — |
 | [Fooddive](https://www.fooddive.com/) | 204,581 | 268,700 | — | — |
-| [CoSchedule](https://coschedule.com/blog/write-for-us) | 222,478 | 163,100 | — | — |
 | [The Pie News](https://thepienews.com/) | 228,384 | 225,800 | — | — |
 | [Redmondpie](http://www.redmondpie.com/) | 252,726 | 200,400 | — | — |
 | [Hongkiat](https://hongkiat.com) | 285,035 | 160,800 | — | — |
@@ -181,7 +205,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [PragProg](https://pragprog.com) | 476,952 | 71,400 | — | — |
 | [MarketingProfs](https://www.marketingprofs.com/) | 500,777 | 72,100 | — | — |
 | [Techwalls](https://techwalls.com) | 507,952 | 79,700 | — | — |
-| [Content Marketing Institute](https://contentmarketinginstitute.com/blog/blog-guidelines/) | 559,946 | 67,200 | — | — |
 | [Money Crashers](https://www.moneycrashers.com/) | 577,809 | 69,700 | — | — |
 | [Stacker News](https://stacker.news) | 861,996 | 37,300 | — | — |
 | [Readwrite](https://readwrite.com) | 897,275 | 38,100 | — | — |
@@ -189,11 +212,9 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Superb Crew](http://www.superbcrew.com/) | 960,607 | 32,400 | — | — |
 | [The Planet D](https://theplanetd.com/) | 1,012,868 | 29,000 | — | — |
 | [StartupNation](https://startupnation.com) | 1,617,728 | 15,300 | — | — |
-| [Console.dev](https://console.dev) | 2,076,329 | — | — | — |
 | [Startupbeat](http://startupbeat.com/) | 2,973,631 | 5,400 | — | — |
 | [Modern Mom](https://modernmom.com) | 4,138,760 | 3,100 | — | — |
 | [Outbrain](https://www.outbrain.com/) | — | 145,900,000 | — | — |
-| [Creately](https://creately.com) | — | 908,900 | — | — |
 | [Mailjet](https://www.mailjet.com/contributor-guidelines/) | — | 658,300 | — | — |
 | [KillerStartups](https://killerstartups.com/how-to-submit/) | — | 255 | — | — |
 | [American Entrepreneurs (Business Networking in the United States)](https://www.facebook.com/groups/1097268903625200/) | — | — | — | — |
@@ -211,29 +232,9 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Business Owners in USA/Canada](https://www.facebook.com/groups/500640940273535/) | — | — | — | — |
 | [Cloud Foundry](https://slack.cloudfoundry.org/) | — | — | — | — |
 | [Cloud Native Computing Foundation](https://slack.cncf.io/) | — | — | — | — |
-| [CollabHub](http://collabhub.techjobs.me/) | — | — | — | — |
-| [ConfettiSaaS](https://confettisaas.com) | — | — | — | — |
-| [CosmoBC](https://cosmobc.com/) | — | — | — | — |
-| [Craftbits](https://craftbits.com) | — | — | — | — |
-| [Crazy About Starup](http://crazyaboutstartups.com/) | — | — | — | — |
-| [CreativeTribes](http://creativetribes.co/) | — | — | — | — |
-| [Crozdesk](https://crozdesk.com) | — | — | — | — |
-| [Crunchbase](https://crunchbase.com) | — | — | — | — |
-| [CuteHR](https://cutehr.com) | — | — | — | — |
 | [Darren Brown's Business Networking Community](https://www.facebook.com/groups/248098146065894) | — | — | — | — |
-| [Data Discourse](https://datadiscourse.herokuapp.com/) | — | — | — | — |
-| [Data Quest](https://www.dataquest.io/chat) | — | — | — | — |
-| [Dataparis](http://datageeks.herokuapp.com/) | — | — | — | — |
-| [deasilex.com](https://deasilex.com) | — | — | — | — |
-| [Designer News](https://designernews.co/submit) | — | — | — | — |
-| [DEV Community](https://dev.to/t/showdev) | — | — | — | — |
-| [Dev Resources](https://devresources.info) | — | — | — | — |
-| [DevSuite](https://devsuite.com) | — | — | — | — |
-| [Digital Gpoint](https://www.digitalgpoint.com/submit-your-post-with-us/) | — | — | — | — |
 | [Digital Nomad Entrepreneurs](https://www.facebook.com/groups/digitalnomadentrepreneurs/) | — | — | — | — |
 | [Digital Nomads &amp; Entrepreneurs](https://www.facebook.com/groups/cocktailswithjse/) | — | — | — | — |
-| [Direct2App](https://www.direct2app.com/) | — | — | — | — |
-| [Django Developers](http://django-developers.herokuapp.com/) | — | — | — | — |
 | [EarlyHunt](https://earlyhunt.com/submit) | — | — | — | — |
 | [EdgeJS](https://webtask.it.auth0.com/api/run/tjanczuk/edgejs-slack-invite) | — | — | — | — |
 | [eLearn Magazine](https://elearnmag.acm.org/) | — | — | — | — |
@@ -273,7 +274,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [GoodFirms](https://goodfirms.co) | — | — | — | — |
 | [Google Cloud Platform Community](https://gcp-slack.appspot.com/) | — | — | — | — |
 | [Gophers](https://gophersinvite.herokuapp.com/) | — | — | — | — |
-| [Gophers Community](https://docs.google.com/forms/d/e/1FAIpQLScNsNXbz2SCLH5hVNoZS0C70nPAXv730SW9F3K1g6iVvlcUTg/viewform?fbzx=4754263898376949596#start=invite) | — | — | — | — |
 | [Guardian Technology](http://www.theguardian.com/uk/technology) | — | — | — | — |
 | [HackClub](https://slack.hackclub.com/) | — | — | — | — |
 | [Hardware Theory](https://notiontheory.typeform.com/to/ulowZV) | — | — | — | — |

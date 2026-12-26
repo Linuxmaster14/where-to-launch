@@ -28,6 +28,37 @@
   a { color: var(--foreground); font-weight: 500; text-underline-offset: 4px; }
   td a { text-decoration: none; }
   a:hover { text-decoration: underline; }
+  .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1.5rem; }
+  .tabs { margin-left: auto; display: flex; flex-wrap: wrap; gap: .25rem; padding: .25rem; background: var(--muted); border-radius: var(--radius); }
+  .tabs button { height: 1.75rem; padding: 0 .75rem; font: inherit; font-weight: 500; color: var(--muted-foreground);
+                 background: none; border: 0; border-radius: calc(var(--radius) - 4px); cursor: pointer; }
+  .tabs button[aria-pressed=true] { background: var(--background); color: var(--foreground); box-shadow: 0 1px 2px #0000001a; }
+  .ranges { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: .75rem; overflow: hidden;
+            background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 4px 12px #0000000f; }
+  @media (max-width: 600px) { .ranges { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .ranges[hidden] { display: none; }
+  #advanced { display: inline-flex; align-items: center; gap: .5rem; height: 2.25rem; padding: 0 .75rem; font: inherit; font-weight: 500;
+              color: var(--foreground); background: var(--background); border: 1px solid var(--border);
+              border-radius: calc(var(--radius) - 2px); cursor: pointer; }
+  #advanced:hover, #advanced[aria-expanded=true] { background: var(--muted); }
+  .ranges fieldset { min-width: 0; margin: 0; padding: .375rem; border: 0; box-shadow: 1px 1px 0 var(--border); }
+  .ranges legend { float: left; width: 100%; padding: .375rem .5rem; font-size: .75rem; font-weight: 600; color: var(--muted-foreground); }
+  .chips { clear: both; display: grid; gap: 1px; }
+  .chips label { position: relative; cursor: pointer; }
+  .chips input { position: absolute; opacity: 0; pointer-events: none; }
+  .chips span { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .375rem .5rem;
+                border-radius: calc(var(--radius) - 4px); }
+  .chips label:hover span, .chips input:checked + span { background: var(--muted); }
+  .chips input:checked + span { font-weight: 500; }
+  .chips input:checked + span::after { content: "✓"; }
+  .chips input:focus-visible + span { outline: 2px solid var(--ring); outline-offset: -2px; }
+  #reset { grid-column: 1 / -1; padding: .625rem; font: inherit; font-weight: 500; color: var(--foreground); background: none; border: 0; cursor: pointer; }
+  #reset:hover:not(:disabled) { background: var(--muted); }
+  #reset:disabled { color: var(--muted-foreground); opacity: .5; cursor: default; }
+  #search { width: 100%; max-width: 20rem; height: 2.25rem; padding: 0 .75rem; font: inherit; color: inherit;
+            background: var(--background); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
+  .ranges + .card { margin-top: .75rem; }
+  td.none { text-align: center; white-space: normal; color: var(--muted-foreground); }
   .card { margin: 1.5rem 0 .75rem; border: 1px solid var(--border); border-radius: var(--radius);
           background: var(--card); overflow-x: auto; box-shadow: 0 1px 2px #0000000d; }
   table { width: 100%; border-collapse: collapse; }
@@ -46,6 +77,60 @@
   th[aria-sort] button { color: var(--foreground); }
   th[aria-sort=ascending] button::after { content: "↑"; opacity: 1; }
   th[aria-sort=descending] button::after { content: "↓"; opacity: 1; }
+  .toggle { display: inline-flex; align-items: center; gap: .5rem; padding: .25rem .5rem; margin: 0 -.5rem;
+            font: inherit; font-weight: 500; color: inherit; background: none; border: 0;
+            border-radius: calc(var(--radius) - 4px); cursor: pointer; }
+  .toggle::after { content: ""; width: .4rem; height: .4rem; margin-left: .25rem; border: solid var(--muted-foreground);
+                   border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
+  .toggle[aria-expanded=true]::after { transform: translateY(1px) rotate(225deg); }
+  .toggle:hover { background: var(--muted); }
+  tbody tr.panel, tbody tr.panel:hover { background: color-mix(in srgb, var(--muted) 40%, transparent); }
+  .panel td { text-align: left; white-space: normal; padding: .75rem; }
+  .panel input { width: 100%; max-width: 18rem; height: 2.25rem; padding: 0 .75rem; font: inherit; color: inherit;
+                 background: var(--background); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem;
+          max-height: 18rem; overflow-y: auto; margin: .75rem 0 0; padding: 2px; list-style: none; }
+  .grid a { display: flex; justify-content: space-between; gap: .5rem; padding: .5rem .75rem; overflow-wrap: anywhere;
+            background: var(--card); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
+  .grid a::after { content: "↗"; color: var(--muted-foreground); }
+  .grid a:hover { background: var(--muted); border-color: var(--ring); text-decoration: none; }
+  .empty { margin: .75rem 0 0; }
+  @media (max-width: 600px) {
+    /* keeps the panel inside the visible part of the horizontally scrolled table */
+    .panel td > div { position: sticky; left: .75rem; width: calc(100vw - 3.75rem); }
+  }
+  .pager { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 1rem; margin-top: 1rem; }
+  .pager[hidden], .pages[hidden] { display: none; }
+  @media (max-width: 600px) { .pager { justify-content: center; } .pages { margin: 0 auto; } }
+  .pages { display: flex; flex-wrap: wrap; margin-left: auto; align-items: center; gap: .25rem; }
+  .pages button { min-width: 2.25rem; height: 2.25rem; padding: 0 .5rem; font: inherit; font-weight: 500; font-variant-numeric: tabular-nums;
+                  color: var(--foreground); background: none; border: 1px solid transparent; border-radius: calc(var(--radius) - 2px); cursor: pointer; }
+  .pages button:hover:not(:disabled) { background: var(--muted); }
+  .pages button[aria-current=page] { border-color: var(--border); background: var(--card); box-shadow: 0 1px 2px #0000000d; }
+  .pages button:disabled { opacity: .35; cursor: default; }
+  .pages i { min-width: 1.5rem; text-align: center; font-style: normal; color: var(--muted-foreground); }
+  .pager .meta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem 1rem; font-size: .8125rem; color: var(--muted-foreground); }
+  #page-size { height: 2rem; margin-left: .375rem; padding: 0 .625rem; font: inherit; font-weight: 500; color: var(--foreground);
+               background: var(--background); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); cursor: pointer; }
+  #page-size:hover { background: var(--muted); }
+  /* styled option list where the browser supports it; others keep the native one */
+  @supports (appearance: base-select) {
+    #page-size, #page-size::picker(select) { appearance: base-select; }
+    #page-size { display: inline-flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 0; min-width: 4.5rem; }
+    #page-size::picker-icon { content: ""; width: .35rem; height: .35rem; border: solid var(--muted-foreground);
+                              border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); }
+    #page-size::picker(select) { min-width: anchor-size(width); margin-block: .25rem; padding: .25rem; color: var(--foreground);
+                                 background: var(--background); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 8px 24px #0000001f; }
+    #page-size option { display: flex; justify-content: space-between; gap: 1rem; min-height: 0; padding: .375rem .625rem;
+                        border-radius: calc(var(--radius) - 4px); cursor: pointer; }
+    #page-size option::checkmark { order: 1; }
+    #page-size option:hover, #page-size option:focus-visible { background: var(--muted); outline: 0; }
+    #page-size option:checked { font-weight: 600; }
+  }
+  #page-info { font-size: .8125rem; color: var(--muted-foreground); }
+  footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); text-align: center; }
+  .repo { display: inline-block; text-decoration: none; margin-top: .75rem; padding: .5rem 1rem; border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
+  a.repo:hover { background: var(--muted); text-decoration: none; }
   footer p { font-size: .8125rem; }
   #theme { position: fixed; left: 1rem; bottom: 1rem; width: 2.25rem; height: 2.25rem; font: 1rem/1 system-ui;
            color: var(--foreground); background: var(--card); border: 1px solid var(--border);
@@ -60,15 +145,30 @@
   <span class="badge" id="status" role="status">Loading…</span>
 </header>
 <p>Places to launch and promote your startup. Click a column heading to sort; click it again to reverse.</p>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="Search sites…" aria-label="Search sites">
+  <div class="tabs" id="pricing" role="group" aria-label="Filter by submission pricing"></div>
+  <button type="button" id="advanced" aria-expanded="false" aria-controls="ranges">Advanced<span class="badge" hidden></span></button>
+</div>
+<div class="ranges" id="ranges" hidden>
+  <button type="button" id="reset" disabled>Reset filters</button>
+</div>
 <div class="card">
 <table>
   <thead><tr></tr></thead>
   <tbody></tbody>
 </table>
 </div>
+<nav class="pager" aria-label="Pagination" hidden>
+  <div class="meta">
+    <label>Per page <select id="page-size"><option>25</option><option>50</option><option>100</option></select></label>
+    <span id="page-info" role="status"></span>
+  </div>
+  <div class="pages" id="pages"></div>
+</nav>
 <footer>
   <p>A dash indicates an unavailable figure. Domain Rating by <a href="https://ahrefs.com/">Ahrefs</a>.</p>
-  <p><a href="https://github.com/Linuxmaster14/where-to-launch">View the repository on GitHub</a></p>
+  <a class="repo" href="https://github.com/Linuxmaster14/where-to-launch">★ Star or add your site on GitHub</a>
 </footer>
 </main>
 <button id="theme" type="button"></button>
@@ -100,32 +200,244 @@ const columns = [
   ["DR3", p => p.domain_rating?.dr3, true],
   ["DR4", p => p.domain_rating?.dr4, true],
 ];
-let places = [], sorted = 3, descending = true;
+let places = [], sorted = 3, descending = true, redditOpen = false, redditQuery = "", query = "", pricing = "";
+let pageSize = 25;
+let page = 0, view = "";
+const search = document.getElementById("search");
+const matches = p => `${p.name} ${p.url ?? ""} ${p.description ?? ""}`.toLowerCase().includes(query);
+const countSites = list => list.reduce((n, p) => n + (p.children?.length ?? 1), 0);
+
+// [label, column index, options as [text, threshold]]; rank is "at most", the rest "at least"
+const drOptions = [20, 40, 60, 80].map(n => [`${n}+`, n]);
+const ranges = [
+  ["Global rank", 1, [["Top 10,000", 1e4], ["Top 100,000", 1e5], ["Top 1,000,000", 1e6]]],
+  ["Monthly visits", 2, [["10K+", 1e4], ["100K+", 1e5], ["1M+", 1e6], ["10M+", 1e7]]],
+  ["DR3", 3, drOptions],
+  ["DR4", 4, drOptions],
+];
+const reset = document.getElementById("reset");
+const selects = ranges.map(([name, column, options]) => {
+  const fieldset = document.createElement("fieldset"), legend = document.createElement("legend"), chips = document.createElement("div");
+  legend.textContent = name;
+  chips.className = "chips";
+  const inputs = [["Any", ""], ...options].map(([text, value]) => {
+    const label = document.createElement("label"), input = document.createElement("input"), span = document.createElement("span");
+    input.type = "radio";
+    input.name = `range-${column}`;
+    input.value = value;
+    input.checked = value === "";
+    input.onchange = () => { redditOpen = false; render(); };
+    span.textContent = text;
+    label.append(input, span);
+    chips.append(label);
+    return input;
+  });
+  fieldset.append(legend, chips);
+  reset.before(fieldset);
+  return {
+    get value() { return inputs.find(input => input.checked).value; },
+    set value(next) { inputs.find(input => input.value === next).checked = true; },
+  };
+});
+
+// a site without the figure is hidden while that range is set
+const inRange = p => ranges.every(([, column], i) => {
+  const limit = Number(selects[i].value), v = columns[column][1](p);
+  return !selects[i].value || (v != null && (column === 1 ? v <= limit : v >= limit));
+});
+const filtering = () => pricing !== "" || selects.some(select => select.value);
+const passes = p => (!pricing || (p.submission_pricing ?? "unknown") === pricing) && inRange(p);
+
+// a group keeps only the links that pass both the search and the filter
+const filtered = () => places.flatMap(p => {
+  if (!p.children) return passes(p) && matches(p) ? [p] : [];
+  const nameMatches = matches({ name: p.name });
+  const children = p.children.filter(c => passes(c) && (nameMatches || matches(c)));
+  return children.length ? [{ ...p, children }] : [];
+});
+
+const filters = [["", "All"], ["free", "Free"], ["free_option", "Free + paid"], ["paid", "Paid"], ["unknown", "Unknown"]];
+filters.forEach(([value, label]) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = label;
+  button.ariaPressed = value === pricing;
+  button.onclick = () => {
+    pricing = value;
+    redditOpen = false;
+    for (const other of button.parentNode.children) other.ariaPressed = other === button;
+    render();
+  };
+  document.getElementById("pricing").append(button);
+});
+
+const advanced = document.getElementById("advanced");
+advanced.onclick = () => {
+  const panel = document.getElementById("ranges");
+  panel.hidden = !panel.hidden;
+  advanced.ariaExpanded = !panel.hidden;
+};
+
+const scrollToTop = () => scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+
+document.getElementById("page-size").onchange = event => {
+  pageSize = Number(event.target.value);
+  redditOpen = false;
+  render();
+  // closing the menu returns focus to the select, which would cancel an immediate scroll
+  setTimeout(scrollToTop, 50);
+};
+
+// previous, first, the pages around the current one, last, next
+function renderPages(pages) {
+  const button = (text, target, label) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = text;
+    b.ariaLabel = label;
+    b.disabled = target < 0 || target >= pages;
+    if (target === page) b.ariaCurrent = "page";
+    b.onclick = () => {
+      page = target;
+      redditOpen = false;
+      render();
+      document.querySelector("#pages [aria-current]").focus({ preventScroll: true });
+      scrollToTop();
+    };
+    return b;
+  };
+  const shown = [...new Set([0, page - 1, page, page + 1, pages - 1])].filter(n => n >= 0 && n < pages);
+  const numbers = shown.flatMap((n, i) => {
+    const b = button(n + 1, n, `Page ${n + 1}`);
+    return i && n - shown[i - 1] > 1 ? [Object.assign(document.createElement("i"), { textContent: "…" }), b] : [b];
+  });
+  document.getElementById("pages").replaceChildren(
+    button("‹", page - 1, "Previous page"), ...numbers, button("›", page + 1, "Next page"));
+}
+
+reset.onclick = () => {
+  selects.forEach(select => select.value = "");
+  document.querySelector("#pricing button").click();
+};
+
+search.oninput = () => {
+  query = search.value.trim().toLowerCase();
+  redditQuery = "";
+  redditOpen = false;
+  render();
+};
+
+function link(p) {
+  if (!/^https?:\/\//i.test(p.url)) return p.name;
+  const a = document.createElement("a");
+  a.href = p.url;
+  a.textContent = p.name;
+  return a;
+}
+
+// all Reddit entries share one row, listed in an expandable panel
+function groupReddit(data) {
+  const isReddit = p => /^https?:\/\/([^/]+\.)?reddit\.com(\/|$)/i.test(p.url);
+  const children = data.filter(isReddit).sort((a, b) => a.name.localeCompare(b.name));
+  if (children.length < 2) return data;
+  const pick = key => children.find(p => p[key])?.[key];
+  return [...data.filter(p => !isReddit(p)),
+          { name: "Reddit", children, traffic: pick("traffic"), domain_rating: pick("domain_rating") }];
+}
+
+function toggle(group) {
+  const button = document.createElement("button"), count = document.createElement("span");
+  button.type = "button";
+  button.className = "toggle";
+  button.ariaExpanded = redditOpen;
+  count.className = "badge";
+  count.textContent = group.children.length;
+  button.append(group.name, count);
+  button.onclick = () => {
+    redditOpen = !redditOpen;
+    render();
+    document.querySelector(".toggle").focus({ preventScroll: true });
+  };
+  return button;
+}
+
+// full-width row under the group: a filter box and a grid of links
+function panel(group) {
+  const tr = document.createElement("tr"), td = tr.insertCell(), box = document.createElement("div");
+  const input = document.createElement("input"), list = document.createElement("ul"), empty = document.createElement("p");
+  tr.className = "panel";
+  td.colSpan = columns.length;
+  input.type = "search";
+  input.placeholder = "Search subreddits…";
+  input.ariaLabel = "Search subreddits";
+  input.value = redditQuery;
+  list.className = "grid";
+  empty.className = "empty";
+  empty.textContent = "No subreddit matches your search.";
+  const items = group.children.map(p => {
+    const li = document.createElement("li"), a = link(p);
+    if (a.href) { a.title = p.description ?? ""; a.target = "_blank"; a.rel = "noopener"; }
+    li.append(a);
+    return li;
+  });
+  list.append(...items);
+  input.oninput = () => {
+    redditQuery = input.value;
+    const query = redditQuery.trim().toLowerCase();
+    items.forEach(li => li.hidden = !li.textContent.toLowerCase().includes(query));
+    empty.hidden = items.some(li => !li.hidden);
+  };
+  input.oninput();
+  box.append(input, list, empty);
+  td.append(box);
+  return tr;
+}
 
 function render() {
   const get = columns[sorted][1];
-  const rows = [...places].sort((a, b) => {
+  const rows = [...filtered()].sort((a, b) => {
     const x = get(a), y = get(b);
     // missing values stay last in both directions
     if (x == null || y == null) return (x == null) - (y == null) || a.name.localeCompare(b.name);
     const order = typeof x === "string" ? x.localeCompare(y) : x - y;
     return (descending ? -order : order) || a.name.localeCompare(b.name);
   });
-  document.querySelector("tbody").replaceChildren(...rows.map(p => {
+  // a new sort, search or filter starts again at the first page
+  const state = JSON.stringify([sorted, descending, query, pricing, selects.map(select => select.value), pageSize]);
+  if (state !== view) page = 0;
+  view = state;
+  const pages = Math.ceil(rows.length / pageSize);
+  document.querySelector(".pager").hidden = rows.length <= 25;
+  document.getElementById("pages").hidden = pages < 2;
+  document.getElementById("page-info").textContent =
+    `Showing ${page * pageSize + 1}–${Math.min((page + 1) * pageSize, rows.length)} of ${rows.length}`;
+  renderPages(pages);
+
+  document.querySelector("tbody").replaceChildren(...rows.slice(page * pageSize, (page + 1) * pageSize).flatMap(p => {
     const tr = document.createElement("tr");
     columns.forEach(([, value], i) => {
       const td = tr.insertCell(), v = value(p);
-      if (i === 0 && /^https?:\/\//i.test(p.url)) {
-        const a = document.createElement("a");
-        a.href = p.url;
-        a.textContent = v;
-        td.append(a);
+      if (i === 0) {
+        td.append(p.children ? toggle(p) : link(p));
       } else {
         td.textContent = v == null ? "—" : v.toLocaleString("en-US");
       }
     });
-    return tr;
+    return p.children && redditOpen ? [tr, panel(p)] : [tr];
   }));
+  if (!rows.length) {
+    const td = document.querySelector("tbody").insertRow().insertCell();
+    td.colSpan = columns.length;
+    td.className = "none";
+    td.textContent = "No sites match your search or filter.";
+  }
+  if (places.length)
+    document.getElementById("status").textContent =
+      query || filtering() ? `${countSites(rows)} of ${countSites(places)} sites` : `${countSites(places)} sites`;
+  reset.disabled = !filtering();
+  const active = selects.filter(select => select.value).length, badge = document.querySelector("#advanced .badge");
+  badge.textContent = active;
+  badge.hidden = !active;
   document.querySelectorAll("th").forEach((th, i) =>
     i === sorted ? th.setAttribute("aria-sort", descending ? "descending" : "ascending")
                  : th.removeAttribute("aria-sort"));
@@ -146,8 +458,7 @@ columns.forEach(([label, , startDescending], i) => {
 fetch("places.json")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
   .then(data => {
-    places = data;
-    document.getElementById("status").textContent = `${data.length} sites`;
+    places = groupReddit(data);
     render();
   })
   .catch(() => document.getElementById("status").textContent =

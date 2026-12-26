@@ -196,7 +196,12 @@
     "url": "https://launchaf.com",
     "description": "A directory where founders can submit products for community discovery.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 62,
+      "dr4": 50
+    }
   },
   {
     "id": "sidehunt",
@@ -225,7 +230,12 @@
     "url": "https://indieneed.com",
     "description": "A directory where independent makers can list and promote their products.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 26,
+      "dr4": 10
+    }
   },
   {
     "id": "launchranked",
@@ -233,7 +243,12 @@
     "url": "https://launchranked.com",
     "description": "A product launch platform where founders submit projects for community voting and discovery.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 43,
+      "dr4": 22
+    }
   },
   {
     "id": "launchit",
@@ -241,7 +256,12 @@
     "url": "https://launchit.site",
     "description": "A showcase for new products, indie projects, and startups.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 56,
+      "dr4": 42
+    }
   },
   {
     "id": "indietools",
@@ -249,7 +269,12 @@
     "url": "https://www.indietools.app/",
     "description": "A directory for tools built by independent makers.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 60,
+      "dr4": 56
+    }
   },
   {
     "id": "pitchwall",
@@ -265,7 +290,12 @@
     "url": "https://www.launchingnext.com/",
     "description": "A directory for new startups and products.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 59,
+      "dr4": 47
+    }
   },
   {
     "id": "startupbase",
@@ -756,6 +786,11 @@
         "country_code": "US",
         "rank": 275194
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 67,
+      "dr4": 54
     }
   },
   {
@@ -892,6 +927,11 @@
       "monthly_visits": 255,
       "global_rank": null,
       "country_rank": null
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 72,
+      "dr4": 66
     }
   },
   {
@@ -1253,6 +1293,11 @@
         "country_code": "US",
         "rank": 66931
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 78,
+      "dr4": 74
     }
   },
   {
@@ -1382,7 +1427,12 @@
     "url": "https://index.co/",
     "description": "Index’s purpose is to be a business intelligence tool that tracks thousands of tech companies around the world.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 53,
+      "dr4": 37
+    }
   },
   {
     "id": "gizmodo",
@@ -1434,6 +1484,11 @@
         "country_code": "US",
         "rank": 482
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 91
     }
   },
   {
@@ -2203,6 +2258,11 @@
         "country_code": "US",
         "rank": 54975
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 67,
+      "dr4": 59
     }
   },
   {
@@ -2301,7 +2361,12 @@
     "url": "http://www.imore.com/",
     "description": "Expanding your Apple universe with expert analysis, how-tos, etc.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 81,
+      "dr4": 82
+    }
   },
   {
     "id": "superb-crew",
@@ -2475,7 +2540,12 @@
     "url": "http://ifanzine.com/",
     "description": "Honest and in-depth reviews of the latest & greatest iOS games.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 57,
+      "dr4": 42
+    }
   },
   {
     "id": "life-in-lofi",
@@ -2567,6 +2637,11 @@
         "country_code": "TR",
         "rank": 90
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 83
     }
   },
   {
@@ -2743,7 +2818,12 @@
     "url": "https://lifehacks.com",
     "description": "Contact Page: Contribute",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 8,
+      "dr4": 0
+    }
   },
   {
     "id": "elephant-journal",
@@ -2829,7 +2909,12 @@
     "url": "https://kumu.io/",
     "description": "Data visualization platform",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 76,
+      "dr4": 65
+    }
   },
   {
     "id": "startup-chat",
@@ -2899,7 +2984,12 @@
     "url": "https://itechcode.com",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 25,
+      "dr4": 7
+    }
   },
   {
     "id": "making-different",
@@ -3254,7 +3344,12 @@
     "url": "https://www.keyanalyzer.com/submit-guest-posts/",
     "description": "Contact Page: Submit Post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 33,
+      "dr4": 53
+    }
   },
   {
     "id": "health-resource-4u",
@@ -3340,6 +3435,11 @@
         "country_code": "US",
         "rank": 371
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 93,
+      "dr4": 91
     }
   },
   {
@@ -3827,7 +3927,12 @@
     "url": "https://www.incomediary.com/",
     "description": "Contact Page: Write for incomediary",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 64,
+      "dr4": 50
+    }
   },
   {
     "id": "mind-body-green",
@@ -3874,7 +3979,12 @@
     "url": "https://infed.org",
     "description": "Contact Page: Call for contributors",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 74,
+      "dr4": 64
+    }
   },
   {
     "id": "hardware-theory",
@@ -3890,7 +4000,12 @@
     "url": "https://inspirationfeed.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 66,
+      "dr4": 61
+    }
   },
   {
     "id": "teach-com",
@@ -3936,6 +4051,11 @@
         "country_code": "US",
         "rank": 5024
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 91
     }
   },
   {
@@ -4101,7 +4221,12 @@
     "url": "https://ios-developers.io/",
     "description": "Community for iOS developers",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 38,
+      "dr4": 24
+    }
   },
   {
     "id": "edreams",
@@ -4213,6 +4338,11 @@
         "country_code": "US",
         "rank": 4575
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 86,
+      "dr4": 83
     }
   },
   {
@@ -4294,6 +4424,11 @@
         "country_code": "US",
         "rank": 113937
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 77,
+      "dr4": 74
     }
   },
   {
@@ -4406,6 +4541,11 @@
         "country_code": "US",
         "rank": 5835
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 91
     }
   },
   {
@@ -4873,7 +5013,11 @@
     "description": "The official store for Microsoft Edge extensions, with no registration fee.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 96,
+      "dr4": 92
+    }
   },
   {
     "id": "github-marketplace",
@@ -4943,7 +5087,11 @@
     "description": "A launch platform for new products, with a free queue and paid launches.",
     "submission_pricing": "free_option",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 76,
+      "dr4": 74
+    }
   },
   {
     "id": "theres-an-ai-for-that",

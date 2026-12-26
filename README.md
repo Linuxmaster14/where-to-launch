@@ -1,10 +1,57 @@
-# Where to Launch
+<div align="center">
 
-**Live site:** [linuxmaster14.github.io/where-to-launch](https://linuxmaster14.github.io/where-to-launch/) (sortable list)
+<a href="https://linuxmaster14.github.io/where-to-launch/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.webp">
+    <img alt="Where to Launch: places to launch and promote your startup, shown as a sortable list" src="assets/readme/hero-light.webp">
+  </picture>
+</a>
 
-A curated JSON directory of places to launch and promote your startup, with traffic estimates and Domain Rating where available.
+<br>
 
-The dataset lives in [places.json](places.json). Browse the [full directory](PLACES.md) for all launch and promotion sites.
+A curated JSON directory with traffic estimates and Domain Rating where available.
+
+[![Places](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinuxmaster14%2Fwhere-to-launch%2Fmain%2Fplaces.json&query=%24.length&label=Places&color=ff5a1f)](places.json)
+[![GitHub stars](https://img.shields.io/github/stars/Linuxmaster14/where-to-launch?style=flat&logo=github&label=Stars&color=171717)](https://github.com/Linuxmaster14/where-to-launch)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-171717)](CONTRIBUTING.md)
+
+[Live site](https://linuxmaster14.github.io/where-to-launch/) · [Recommended sites](#recommended-sites) · [Full directory](PLACES.md) · [Data](places.json) · [Contributing](CONTRIBUTING.md)
+
+</div>
+
+## Find the right place
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://linuxmaster14.github.io/where-to-launch/?pricing=free&amp;min_dr3=60">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/filters-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/filters-light.webp">
+    <img alt="Filters for price, global rank, monthly visits and Domain Rating" src="assets/readme/filters-light.webp">
+  </picture>
+</a>
+
+**[Filter the list](https://linuxmaster14.github.io/where-to-launch/?pricing=free&min_dr3=60)** by price, traffic and Domain Rating.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://linuxmaster14.github.io/where-to-launch/?q=reddit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/groups-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/groups-light.webp">
+    <img alt="The Reddit row opened to show its subreddits" src="assets/readme/groups-light.webp">
+  </picture>
+</a>
+
+**[Browse communities](https://linuxmaster14.github.io/where-to-launch/?q=reddit)** that share one site, such as Reddit.
+
+</td>
+</tr>
+</table>
 
 ## Recommended sites
 
@@ -34,6 +81,11 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 
 ## Data format
 
+The dataset lives in [places.json](places.json).
+
+<details>
+<summary><strong>All fields</strong></summary>
+
 | Field | Meaning |
 | --- | --- |
 | `id` | Stable identifier for the entry. |
@@ -50,6 +102,8 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | `traffic.global_rank` | The website's worldwide traffic rank. |
 | `traffic.country_rank` | Rank in the country shown by the provider, with a two-letter `country_code` and a numeric `rank`. |
 
+</details>
+
 Use `null` for unavailable values. Set `traffic` to `null` when no traffic data is available. To refresh an entry, update its traffic figures and `checked_at` together.
 
 ## Source
@@ -64,36 +118,4 @@ Domain Rating by [Ahrefs](https://ahrefs.com/), used under the [Domain Rating li
 
 ## Contributing
 
-Fork the repository and clone your fork. Create a branch with `git switch -c add-launch-site`.
-
-Add one object to the array in [places.json](places.json). Use a unique lowercase `id` with hyphens, a short description, and a link to the site or its official submission page. If the site is already listed, update its existing entry.
-
-```json
-{
-  "id": "example-launch-site",
-  "name": "Example Launch Site",
-  "url": "https://example.com/",
-  "description": "A directory where makers can submit new products.",
-  "submission_pricing": "free",
-  "traffic": null,
-  "domain_rating": {
-    "checked_at": "2026-12-26",
-    "dr3": 0,
-    "dr4": 0
-  }
-}
-```
-
-Set `submission_pricing` to `free`, `free_option` when free and paid options are available, `paid` when payment is required, or `null` when the cost is unknown. Use current Similarweb estimates for `traffic` and leave it `null` if figures are unavailable.
-
-For `domain_rating`, enter the site's [Domain Rating](https://ahrefs.com/seo/glossary/domain-rating) by [Ahrefs](https://ahrefs.com/) as `dr3` and `dr4`, and set `checked_at` to the date you retrieved them. The zeros above are placeholders. Set `domain_rating` to `null` if you don't have both values.
-
-Commit the change and push your branch to your fork.
-
-```sh
-git add places.json
-git commit -m "feat: add example launch site"
-git push -u origin add-launch-site
-```
-
-Open a pull request against `main` and briefly describe the site you added or updated.
+Add a place or update one: see [CONTRIBUTING.md](CONTRIBUTING.md).

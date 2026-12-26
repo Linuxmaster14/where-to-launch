@@ -4676,5 +4676,13 @@
     "description": "A free AI tools directory with hands-on lessons. Listings are free through a 1-minute submit form.",
     "submission_pricing": "free_option",
     "traffic": null
+  },
+  {
+    "id": "tiorai",
+    "name": "TiorAI",
+    "url": "https://tiorai.com/submit/",
+    "description": "An AI tools directory with comparisons, prompts and a glossary. Submissions need an account and are reviewed by editors.",
+    "submission_pricing": "free",
+    "traffic": null
   }
 ]

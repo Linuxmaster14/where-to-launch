@@ -6,29 +6,29 @@ The dataset lives in [places.json](places.json). Browse the [full directory](PLA
 
 ## Recommended sites
 
-| Site | Global rank | Estimated monthly visits | Good fit for |
-| --- | ---: | ---: | --- |
-| [ModDB](https://www.moddb.com/) | 6,416 | 7,300,000 | Indie games and mods looking for visibility with a gaming community. |
-| [TechCrunch](https://techcrunch.com/got-a-tip/) | 9,165 | 8,600,000 | Newsworthy startup milestones pitched to a technology newsroom for possible coverage. |
-| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | Broad product launches aimed at early adopters. |
-| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | Production-ready software seeking paying customers through a reviewed deal campaign. |
-| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | API products looking for marketplace discovery and optional monetization. |
-| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | AI tools with a budget for a paid directory listing. |
-| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | Indian startups pitching for editorial coverage in their startup ecosystem. |
-| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | Weekly launches for projects aimed at developers and designers. |
-| [BetaList](https://betalist.com) | 146,676 | 274,200 | Early-stage startups looking for beta users. Submission is paid. |
-| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | Self-hostable open-source tools positioned as alternatives to proprietary software. |
-| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | General product launches with a free queue and optional date selection. |
-| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | Developer tools. Basic listings are free and scheduled launches cost $49. |
-| [PeerPush](https://peerpush.com) | — | — | Ongoing discovery after launch, with a free submission queue. |
-| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | Technical projects people can try and discuss with the makers. |
-| [Indie Hackers](https://www.indiehackers.com/products) | — | — | Indie products shared with a community of founders and bootstrappers. |
-| [AlternativeTo](https://alternativeto.net) | — | — | Software people can discover while searching for alternatives. |
-| [G2](https://www.g2.com/) | — | — | Eligible B2B software listings managed across G2, Capterra, GetApp, and Software Advice in one dashboard. |
-| [SourceForge](https://sourceforge.net) | — | — | Software and open-source projects that benefit from a browsable listing. |
-| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | Sharing a side project and asking other makers for feedback. |
+| Site | Global rank | Estimated monthly visits | DR3 | DR4 | Good fit for |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | — | — | Broad launches to early adopters. |
+| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | — | — | Selling software through deals. |
+| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | — | — | API marketplace listings. |
+| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | — | — | Paid AI tool listing. |
+| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | — | — | Indian startup press. |
+| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | — | — | Developer and designer projects. |
+| [BetaList](https://betalist.com) | 146,676 | 274,200 | — | — | Finding beta users (paid). |
+| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | — | — | Open-source alternatives. |
+| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | — | — | General launches, free queue. |
+| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | — | — | Developer tools. |
+| [PeerPush](https://peerpush.com) | — | — | — | — | Post-launch discovery. |
+| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | — | — | Technical projects. |
+| [Indie Hackers](https://www.indiehackers.com/products) | — | — | — | — | Indie products and founders. |
+| [AlternativeTo](https://alternativeto.net) | — | — | 83 | 80 | Software alternative searches. |
+| [G2](https://www.g2.com/) | — | — | — | — | B2B software listings. |
+| [SourceForge](https://sourceforge.net) | — | — | — | — | Software and open source. |
+| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | — | — | Maker feedback. |
 
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
+
+Domain Rating by [Ahrefs](https://ahrefs.com/).
 
 ## Data format
 

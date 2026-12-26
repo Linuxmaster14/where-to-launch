@@ -3,453 +3,455 @@
 All 448 entries from [places.json](places.json), sorted alphabetically.
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
-| Site | Global rank | Estimated monthly visits |
-| --- | ---: | ---: |
-| [/r/thesidehustle/](https://www.reddit.com/r/thesidehustle) | — | — |
-| [148 Apps](http://www.148apps.com/) | — | — |
-| [A-Frame](https://aframevr-slack.herokuapp.com/) | — | — |
-| [Addicted 2 Success](https://addicted2success.com/) | 513,581 | 76,100 |
-| [ADDitude Magazine](https://www.additudemag.com/) | 36,370 | 1,900,000 |
-| [AlternativeTo](https://alternativeto.net) | — | — |
-| [Amateurpreneur](http://amateurpreneur-invite.herokuapp.com/) | — | — |
-| [American Entrepreneurs (Business Networking in the United States)](https://www.facebook.com/groups/1097268903625200/) | — | — |
-| [Android App Makers](https://www.hamsterpad.com/chat/androidappmakers) | — | — |
-| [Android Apps Review](http://www.androidappsreview.com/) | — | — |
-| [Android Authority](http://androidauthority.com/) | 14,120 | 5,800,000 |
-| [Android Chat](https://androidchat.co/) | — | — |
-| [Android Police](http://www.androidpolice.com/) | 16,508 | 4,700,000 |
-| [Android Rundown](http://www.androidrundown.com/) | — | — |
-| [Android United](http://android-united.community/) | — | — |
-| [Androidpit](https://www.androidpit.com/) | — | — |
-| [AngelList](https://www.angellist.com/) | 108,999 | 390,700 |
-| [AngularAttack](https://www.angularattack.com/slack) | — | — |
-| [AngularBeers](http://slackin.angularbeers.org/) | — | — |
-| [Ansible Network](http://www.ansiblenetwork.org/) | — | — |
-| [API List](https://apilist.fun) | — | — |
-| [App shopper](http://appshopper.com/) | — | — |
-| [Appbite](http://www.appbite.com/) | — | — |
-| [Apple Insider](http://appleinsider.com/) | 38,322 | 1,900,000 |
-| [Apple n Apps](http://applenapps.com/) | — | — |
-| [Apps and Hats](http://www.appsandhats.com/) | — | — |
-| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 |
-| [Arizona State University](https://www.asu.edu/) | 2,711 | 15,200,000 |
-| [Ask Your Android:](http://www.askyourandroid.com/) | — | — |
-| [Aura++](https://auraplusplus.com) | — | — |
-| [Awesome Self-Hosted](https://awesome-selfhosted.net/) | — | — |
-| [AWS](https://www.hamsterpad.com/chat/reinvent2015) | — | — |
-| [B2B Stack](https://b2bstack.com.br) | — | — |
-| [B2Bmarketing](https://www.b2bmarketing.net/en-gb/get-involved) | — | — |
-| [BabelJS](https://slack.babeljs.io/) | — | — |
-| [Baby Center](https://babycenter.com) | 10,621 | 6,300,000 |
-| [Beezzly](https://beezzly.com) | — | — |
-| [Benchmark](https://www.benchmarkemail.com/) | — | 242,500 |
-| [BetaBound](https://www.centercode.com/betabound) | — | — |
-| [BetaList](https://betalist.com) | 146,676 | 274,200 |
-| [Biggerpockets](https://biggerpockets.com) | 69,368 | 672,200 |
-| [BILLIONAIRES MINDSET](https://www.facebook.com/groups/137883027053456/) | — | — |
-| [Bizglide](https://bizglide.in/write-for-us.php) | — | — |
-| [Black Entrepreneurs United](https://www.facebook.com/groups/2066801190056697/) | — | — |
-| [Black Entrepreneurs Worldwide](https://www.facebook.com/groups/BlackEntrepreneurNetwork) | — | — |
-| [Blissfully Domestic](http://blissfullydomestic.com/) | — | — |
-| [Boarding Area](https://boardingarea.com/) | 105,603 | 618,400 |
-| [BoroJS](http://slack.borojs.com/) | — | — |
-| [Build In Public](https://twitter.com/i/communities/1495042358068477955) | — | — |
-| [BuiltWith](https://builtwith.com) | 39,983 | 1,400,000 |
-| [Business And Entrepreneurship Ideas – Combating Unemployment](https://www.facebook.com/groups/512513202898373) | — | — |
-| [Business from Home](https://www.facebook.com/groups/businessfh/) | — | — |
-| [Business Owners in USA/Canada](https://www.facebook.com/groups/500640940273535/) | — | — |
-| [Cafemom](https://cafemom.com) | 72,432 | 790,800 |
-| [Capterra](https://capterra.com) | — | — |
-| [Cloud Foundry](https://slack.cloudfoundry.org/) | — | — |
-| [Cloud Native Computing Foundation](https://slack.cncf.io/) | — | — |
-| [Clutch](https://clutch.co) | 27,597 | 2,300,000 |
-| [Codeberg](https://codeberg.org) | 26,204 | 2,200,000 |
-| [CollabHub](http://collabhub.techjobs.me/) | — | — |
-| [ConfettiSaaS](https://confettisaas.com) | — | — |
-| [Console.dev](https://console.dev) | 2,076,329 | — |
-| [Content Marketing Institute](https://contentmarketinginstitute.com/blog/blog-guidelines/) | 559,946 | 67,200 |
-| [CoSchedule](https://coschedule.com/blog/write-for-us) | 222,478 | 163,100 |
-| [CosmoBC](https://cosmobc.com/) | — | — |
-| [Craft Gossip](https://craftgossip.com) | 141,663 | 394,700 |
-| [Craftbits](https://craftbits.com) | — | — |
-| [Crazy About Starup](http://crazyaboutstartups.com/) | — | — |
-| [Creately](https://creately.com) | — | 908,900 |
-| [Creative bloq](https://www.creativebloq.com/) | 42,893 | 1,800,000 |
-| [CreativeTribes](http://creativetribes.co/) | — | — |
-| [Crozdesk](https://crozdesk.com) | — | — |
-| [Crunchbase](https://crunchbase.com) | — | — |
-| [CuteHR](https://cutehr.com) | — | — |
-| [Daily News](https://dailynews.com) | 87,009 | 772,400 |
-| [Darren Brown's Business Networking Community](https://www.facebook.com/groups/248098146065894) | — | — |
-| [Data Discourse](https://datadiscourse.herokuapp.com/) | — | — |
-| [Data Quest](https://www.dataquest.io/chat) | — | — |
-| [Dataparis](http://datageeks.herokuapp.com/) | — | — |
-| [deasilex.com](https://deasilex.com) | — | — |
-| [Designer News](https://designernews.co/submit) | — | — |
-| [DEV Community](https://dev.to/t/showdev) | — | — |
-| [Dev Resources](https://devresources.info) | — | — |
-| [DevHunt](https://devhunt.org) | 370,668 | 106,900 |
-| [DevSuite](https://devsuite.com) | — | — |
-| [Digital Artisans](http://www.artisans.digital/) | — | — |
-| [Digital Gpoint](https://www.digitalgpoint.com/submit-your-post-with-us/) | — | — |
-| [Digital Nomad Entrepreneurs](https://www.facebook.com/groups/digitalnomadentrepreneurs/) | — | — |
-| [Digital Nomads &amp; Entrepreneurs](https://www.facebook.com/groups/cocktailswithjse/) | — | — |
-| [Direct2App](https://www.direct2app.com/) | — | — |
-| [Disney Food Blog](https://www.disneyfoodblog.com/) | 59,662 | 1,000,000 |
-| [Django Developers](http://django-developers.herokuapp.com/) | — | — |
-| [EarlyHunt](https://earlyhunt.com/submit) | — | — |
-| [EdgeJS](https://webtask.it.auth0.com/api/run/tjanczuk/edgejs-slack-invite) | — | — |
-| [Edreams](https://www.edreams.com/) | 20,133 | 2,200,000 |
-| [Edutopia](https://edutopia.com) | 58,483 | 1,200,000 |
-| [eLearn Magazine](https://elearnmag.acm.org/) | — | — |
-| [Elephant Journal](https://www.elephantjournal.com/) | 152,761 | 346,900 |
-| [EmberJS](https://ember-community-slackin.herokuapp.com/) | — | — |
-| [Engadget](http://www.engadget.com/) | 11,706 | 6,600,000 |
-| [Entrepreneur](https://www.facebook.com/groups/Entrepreneurstory/) | — | — |
-| [Entrepreneur](https://entrepreneur.com) | 44,841 | 1,600,000 |
-| [Entrepreneurs](https://www.facebook.com/groups/entrepreneurA1) | — | — |
-| [Entrepreneurs](https://www.facebook.com/groups/entrepreneursonline/) | — | — |
-| [Entrepreneurs and Start-Ups](https://www.facebook.com/groups/BOESU/) | — | — |
-| [Entrepreneurs Club](https://www.facebook.com/groups/530833123782660/) | — | — |
-| [Entrepreneurs of Valuetainment](https://www.facebook.com/groups/242687019576644) | — | — |
-| [Entrepreneurs Only](https://www.facebook.com/groups/entrepreneursonly4u/) | — | — |
-| [Entrepreneurs Worldwide](https://www.facebook.com/groups/usahawannetworkmarketing/) | — | — |
-| [Entrepreneurs – Lets build together](https://www.facebook.com/groups/entrepreneursletsbuildtogether) | — | — |
-| [Entrepreneurs, Startup &amp; Business Association of New York](https://www.facebook.com/groups/NYCESN/) | — | — |
-| [Entrepreneurship For The Masses](https://www.facebook.com/groups/603124566455283) | — | — |
-| [EU-Startups](https://www.eu-startups.com/directory/) | — | — |
-| [F6S](https://f6s.com) | 42,681 | 1,100,000 |
-| [Facebook Blueprint Certification Prep](https://www.facebook.com/groups/1230029890426612) | — | — |
-| [Fastcompany](http://www.fastcompany.com/) | 17,470 | 4,100,000 |
-| [Fazier](https://fazier.com) | 413,644 | 98,200 |
-| [FemaleFounders](http://hashtagfemalefounders.com/) | — | — |
-| [FinancesOnline](https://financesonline.com/add-product) | — | — |
-| [Firebase](https://firebase-community.appspot.com/) | — | — |
-| [Food Matters](https://www.foodmatters.com/) | — | — |
-| [Fooddive](https://www.fooddive.com/) | 204,581 | 268,700 |
-| [Forbes](https://forbes.com) | 1,193 | 57,200,000 |
-| [Forbes Technology](http://www.forbes.com/technology/) | — | — |
-| [FOSS Post](https://fosspost.org) | — | — |
-| [Founded X](http://foundedx.com/) | — | — |
-| [Foundr](https://foundr.com) | 390,774 | 94,900 |
-| [Fox nomad](https://foxnomad.com/) | — | — |
-| [Free Apps Arcade](http://freeappsarcade.com/) | — | — |
-| [free-for.dev](https://free-for.dev) | — | — |
-| [Frontend Developers](http://frontenddevelopers.org/) | — | — |
-| [Futurepedia](https://futurepedia.io) | 97,322 | 527,700 |
-| [G2](https://www.g2.com/) | — | — |
-| [George Papatheodorou Blog](https://georgepapatheodorou.com/submit-guest-post/) | — | — |
-| [GetApp](https://getapp.com) | — | — |
-| [Getresponse](https://getresponse.com) | 23,704 | 2,200,000 |
-| [Getting Smart](https://www.gettingsmart.com/) | — | — |
-| [GitHub Awesome Lists](https://github.com/sindresorhus/awesome) | — | — |
-| [GitLab Explore](https://gitlab.com/explore) | — | — |
-| [Gizmodo](http://www.gizmodo.com/) | 5,979 | 12,200,000 |
-| [Global Entrepreneurs](https://www.facebook.com/groups/754292988056788/) | — | — |
-| [Global Entrepreneurs Connect Fellows International](https://www.facebook.com/groups/rccgent/) | — | — |
-| [Global Grass Hopper](https://globalgrasshopper.com/) | — | — |
-| [Go Abroad](https://goabroad.com) | 137,059 | 358,700 |
-| [GoodFirms](https://goodfirms.co) | — | — |
-| [Google Cloud Platform Community](https://gcp-slack.appspot.com/) | — | — |
-| [Gophers](https://gophersinvite.herokuapp.com/) | — | — |
-| [Gophers Community](https://docs.google.com/forms/d/e/1FAIpQLScNsNXbz2SCLH5hVNoZS0C70nPAXv730SW9F3K1g6iVvlcUTg/viewform?fbzx=4754263898376949596#start=invite) | — | — |
-| [Guardian Technology](http://www.theguardian.com/uk/technology) | — | — |
-| [HackClub](https://slack.hackclub.com/) | — | — |
-| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — |
-| [Hardware Theory](https://notiontheory.typeform.com/to/ulowZV) | — | — |
-| [Hashnode](https://hashnode.com) | 108,534 | 344,900 |
-| [HashtagAndroid](http://www.hashtagandroid.net/) | — | — |
-| [Health Line](https://healthline.com) | 1,214 | 38,300,000 |
-| [Health Resource 4u](https://www.healthresource4u.com/) | — | — |
-| [Hongkiat](https://hongkiat.com) | 285,035 | 160,800 |
-| [Hostel Bookers](https://hostelbookers.com) | — | — |
-| [HubSpot](https://hubspot.com) | 562 | 44,100,000 |
-| [HuffPost](https://www.huffpost.com/) | 1,857 | 34,200,000 |
-| [iamwire](http://www.iamwire.com/) | — | — |
-| [ifanzine](http://ifanzine.com/) | — | — |
-| [imore](http://www.imore.com/) | — | — |
-| [INC Magazine](https://www.inc.com/) | 17,984 | 4,100,000 |
-| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 |
-| [Income Diary](https://www.incomediary.com/) | — | — |
-| [Index.co](https://index.co/) | — | — |
-| [Indie Hackers](https://www.indiehackers.com/products) | — | — |
-| [IndieNeed](https://indieneed.com) | — | — |
-| [IndieTools](https://www.indietools.app/) | — | — |
-| [Indiewire](https://indiewire.com) | 13,298 | 4,500,000 |
-| [Infed.org](https://infed.org) | — | — |
-| [Inspiration Feed](https://inspirationfeed.com/) | — | — |
-| [Investing](https://investing.com) | 446 | 124,500,000 |
-| [INVESTORS, VENTURE CAPITAL &amp; ANGEL INVESTORS](https://www.facebook.com/groups/163532644363920/) | — | — |
-| [iOS Developers HQ](https://ios-developers.io/) | — | — |
-| [iosstack-friends](https://iosstack-friends.signup.team/) | — | — |
-| [iphone Life](http://www.iphonelife.com/) | 170,871 | 329,100 |
-| [It's FOSS](https://itsfoss.com) | 82,930 | 758,800 |
-| [IT/MSP Entrepreneurs](https://www.facebook.com/groups/itentrepreneurship/) | — | — |
-| [iTechCode](https://itechcode.com) | — | — |
-| [Kevin MD](https://www.kevinmd.com/) | 339,789 | 132,100 |
-| [Keyanalyzer](https://www.keyanalyzer.com/submit-guest-posts/) | — | — |
-| [Killer App Review](http://www.killerappreview.com/) | — | — |
-| [KillerStartups](https://killerstartups.com/how-to-submit/) | — | 255 |
-| [kumu. io](https://kumu.io/) | — | — |
-| [Launch](https://launch.chat/) | — | — |
-| [LaunchAF](https://launchaf.com) | — | — |
-| [Launched!](https://launched.io) | — | — |
-| [Launching Next](https://www.launchingnext.com/) | — | — |
-| [Launchit](https://launchit.site) | — | — |
-| [LaunchRanked](https://launchranked.com) | — | — |
-| [Legit Entrepreneurship 2021](https://www.facebook.com/groups/WorkAtHome2017/) | — | — |
-| [LibHunt](https://libhunt.com) | 168,074 | 247,000 |
-| [Life Hacker](https://lifehacker.com) | 18,051 | 4,300,000 |
-| [Life in lofi](http://lifeinlofi.com/) | — | — |
-| [Lifehacks](https://lifehacks.com) | — | — |
-| [LinuxLinks](https://linuxlinks.com) | — | — |
-| [London Entrepreneurs and Startup Network](https://www.facebook.com/groups/LONSONESN/) | — | — |
-| [Mac Stories](http://www.macstories.net/) | 301,240 | 166,800 |
-| [Machine Learning Group](https://machine-learning-group.herokuapp.com/) | — | — |
-| [Maclife](http://www.maclife.com/) | — | — |
-| [Mactrast](http://www.mactrast.com/) | 452,560 | 70,600 |
-| [Macworld](http://www.macworld.co.uk/) | 48,960 | 1,600,000 |
-| [Mailjet](https://www.mailjet.com/contributor-guidelines/) | — | 658,300 |
-| [MakeUseOf](http://www.makeuseof.com/) | 16,181 | 5,100,000 |
-| [Making Different](https://www.makingdifferent.com/) | — | — |
-| [Mamamia](https://mamamia.com) | 33,836 | 2,100,000 |
-| [MarketingProfs](https://www.marketingprofs.com/) | 500,777 | 72,100 |
-| [Mashable](https://mashable.com/) | 5,022 | 15,100,000 |
-| [Menuism](https://www.menuism.com/) | — | — |
-| [Mercola](https://www.mercola.com/) | 44,535 | 1,400,000 |
-| [Metalsmith](https://metalsmith-slack.herokuapp.com/) | — | — |
-| [Meteor Chef](http://slack.themeteorchef.com/) | — | — |
-| [MicroLaunch](https://microlaunch.net) | — | — |
-| [Microsoft Azure](https://www.hamsterpad.com/chat/azured) | — | — |
-| [Microsoft Dev Chat](http://msdev.chat/) | — | — |
-| [Millennial Entrepreneur Community](https://www.facebook.com/groups/7daytrepchallenge/) | — | — |
-| [Millionaire Mindset &#124; Entrepreneurs Club](https://www.facebook.com/groups/bizeducator/) | — | — |
-| [Mind Body Green](https://www.mindbodygreen.com/) | 27,732 | 2,500,000 |
-| [MindTheProduct](http://slack.mindtheproduct.com/) | — | — |
-| [ModDB](https://www.moddb.com/) | 6,416 | 7,300,000 |
-| [Modern Mom](https://modernmom.com) | 4,138,760 | 3,100 |
-| [Monax Library](https://monax.io/2016/08/08/the-marmot-den-open-for-business/) | — | — |
-| [Money Crashers](https://www.moneycrashers.com/) | 577,809 | 69,700 |
-| [Money Mini Blog](https://moneyminiblog.com/) | — | — |
-| [Money Saving Mom](https://moneysavingmom.com/) | 143,395 | 338,300 |
-| [Mookychick](https://mookychick.com) | — | — |
-| [Mother Earth Living](https://www.motherearthliving.com/) | — | — |
-| [MotionDesign](http://hashtagmotiondesign.com/) | — | — |
-| [NachoNacho](https://nachonacho.com/seller) | — | — |
-| [Netted](https://www.netted.net/) | — | — |
-| [New-Startups](http://www.new-startups.com/) | — | — |
-| [NextBigWhat](https://submit.nextbigwhat.com/) | — | — |
-| [Nocode](https://twitter.com/i/communities/1471364264388669440) | — | — |
-| [Node.js](http://nodeslackers.io/) | — | — |
-| [Northcutt](https://northcutt.com/guest-editorial-policies/) | — | — |
-| [Oilprice](https://oilprice.com) | 5,123 | 18,000,000 |
-| [One Green Planet](https://www.onegreenplanet.org/) | — | — |
-| [Open Hub](https://openhub.net) | — | — |
-| [Open Launch](https://open-launch.com) | — | — |
-| [Open Minded Innovations](http://join.openmindedinnovations.com/) | — | — |
-| [Open Source Software Directory](https://opensourcesoftwaredirectory.com) | — | — |
-| [Open Swift](http://slack.swiftx.io/) | — | — |
-| [OpenAlternative](https://openalternative.co) | — | — |
-| [OpenContrail](http://slack.opencontrail.org/) | — | — |
-| [OpenFuture AI](https://openfuture.ai) | 942,996 | 33,600 |
-| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 |
-| [OSS Insight](https://ossinsight.io) | 385,620 | 97,200 |
-| [Outbrain](https://www.outbrain.com/) | — | 145,900,000 |
-| [Pando Daily](https://pando.com/) | — | — |
-| [Peerlist](https://peerlist.io/scroll) | — | — |
-| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 |
-| [PeerPush](https://peerpush.com) | — | — |
-| [Pick The Brain](https://www.pickthebrain.com/blog/) | — | — |
-| [PitchWall](https://pitchwall.co/) | — | — |
-| [Platform.sh](https://platform.sh) | — | — |
-| [Pocket full of Apps](http://pocketfullofapps.com/) | — | — |
-| [Pole Position Marketing](https://www.polepositionmarketing.com/emp/write-for-us/) | — | — |
-| [PouchDB](http://slack.pouchdb.com/) | — | — |
-| [PragProg](https://pragprog.com) | 476,952 | 71,400 |
-| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 |
-| [Product Hunt Slack Community](http://www.phglobal.co/) | — | — |
-| [Product Manager HQ](https://www.productmanagerhq.com/join-the-community/) | — | — |
-| [Product School](https://www.productschool.com/slack-community/) | — | — |
-| [Psychology Today](https://www.psychologytoday.com/us) | 2,691 | 20,000,000 |
-| [Python Developers](https://pythondevelopers.herokuapp.com/) | — | — |
-| [r/AccountingDepartment](https://www.reddit.com/r/AccountingDepartment) | — | — |
-| [r/advancedentrepreneur](https://www.reddit.com/r/advancedentrepreneur) | — | — |
-| [r/Advertising](https://www.reddit.com/r/Advertising) | — | — |
-| [r/alphaandbetausers](https://www.reddit.com/r/alphaandbetausers) | — | — |
-| [r/AskMarketing](https://www.reddit.com/r/AskMarketing) | — | — |
-| [r/Business\_Ideas](https://www.reddit.com/r/Business_Ideas) | — | — |
-| [r/Businessideas](https://www.reddit.com/r/Businessideas) | — | — |
-| [r/CopyWriting](https://www.reddit.com/r/CopyWriting) | — | — |
-| [r/coupons](https://www.reddit.com/r/coupons) | — | — |
-| [r/Crowdfunding](https://www.reddit.com/r/Crowdfunding) | — | — |
-| [r/eCommerce](https://www.reddit.com/r/eCommerce) | — | — |
-| [r/EmailMarketing](https://www.reddit.com/r/EmailMarketing) | — | — |
-| [r/Entrepreneur](https://www.reddit.com/r/Entrepreneur) | — | — |
-| [r/EntrepreneurRideAlong/](https://www.reddit.com/r/EntrepreneurRideAlong) | — | — |
-| [r/GrowMyBusiness](https://www.reddit.com/r/GrowMyBusiness) | — | — |
-| [r/GrowthHacking](https://www.reddit.com/r/GrowthHacking) | — | — |
-| [r/HWStartups](https://www.reddit.com/r/HWStartups) | — | — |
-| [r/indiebiz](https://www.reddit.com/r/indiebiz) | — | — |
-| [r/Kickstarter](https://www.reddit.com/r/Kickstarter) | — | — |
-| [r/LadyBusiness](https://www.reddit.com/r/LadyBusiness) | — | — |
-| [r/MadeThis](https://www.reddit.com/r/MadeThis) | — | — |
-| [r/Marketing](https://www.reddit.com/r/marketing) | — | — |
-| [r/NoCodeSaaS/](https://www.reddit.com/r/NoCodeSaaS) | — | — |
-| [r/Plugyourproduct](https://www.reddit.com/r/Plugyourproduct) | — | — |
-| [r/RantsFromRetail](https://www.reddit.com/r/RantsFromRetail) | — | — |
-| [r/Restaurateur](https://www.reddit.com/r/Restaurateur) | — | — |
-| [r/Retail](https://www.reddit.com/r/Retail) | — | — |
-| [r/Roastmystartup](https://www.reddit.com/r/roastmystartup) | — | — |
-| [r/Sales](https://www.reddit.com/r/Sales) | — | — |
-| [r/SmallBusiness](https://www.reddit.com/r/SmallBusiness) | — | — |
-| [r/SocialMedia](https://www.reddit.com/r/SocialMedia) | — | — |
-| [r/startup](https://www.reddit.com/r/startup) | — | — |
-| [r/startup\_resources](https://www.reddit.com/r/startup_resources) | — | — |
-| [r/Startups](https://www.reddit.com/r/Startups) | — | — |
-| [r/startups\_promotion/](https://www.reddit.com/r/startups_promotion) | — | — |
-| [r/streetwearstartup](https://www.reddit.com/r/streetwearstartup) | — | — |
-| [r/sweatystartup](https://www.reddit.com/r/sweatystartup) | — | — |
-| [r/VentureCapital](https://www.reddit.com/r/VentureCapital) | — | — |
-| [r/VenturedCapital](https://www.reddit.com/r/VenturedCapital) | — | — |
-| [r/WebMarketing](https://www.reddit.com/r/WebMarketing) | — | — |
-| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 |
-| [Razorianfly](http://razorianfly.com/) | — | — |
-| [ReactJS](https://slack.reactjsnews.com/) | — | — |
-| [Readwrite](https://readwrite.com) | 897,275 | 38,100 |
-| [Reddit r/indiehackers](https://www.reddit.com/r/indiehackers) | — | — |
-| [Reddit r/SaaS](https://www.reddit.com/r/SaaS) | — | — |
-| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — |
-| [Reddit r/webhosting](https://www.reddit.com/r/webhosting) | — | — |
-| [Reddit r/WordPress](https://www.reddit.com/r/Wordpress) | — | — |
-| [Redmondpie](http://www.redmondpie.com/) | 252,726 | 200,400 |
-| [Reindex](http://slack.reindex.io/) | — | — |
-| [Remote Tools](https://remote.tools/) | — | — |
-| [SaaS Comunity](http://saasalliance.com/) | — | — |
-| [SaaS Cubes](https://saascubes.com) | — | — |
-| [SaaS Database](https://saasdatabase.net) | — | — |
-| [SaaSGenius](https://saasgenius.com) | — | — |
-| [SaaSHub](https://www.saashub.com/) | — | — |
-| [SaaSPedia](https://saaspedia.io) | — | — |
-| [SaaSworthy](https://saasworthy.com) | — | — |
-| [Saveur](https://www.saveur.com/) | 120,830 | 439,000 |
-| [Scotch.io](https://scotch.io) | — | — |
-| [Search Engine People](https://www.searchenginepeople.com/blog) | — | — |
-| [Sheswanderful](https://sheswanderful.com/) | — | — |
-| [Shilpa Ahuja](https://shilpaahuja.com/) | — | — |
-| [Shout Me Loud](https://www.shoutmeloud.com/) | — | — |
-| [Sidehunt](https://sidehunt.io/) | — | — |
-| [SideProjectors](https://sideprojectors.com) | — | — |
-| [SignUpFirst](https://www.startupranking.com/signupfirst) | — | — |
-| [Silicon Prairie Tech](http://siliconprairietech.com/invite) | — | — |
-| [Slant](https://slant.co) | — | — |
-| [Slate Technology](http://www.slate.com/) | — | — |
-| [Smaillbiz](http://hashtagsmallbiz.com/) | — | — |
-| [Small Business Ideas](https://www.facebook.com/groups/1503621453039211/) | — | — |
-| [Small Business Networking](https://www.facebook.com/groups/117547242139482) | — | — |
-| [Small Business Owners Australia](https://www.facebook.com/groups/1257990327655627/) | — | — |
-| [Small Business Owners Networking](https://www.facebook.com/groups/217671642075661/) | — | — |
-| [Small Business Owners United](https://www.facebook.com/groups/sbownersunited) | — | — |
-| [Small Business USA](https://www.facebook.com/groups/163608897894154) | — | — |
-| [Small Businesses](https://www.facebook.com/groups/smallbuz) | — | — |
-| [Small Capital Business Ideas Post Here](https://www.facebook.com/groups/SmallCapitalBusinessIdeasPostHere) | — | — |
-| [SmallBizClub](https://smallbizclub.com) | — | — |
-| [Smol Launch](https://smollaunch.com) | — | — |
-| [SoCal Business Owners](https://www.facebook.com/groups/socalbusinessowners/) | — | — |
-| [Social Media Examiner](https://www.socialmediaexaminer.com/writers/) | 373,605 | 112,000 |
-| [Socket.io](https://socket.io) | — | — |
-| [Software Advice](https://softwareadvice.com) | — | — |
-| [SoftwareSuggest](https://softwaresuggest.com) | — | — |
-| [SourceForge](https://sourceforge.net) | — | — |
-| [Spec Network](https://spec.fm/) | — | — |
-| [Springwise](https://springwise.com/submit-an-innovation/) | — | — |
-| [Stacker News](https://stacker.news) | 861,996 | 37,300 |
-| [StackShare](https://stackshare.io) | — | — |
-| [StackSocial](https://www.stackcommerce.com/advertise) | 42,543 | 1,200,000 |
-| [Stamplay](https://slackinvites.stamplayapp.com/) | — | — |
-| [Start Up Business Help and Advice UK](https://www.facebook.com/groups/startupbusinesshelp/) | — | — |
-| [Start Your Own Business &amp; Project Ideas.](https://www.facebook.com/groups/761188573945900) | — | — |
-| [Startup Buffer](https://startupbuffer.com) | — | — |
-| [Startup Chat](http://startupfoundation.co/chat/) | — | — |
-| [Startup Community](https://twitter.com/i/communities/1471580197908586507) | — | — |
-| [Startup Ranking](https://startupranking.com) | — | — |
-| [Startup Stash](https://startupstash.com) | — | — |
-| [Startup Study Group](http://startupstudygroup.com/slack/) | — | — |
-| [Startup Tile](https://startuptile.com) | — | — |
-| [StartupBase](https://startupbase.io) | — | — |
-| [Startupbeat](http://startupbeat.com/) | 2,973,631 | 5,400 |
-| [StartupBros Blog](https://startupbros.com) | — | — |
-| [StartupNation](https://startupnation.com) | 1,617,728 | 15,300 |
-| [startupresources.io](https://startupresources.io/) | — | — |
-| [Startups, Small Business, Self Employed, Entrepreneurs, Investors, Fintech](https://www.facebook.com/groups/170655433585219/) | — | — |
-| [Startups.fyi](https://startups.fyi) | — | — |
-| [StartupWizz](http://www.startupwizz.com/submit-a-startup/) | — | — |
-| [Stompstart](https://stompstart.com/) | — | — |
-| [Success Mindset – Small business Owners, Start-ups &amp; Entrepreneurs](https://www.facebook.com/groups/2115792128697507) | — | — |
-| [Successful Female Entrepreneurs](https://www.facebook.com/groups/successfulfemaleentrepreneurs/) | — | — |
-| [Superb Crew](http://www.superbcrew.com/) | 960,607 | 32,400 |
-| [SuperLaunch](https://superlaunch.io) | — | — |
-| [Support Driven](https://supportdriven.com/support-driven-chat/) | — | — |
-| [Swift-lang](http://swift-lang.schwa.io/) | — | — |
-| [T Nation.](https://www.t-nation.com/) | 117,473 | 394,400 |
-| [Talkandroid](http://www.talkandroid.com/) | 286,879 | 174,600 |
-| [Teach.com](https://teach.com) | — | — |
-| [Tech in Asia](https://www.techinasia.com/) | 100,903 | 475,400 |
-| [TechCrunch](http://techcrunch.com/tips/) | 9,165 | 8,600,000 |
-| [Techli:](http://techli.com/) | — | — |
-| [TechLila](https://techlila.com) | — | — |
-| [TechMaster](https://techmasters.chat/) | — | — |
-| [Techmod](https://techmod.com) | — | — |
-| [TechRadar](https://www.techradar.com/how-to/how-to-pitch-your-ideas-to-techradar) | 5,810 | 12,200,000 |
-| [Techwalls](https://techwalls.com) | 507,952 | 79,700 |
-| [Telescope](http://slack.telescopeapp.org/) | — | — |
-| [The Blog Herald](https://www.blogherald.com/contact-us/) | — | — |
-| [The Disruptive Entrepreneurs Community](https://www.facebook.com/groups/DisruptiveEntrepreneursCommunity) | — | — |
-| [The Foodellers](https://thefoodellers.com/en/) | — | — |
-| [The Master Cleanse](https://themastercleanse.com/) | — | — |
-| [The Pie News](https://thepienews.com/) | 228,384 | 225,800 |
-| [The Planet D](https://theplanetd.com/) | 1,012,868 | 29,000 |
-| [The Register UK](http://www.theregister.co.uk/) | 26,669 | 2,800,000 |
-| [The Rising Tide Society](https://www.facebook.com/groups/therisingtidesociety/) | — | — |
-| [The SITS Girls](https://www.thesitsgirls.com/submit-blog-post-get-featured/) | — | — |
-| [The Tech Block](http://thetechblock.com/) | — | — |
-| [The University of Texas](https://www.utexas.edu/) | 3,577 | 13,400,000 |
-| [ThemeCircle](https://themecircle.com) | — | — |
-| [Tidy Repo](https://tidyrepo.com/) | — | — |
-| [TinyLaunch](https://www.tinylaunch.com/) | 423,785 | 89,500 |
-| [Todays Mama](https://todaysmama.com) | — | — |
-| [ToolFinder](https://toolfinder.wiki) | — | — |
-| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 |
-| [ToolsForCreators](https://toolsforcreators.com) | — | — |
-| [Touch Arcade.com](http://toucharcade.com/) | — | — |
-| [Touch my Apps](http://www.touchmyapps.com/) | — | — |
-| [Trello Community on Slack](http://info.trello.com/community/) | — | — |
-| [Tribe of UNSTOPPABLES](https://www.facebook.com/groups/2080754075505322) | — | — |
-| [Tricky Enough](https://www.trickyenough.com/write-for-us/) | — | — |
-| [Trustpilot](https://trustpilot.com) | 634 | 81,100,000 |
-| [TrustRadius](https://www.trustradius.com/) | — | — |
-| [Tutorful](https://tutorful.com) | 169,304 | 237,400 |
-| [tvOS](http://tvos-developers.github.io/) | — | — |
-| [UK Small Businesses Owners](https://www.facebook.com/groups/uksmallbusinessowners/) | — | — |
-| [UNDER CONSTRUCTION PAGE](https://underconstructionpage.com/) | — | — |
-| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 |
-| [Uno Directory](https://uno.directory) | — | — |
-| [UpLabs](http://www.uplabs.com/chat) | — | — |
-| [Venture Village](http://venturevillage.eu/) | — | — |
-| [VentureBeat](https://venturebeat.com) | 74,011 | 921,300 |
-| [VentureBeat Profiles](https://www.vbprofiles.com/) | — | — |
-| [VueJS](https://vueslack.com/) | — | — |
-| [Wall Street Journal](https://www.wsj.com/) | 664 | 81,700,000 |
-| [WebCurate](https://webcurate.co) | — | — |
-| [Well-being secrets](https://www.well-beingsecrets.com/) | — | — |
-| [Wellfound](https://wellfound.com) | 9,303 | 4,700,000 |
-| [WhrMarketing](https://www.whrmarketing.com/write-for-us/) | — | — |
-| [Wired](http://www.wired.com/) | 6,486 | 12,300,000 |
-| [Wise Bread](https://wisebread.com) | 345,192 | 134,700 |
-| [Women Helping Women Entrepreneurs](https://www.facebook.com/groups/womenbizowners/) | — | — |
-| [Women in Technology](http://witchat.github.io/) | — | — |
-| [Working Mother](https://workingmother.com) | — | — |
-| [WP Newsify](https://wpnewsify.com/) | — | — |
-| [WP Sauce](https://wpsauce.com/) | — | — |
-| [WВC](http://wdc-slack-inviter.mybluemix.net/) | — | — |
-| [zeit.co](https://zeit.chat/) | — | — |
-| [Zewo](http://slack.zewo.io/) | — | — |
+Domain Rating by [Ahrefs](https://ahrefs.com/).
+
+| Site | Global rank | Estimated monthly visits | DR3 | DR4 |
+| --- | ---: | ---: | ---: | ---: |
+| [/r/thesidehustle/](https://www.reddit.com/r/thesidehustle) | — | — | — | — |
+| [148 Apps](http://www.148apps.com/) | — | — | 71 | 72 |
+| [A-Frame](https://aframevr-slack.herokuapp.com/) | — | — | 91 | 13 |
+| [Addicted 2 Success](https://addicted2success.com/) | 513,581 | 76,100 | 69 | 66 |
+| [ADDitude Magazine](https://www.additudemag.com/) | 36,370 | 1,900,000 | 83 | 80 |
+| [AlternativeTo](https://alternativeto.net) | — | — | 83 | 80 |
+| [Amateurpreneur](http://amateurpreneur-invite.herokuapp.com/) | — | — | 91 | 3.4 |
+| [American Entrepreneurs (Business Networking in the United States)](https://www.facebook.com/groups/1097268903625200/) | — | — | — | — |
+| [Android App Makers](https://www.hamsterpad.com/chat/androidappmakers) | — | — | — | — |
+| [Android Apps Review](http://www.androidappsreview.com/) | — | — | 26 | 28 |
+| [Android Authority](http://androidauthority.com/) | 14,120 | 5,800,000 | 86 | 84 |
+| [Android Chat](https://androidchat.co/) | — | — | 7 | 0 |
+| [Android Police](http://www.androidpolice.com/) | 16,508 | 4,700,000 | 83 | 79 |
+| [Android Rundown](http://www.androidrundown.com/) | — | — | 38 | 26 |
+| [Android United](http://android-united.community/) | — | — | 16 | 6 |
+| [Androidpit](https://www.androidpit.com/) | — | — | 71 | 70 |
+| [AngelList](https://www.angellist.com/) | 108,999 | 390,700 | 78 | 70 |
+| [AngularAttack](https://www.angularattack.com/slack) | — | — | 27 | 0 |
+| [AngularBeers](http://slackin.angularbeers.org/) | — | — | — | — |
+| [Ansible Network](http://www.ansiblenetwork.org/) | — | — | 0.5 | 0 |
+| [API List](https://apilist.fun) | — | — | 37 | 18 |
+| [App shopper](http://appshopper.com/) | — | — | 64 | 42 |
+| [Appbite](http://www.appbite.com/) | — | — | 22 | 12 |
+| [Apple Insider](http://appleinsider.com/) | 38,322 | 1,900,000 | 84 | 87 |
+| [Apple n Apps](http://applenapps.com/) | — | — | 42 | 37 |
+| [Apps and Hats](http://www.appsandhats.com/) | — | — | 14 | 0 |
+| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | — | — |
+| [Arizona State University](https://www.asu.edu/) | 2,711 | 15,200,000 | 90 | 77 |
+| [Ask Your Android:](http://www.askyourandroid.com/) | — | — | 16 | 8 |
+| [Aura++](https://auraplusplus.com) | — | — | 74 | 74 |
+| [Awesome Self-Hosted](https://awesome-selfhosted.net/) | — | — | 56 | 38 |
+| [AWS](https://www.hamsterpad.com/chat/reinvent2015) | — | — | — | — |
+| [B2B Stack](https://b2bstack.com.br) | — | — | — | — |
+| [B2Bmarketing](https://www.b2bmarketing.net/en-gb/get-involved) | — | — | — | — |
+| [BabelJS](https://slack.babeljs.io/) | — | — | — | — |
+| [Baby Center](https://babycenter.com) | 10,621 | 6,300,000 | — | — |
+| [Beezzly](https://beezzly.com) | — | — | — | — |
+| [Benchmark](https://www.benchmarkemail.com/) | — | 242,500 | — | — |
+| [BetaBound](https://www.centercode.com/betabound) | — | — | — | — |
+| [BetaList](https://betalist.com) | 146,676 | 274,200 | — | — |
+| [Biggerpockets](https://biggerpockets.com) | 69,368 | 672,200 | — | — |
+| [BILLIONAIRES MINDSET](https://www.facebook.com/groups/137883027053456/) | — | — | — | — |
+| [Bizglide](https://bizglide.in/write-for-us.php) | — | — | — | — |
+| [Black Entrepreneurs United](https://www.facebook.com/groups/2066801190056697/) | — | — | — | — |
+| [Black Entrepreneurs Worldwide](https://www.facebook.com/groups/BlackEntrepreneurNetwork) | — | — | — | — |
+| [Blissfully Domestic](http://blissfullydomestic.com/) | — | — | — | — |
+| [Boarding Area](https://boardingarea.com/) | 105,603 | 618,400 | — | — |
+| [BoroJS](http://slack.borojs.com/) | — | — | — | — |
+| [Build In Public](https://twitter.com/i/communities/1495042358068477955) | — | — | — | — |
+| [BuiltWith](https://builtwith.com) | 39,983 | 1,400,000 | — | — |
+| [Business And Entrepreneurship Ideas – Combating Unemployment](https://www.facebook.com/groups/512513202898373) | — | — | — | — |
+| [Business from Home](https://www.facebook.com/groups/businessfh/) | — | — | — | — |
+| [Business Owners in USA/Canada](https://www.facebook.com/groups/500640940273535/) | — | — | — | — |
+| [Cafemom](https://cafemom.com) | 72,432 | 790,800 | — | — |
+| [Capterra](https://capterra.com) | — | — | — | — |
+| [Cloud Foundry](https://slack.cloudfoundry.org/) | — | — | — | — |
+| [Cloud Native Computing Foundation](https://slack.cncf.io/) | — | — | — | — |
+| [Clutch](https://clutch.co) | 27,597 | 2,300,000 | — | — |
+| [Codeberg](https://codeberg.org) | 26,204 | 2,200,000 | — | — |
+| [CollabHub](http://collabhub.techjobs.me/) | — | — | — | — |
+| [ConfettiSaaS](https://confettisaas.com) | — | — | — | — |
+| [Console.dev](https://console.dev) | 2,076,329 | — | — | — |
+| [Content Marketing Institute](https://contentmarketinginstitute.com/blog/blog-guidelines/) | 559,946 | 67,200 | — | — |
+| [CoSchedule](https://coschedule.com/blog/write-for-us) | 222,478 | 163,100 | — | — |
+| [CosmoBC](https://cosmobc.com/) | — | — | — | — |
+| [Craft Gossip](https://craftgossip.com) | 141,663 | 394,700 | — | — |
+| [Craftbits](https://craftbits.com) | — | — | — | — |
+| [Crazy About Starup](http://crazyaboutstartups.com/) | — | — | — | — |
+| [Creately](https://creately.com) | — | 908,900 | — | — |
+| [Creative bloq](https://www.creativebloq.com/) | 42,893 | 1,800,000 | — | — |
+| [CreativeTribes](http://creativetribes.co/) | — | — | — | — |
+| [Crozdesk](https://crozdesk.com) | — | — | — | — |
+| [Crunchbase](https://crunchbase.com) | — | — | — | — |
+| [CuteHR](https://cutehr.com) | — | — | — | — |
+| [Daily News](https://dailynews.com) | 87,009 | 772,400 | — | — |
+| [Darren Brown's Business Networking Community](https://www.facebook.com/groups/248098146065894) | — | — | — | — |
+| [Data Discourse](https://datadiscourse.herokuapp.com/) | — | — | — | — |
+| [Data Quest](https://www.dataquest.io/chat) | — | — | — | — |
+| [Dataparis](http://datageeks.herokuapp.com/) | — | — | — | — |
+| [deasilex.com](https://deasilex.com) | — | — | — | — |
+| [Designer News](https://designernews.co/submit) | — | — | — | — |
+| [DEV Community](https://dev.to/t/showdev) | — | — | — | — |
+| [Dev Resources](https://devresources.info) | — | — | — | — |
+| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | — | — |
+| [DevSuite](https://devsuite.com) | — | — | — | — |
+| [Digital Artisans](http://www.artisans.digital/) | — | — | 2.5 | 0 |
+| [Digital Gpoint](https://www.digitalgpoint.com/submit-your-post-with-us/) | — | — | — | — |
+| [Digital Nomad Entrepreneurs](https://www.facebook.com/groups/digitalnomadentrepreneurs/) | — | — | — | — |
+| [Digital Nomads &amp; Entrepreneurs](https://www.facebook.com/groups/cocktailswithjse/) | — | — | — | — |
+| [Direct2App](https://www.direct2app.com/) | — | — | — | — |
+| [Disney Food Blog](https://www.disneyfoodblog.com/) | 59,662 | 1,000,000 | — | — |
+| [Django Developers](http://django-developers.herokuapp.com/) | — | — | — | — |
+| [EarlyHunt](https://earlyhunt.com/submit) | — | — | — | — |
+| [EdgeJS](https://webtask.it.auth0.com/api/run/tjanczuk/edgejs-slack-invite) | — | — | — | — |
+| [Edreams](https://www.edreams.com/) | 20,133 | 2,200,000 | — | — |
+| [Edutopia](https://edutopia.com) | 58,483 | 1,200,000 | — | — |
+| [eLearn Magazine](https://elearnmag.acm.org/) | — | — | — | — |
+| [Elephant Journal](https://www.elephantjournal.com/) | 152,761 | 346,900 | — | — |
+| [EmberJS](https://ember-community-slackin.herokuapp.com/) | — | — | — | — |
+| [Engadget](http://www.engadget.com/) | 11,706 | 6,600,000 | — | — |
+| [Entrepreneur](https://www.facebook.com/groups/Entrepreneurstory/) | — | — | — | — |
+| [Entrepreneur](https://entrepreneur.com) | 44,841 | 1,600,000 | — | — |
+| [Entrepreneurs](https://www.facebook.com/groups/entrepreneurA1) | — | — | — | — |
+| [Entrepreneurs](https://www.facebook.com/groups/entrepreneursonline/) | — | — | — | — |
+| [Entrepreneurs and Start-Ups](https://www.facebook.com/groups/BOESU/) | — | — | — | — |
+| [Entrepreneurs Club](https://www.facebook.com/groups/530833123782660/) | — | — | — | — |
+| [Entrepreneurs of Valuetainment](https://www.facebook.com/groups/242687019576644) | — | — | — | — |
+| [Entrepreneurs Only](https://www.facebook.com/groups/entrepreneursonly4u/) | — | — | — | — |
+| [Entrepreneurs Worldwide](https://www.facebook.com/groups/usahawannetworkmarketing/) | — | — | — | — |
+| [Entrepreneurs – Lets build together](https://www.facebook.com/groups/entrepreneursletsbuildtogether) | — | — | — | — |
+| [Entrepreneurs, Startup &amp; Business Association of New York](https://www.facebook.com/groups/NYCESN/) | — | — | — | — |
+| [Entrepreneurship For The Masses](https://www.facebook.com/groups/603124566455283) | — | — | — | — |
+| [EU-Startups](https://www.eu-startups.com/directory/) | — | — | — | — |
+| [F6S](https://f6s.com) | 42,681 | 1,100,000 | — | — |
+| [Facebook Blueprint Certification Prep](https://www.facebook.com/groups/1230029890426612) | — | — | — | — |
+| [Fastcompany](http://www.fastcompany.com/) | 17,470 | 4,100,000 | — | — |
+| [Fazier](https://fazier.com) | 413,644 | 98,200 | — | — |
+| [FemaleFounders](http://hashtagfemalefounders.com/) | — | — | — | — |
+| [FinancesOnline](https://financesonline.com/add-product) | — | — | — | — |
+| [Firebase](https://firebase-community.appspot.com/) | — | — | — | — |
+| [Food Matters](https://www.foodmatters.com/) | — | — | — | — |
+| [Fooddive](https://www.fooddive.com/) | 204,581 | 268,700 | — | — |
+| [Forbes](https://forbes.com) | 1,193 | 57,200,000 | — | — |
+| [Forbes Technology](http://www.forbes.com/technology/) | — | — | — | — |
+| [FOSS Post](https://fosspost.org) | — | — | — | — |
+| [Founded X](http://foundedx.com/) | — | — | — | — |
+| [Foundr](https://foundr.com) | 390,774 | 94,900 | — | — |
+| [Fox nomad](https://foxnomad.com/) | — | — | — | — |
+| [Free Apps Arcade](http://freeappsarcade.com/) | — | — | — | — |
+| [free-for.dev](https://free-for.dev) | — | — | — | — |
+| [Frontend Developers](http://frontenddevelopers.org/) | — | — | — | — |
+| [Futurepedia](https://futurepedia.io) | 97,322 | 527,700 | — | — |
+| [G2](https://www.g2.com/) | — | — | — | — |
+| [George Papatheodorou Blog](https://georgepapatheodorou.com/submit-guest-post/) | — | — | — | — |
+| [GetApp](https://getapp.com) | — | — | — | — |
+| [Getresponse](https://getresponse.com) | 23,704 | 2,200,000 | — | — |
+| [Getting Smart](https://www.gettingsmart.com/) | — | — | — | — |
+| [GitHub Awesome Lists](https://github.com/sindresorhus/awesome) | — | — | — | — |
+| [GitLab Explore](https://gitlab.com/explore) | — | — | — | — |
+| [Gizmodo](http://www.gizmodo.com/) | 5,979 | 12,200,000 | — | — |
+| [Global Entrepreneurs](https://www.facebook.com/groups/754292988056788/) | — | — | — | — |
+| [Global Entrepreneurs Connect Fellows International](https://www.facebook.com/groups/rccgent/) | — | — | — | — |
+| [Global Grass Hopper](https://globalgrasshopper.com/) | — | — | — | — |
+| [Go Abroad](https://goabroad.com) | 137,059 | 358,700 | — | — |
+| [GoodFirms](https://goodfirms.co) | — | — | — | — |
+| [Google Cloud Platform Community](https://gcp-slack.appspot.com/) | — | — | — | — |
+| [Gophers](https://gophersinvite.herokuapp.com/) | — | — | — | — |
+| [Gophers Community](https://docs.google.com/forms/d/e/1FAIpQLScNsNXbz2SCLH5hVNoZS0C70nPAXv730SW9F3K1g6iVvlcUTg/viewform?fbzx=4754263898376949596#start=invite) | — | — | — | — |
+| [Guardian Technology](http://www.theguardian.com/uk/technology) | — | — | — | — |
+| [HackClub](https://slack.hackclub.com/) | — | — | — | — |
+| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | — | — |
+| [Hardware Theory](https://notiontheory.typeform.com/to/ulowZV) | — | — | — | — |
+| [Hashnode](https://hashnode.com) | 108,534 | 344,900 | — | — |
+| [HashtagAndroid](http://www.hashtagandroid.net/) | — | — | — | — |
+| [Health Line](https://healthline.com) | 1,214 | 38,300,000 | — | — |
+| [Health Resource 4u](https://www.healthresource4u.com/) | — | — | — | — |
+| [Hongkiat](https://hongkiat.com) | 285,035 | 160,800 | — | — |
+| [Hostel Bookers](https://hostelbookers.com) | — | — | — | — |
+| [HubSpot](https://hubspot.com) | 562 | 44,100,000 | — | — |
+| [HuffPost](https://www.huffpost.com/) | 1,857 | 34,200,000 | — | — |
+| [iamwire](http://www.iamwire.com/) | — | — | — | — |
+| [ifanzine](http://ifanzine.com/) | — | — | — | — |
+| [imore](http://www.imore.com/) | — | — | — | — |
+| [INC Magazine](https://www.inc.com/) | 17,984 | 4,100,000 | — | — |
+| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | — | — |
+| [Income Diary](https://www.incomediary.com/) | — | — | — | — |
+| [Index.co](https://index.co/) | — | — | — | — |
+| [Indie Hackers](https://www.indiehackers.com/products) | — | — | — | — |
+| [IndieNeed](https://indieneed.com) | — | — | — | — |
+| [IndieTools](https://www.indietools.app/) | — | — | — | — |
+| [Indiewire](https://indiewire.com) | 13,298 | 4,500,000 | — | — |
+| [Infed.org](https://infed.org) | — | — | — | — |
+| [Inspiration Feed](https://inspirationfeed.com/) | — | — | — | — |
+| [Investing](https://investing.com) | 446 | 124,500,000 | — | — |
+| [INVESTORS, VENTURE CAPITAL &amp; ANGEL INVESTORS](https://www.facebook.com/groups/163532644363920/) | — | — | — | — |
+| [iOS Developers HQ](https://ios-developers.io/) | — | — | — | — |
+| [iosstack-friends](https://iosstack-friends.signup.team/) | — | — | — | — |
+| [iphone Life](http://www.iphonelife.com/) | 170,871 | 329,100 | — | — |
+| [It's FOSS](https://itsfoss.com) | 82,930 | 758,800 | — | — |
+| [IT/MSP Entrepreneurs](https://www.facebook.com/groups/itentrepreneurship/) | — | — | — | — |
+| [iTechCode](https://itechcode.com) | — | — | — | — |
+| [Kevin MD](https://www.kevinmd.com/) | 339,789 | 132,100 | — | — |
+| [Keyanalyzer](https://www.keyanalyzer.com/submit-guest-posts/) | — | — | — | — |
+| [Killer App Review](http://www.killerappreview.com/) | — | — | — | — |
+| [KillerStartups](https://killerstartups.com/how-to-submit/) | — | 255 | — | — |
+| [kumu. io](https://kumu.io/) | — | — | — | — |
+| [Launch](https://launch.chat/) | — | — | — | — |
+| [LaunchAF](https://launchaf.com) | — | — | — | — |
+| [Launched!](https://launched.io) | — | — | — | — |
+| [Launching Next](https://www.launchingnext.com/) | — | — | — | — |
+| [Launchit](https://launchit.site) | — | — | — | — |
+| [LaunchRanked](https://launchranked.com) | — | — | — | — |
+| [Legit Entrepreneurship 2021](https://www.facebook.com/groups/WorkAtHome2017/) | — | — | — | — |
+| [LibHunt](https://libhunt.com) | 168,074 | 247,000 | — | — |
+| [Life Hacker](https://lifehacker.com) | 18,051 | 4,300,000 | — | — |
+| [Life in lofi](http://lifeinlofi.com/) | — | — | — | — |
+| [Lifehacks](https://lifehacks.com) | — | — | — | — |
+| [LinuxLinks](https://linuxlinks.com) | — | — | — | — |
+| [London Entrepreneurs and Startup Network](https://www.facebook.com/groups/LONSONESN/) | — | — | — | — |
+| [Mac Stories](http://www.macstories.net/) | 301,240 | 166,800 | — | — |
+| [Machine Learning Group](https://machine-learning-group.herokuapp.com/) | — | — | — | — |
+| [Maclife](http://www.maclife.com/) | — | — | — | — |
+| [Mactrast](http://www.mactrast.com/) | 452,560 | 70,600 | — | — |
+| [Macworld](http://www.macworld.co.uk/) | 48,960 | 1,600,000 | — | — |
+| [Mailjet](https://www.mailjet.com/contributor-guidelines/) | — | 658,300 | — | — |
+| [MakeUseOf](http://www.makeuseof.com/) | 16,181 | 5,100,000 | — | — |
+| [Making Different](https://www.makingdifferent.com/) | — | — | — | — |
+| [Mamamia](https://mamamia.com) | 33,836 | 2,100,000 | — | — |
+| [MarketingProfs](https://www.marketingprofs.com/) | 500,777 | 72,100 | — | — |
+| [Mashable](https://mashable.com/) | 5,022 | 15,100,000 | — | — |
+| [Menuism](https://www.menuism.com/) | — | — | — | — |
+| [Mercola](https://www.mercola.com/) | 44,535 | 1,400,000 | — | — |
+| [Metalsmith](https://metalsmith-slack.herokuapp.com/) | — | — | — | — |
+| [Meteor Chef](http://slack.themeteorchef.com/) | — | — | — | — |
+| [MicroLaunch](https://microlaunch.net) | — | — | — | — |
+| [Microsoft Azure](https://www.hamsterpad.com/chat/azured) | — | — | — | — |
+| [Microsoft Dev Chat](http://msdev.chat/) | — | — | — | — |
+| [Millennial Entrepreneur Community](https://www.facebook.com/groups/7daytrepchallenge/) | — | — | — | — |
+| [Millionaire Mindset &#124; Entrepreneurs Club](https://www.facebook.com/groups/bizeducator/) | — | — | — | — |
+| [Mind Body Green](https://www.mindbodygreen.com/) | 27,732 | 2,500,000 | — | — |
+| [MindTheProduct](http://slack.mindtheproduct.com/) | — | — | — | — |
+| [ModDB](https://www.moddb.com/) | 6,416 | 7,300,000 | — | — |
+| [Modern Mom](https://modernmom.com) | 4,138,760 | 3,100 | — | — |
+| [Monax Library](https://monax.io/2016/08/08/the-marmot-den-open-for-business/) | — | — | — | — |
+| [Money Crashers](https://www.moneycrashers.com/) | 577,809 | 69,700 | — | — |
+| [Money Mini Blog](https://moneyminiblog.com/) | — | — | — | — |
+| [Money Saving Mom](https://moneysavingmom.com/) | 143,395 | 338,300 | — | — |
+| [Mookychick](https://mookychick.com) | — | — | — | — |
+| [Mother Earth Living](https://www.motherearthliving.com/) | — | — | — | — |
+| [MotionDesign](http://hashtagmotiondesign.com/) | — | — | — | — |
+| [NachoNacho](https://nachonacho.com/seller) | — | — | — | — |
+| [Netted](https://www.netted.net/) | — | — | — | — |
+| [New-Startups](http://www.new-startups.com/) | — | — | — | — |
+| [NextBigWhat](https://submit.nextbigwhat.com/) | — | — | — | — |
+| [Nocode](https://twitter.com/i/communities/1471364264388669440) | — | — | — | — |
+| [Node.js](http://nodeslackers.io/) | — | — | — | — |
+| [Northcutt](https://northcutt.com/guest-editorial-policies/) | — | — | — | — |
+| [Oilprice](https://oilprice.com) | 5,123 | 18,000,000 | — | — |
+| [One Green Planet](https://www.onegreenplanet.org/) | — | — | — | — |
+| [Open Hub](https://openhub.net) | — | — | — | — |
+| [Open Launch](https://open-launch.com) | — | — | — | — |
+| [Open Minded Innovations](http://join.openmindedinnovations.com/) | — | — | — | — |
+| [Open Source Software Directory](https://opensourcesoftwaredirectory.com) | — | — | — | — |
+| [Open Swift](http://slack.swiftx.io/) | — | — | — | — |
+| [OpenAlternative](https://openalternative.co) | — | — | — | — |
+| [OpenContrail](http://slack.opencontrail.org/) | — | — | — | — |
+| [OpenFuture AI](https://openfuture.ai) | 942,996 | 33,600 | — | — |
+| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | — | — |
+| [OSS Insight](https://ossinsight.io) | 385,620 | 97,200 | — | — |
+| [Outbrain](https://www.outbrain.com/) | — | 145,900,000 | — | — |
+| [Pando Daily](https://pando.com/) | — | — | — | — |
+| [Peerlist](https://peerlist.io/scroll) | — | — | — | — |
+| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | — | — |
+| [PeerPush](https://peerpush.com) | — | — | — | — |
+| [Pick The Brain](https://www.pickthebrain.com/blog/) | — | — | — | — |
+| [PitchWall](https://pitchwall.co/) | — | — | — | — |
+| [Platform.sh](https://platform.sh) | — | — | — | — |
+| [Pocket full of Apps](http://pocketfullofapps.com/) | — | — | — | — |
+| [Pole Position Marketing](https://www.polepositionmarketing.com/emp/write-for-us/) | — | — | — | — |
+| [PouchDB](http://slack.pouchdb.com/) | — | — | — | — |
+| [PragProg](https://pragprog.com) | 476,952 | 71,400 | — | — |
+| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | — | — |
+| [Product Hunt Slack Community](http://www.phglobal.co/) | — | — | — | — |
+| [Product Manager HQ](https://www.productmanagerhq.com/join-the-community/) | — | — | — | — |
+| [Product School](https://www.productschool.com/slack-community/) | — | — | — | — |
+| [Psychology Today](https://www.psychologytoday.com/us) | 2,691 | 20,000,000 | — | — |
+| [Python Developers](https://pythondevelopers.herokuapp.com/) | — | — | — | — |
+| [r/AccountingDepartment](https://www.reddit.com/r/AccountingDepartment) | — | — | — | — |
+| [r/advancedentrepreneur](https://www.reddit.com/r/advancedentrepreneur) | — | — | — | — |
+| [r/Advertising](https://www.reddit.com/r/Advertising) | — | — | — | — |
+| [r/alphaandbetausers](https://www.reddit.com/r/alphaandbetausers) | — | — | — | — |
+| [r/AskMarketing](https://www.reddit.com/r/AskMarketing) | — | — | — | — |
+| [r/Business\_Ideas](https://www.reddit.com/r/Business_Ideas) | — | — | — | — |
+| [r/Businessideas](https://www.reddit.com/r/Businessideas) | — | — | — | — |
+| [r/CopyWriting](https://www.reddit.com/r/CopyWriting) | — | — | — | — |
+| [r/coupons](https://www.reddit.com/r/coupons) | — | — | — | — |
+| [r/Crowdfunding](https://www.reddit.com/r/Crowdfunding) | — | — | — | — |
+| [r/eCommerce](https://www.reddit.com/r/eCommerce) | — | — | — | — |
+| [r/EmailMarketing](https://www.reddit.com/r/EmailMarketing) | — | — | — | — |
+| [r/Entrepreneur](https://www.reddit.com/r/Entrepreneur) | — | — | — | — |
+| [r/EntrepreneurRideAlong/](https://www.reddit.com/r/EntrepreneurRideAlong) | — | — | — | — |
+| [r/GrowMyBusiness](https://www.reddit.com/r/GrowMyBusiness) | — | — | — | — |
+| [r/GrowthHacking](https://www.reddit.com/r/GrowthHacking) | — | — | — | — |
+| [r/HWStartups](https://www.reddit.com/r/HWStartups) | — | — | — | — |
+| [r/indiebiz](https://www.reddit.com/r/indiebiz) | — | — | — | — |
+| [r/Kickstarter](https://www.reddit.com/r/Kickstarter) | — | — | — | — |
+| [r/LadyBusiness](https://www.reddit.com/r/LadyBusiness) | — | — | — | — |
+| [r/MadeThis](https://www.reddit.com/r/MadeThis) | — | — | — | — |
+| [r/Marketing](https://www.reddit.com/r/marketing) | — | — | — | — |
+| [r/NoCodeSaaS/](https://www.reddit.com/r/NoCodeSaaS) | — | — | — | — |
+| [r/Plugyourproduct](https://www.reddit.com/r/Plugyourproduct) | — | — | — | — |
+| [r/RantsFromRetail](https://www.reddit.com/r/RantsFromRetail) | — | — | — | — |
+| [r/Restaurateur](https://www.reddit.com/r/Restaurateur) | — | — | — | — |
+| [r/Retail](https://www.reddit.com/r/Retail) | — | — | — | — |
+| [r/Roastmystartup](https://www.reddit.com/r/roastmystartup) | — | — | — | — |
+| [r/Sales](https://www.reddit.com/r/Sales) | — | — | — | — |
+| [r/SmallBusiness](https://www.reddit.com/r/SmallBusiness) | — | — | — | — |
+| [r/SocialMedia](https://www.reddit.com/r/SocialMedia) | — | — | — | — |
+| [r/startup](https://www.reddit.com/r/startup) | — | — | — | — |
+| [r/startup\_resources](https://www.reddit.com/r/startup_resources) | — | — | — | — |
+| [r/Startups](https://www.reddit.com/r/Startups) | — | — | — | — |
+| [r/startups\_promotion/](https://www.reddit.com/r/startups_promotion) | — | — | — | — |
+| [r/streetwearstartup](https://www.reddit.com/r/streetwearstartup) | — | — | — | — |
+| [r/sweatystartup](https://www.reddit.com/r/sweatystartup) | — | — | — | — |
+| [r/VentureCapital](https://www.reddit.com/r/VentureCapital) | — | — | — | — |
+| [r/VenturedCapital](https://www.reddit.com/r/VenturedCapital) | — | — | — | — |
+| [r/WebMarketing](https://www.reddit.com/r/WebMarketing) | — | — | — | — |
+| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | — | — |
+| [Razorianfly](http://razorianfly.com/) | — | — | — | — |
+| [ReactJS](https://slack.reactjsnews.com/) | — | — | — | — |
+| [Readwrite](https://readwrite.com) | 897,275 | 38,100 | — | — |
+| [Reddit r/indiehackers](https://www.reddit.com/r/indiehackers) | — | — | — | — |
+| [Reddit r/SaaS](https://www.reddit.com/r/SaaS) | — | — | — | — |
+| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | — | — |
+| [Reddit r/webhosting](https://www.reddit.com/r/webhosting) | — | — | — | — |
+| [Reddit r/WordPress](https://www.reddit.com/r/Wordpress) | — | — | — | — |
+| [Redmondpie](http://www.redmondpie.com/) | 252,726 | 200,400 | — | — |
+| [Reindex](http://slack.reindex.io/) | — | — | — | — |
+| [Remote Tools](https://remote.tools/) | — | — | — | — |
+| [SaaS Comunity](http://saasalliance.com/) | — | — | — | — |
+| [SaaS Cubes](https://saascubes.com) | — | — | — | — |
+| [SaaS Database](https://saasdatabase.net) | — | — | — | — |
+| [SaaSGenius](https://saasgenius.com) | — | — | — | — |
+| [SaaSHub](https://www.saashub.com/) | — | — | — | — |
+| [SaaSPedia](https://saaspedia.io) | — | — | — | — |
+| [SaaSworthy](https://saasworthy.com) | — | — | — | — |
+| [Saveur](https://www.saveur.com/) | 120,830 | 439,000 | — | — |
+| [Scotch.io](https://scotch.io) | — | — | — | — |
+| [Search Engine People](https://www.searchenginepeople.com/blog) | — | — | — | — |
+| [Sheswanderful](https://sheswanderful.com/) | — | — | — | — |
+| [Shilpa Ahuja](https://shilpaahuja.com/) | — | — | — | — |
+| [Shout Me Loud](https://www.shoutmeloud.com/) | — | — | — | — |
+| [Sidehunt](https://sidehunt.io/) | — | — | — | — |
+| [SideProjectors](https://sideprojectors.com) | — | — | — | — |
+| [SignUpFirst](https://www.startupranking.com/signupfirst) | — | — | — | — |
+| [Silicon Prairie Tech](http://siliconprairietech.com/invite) | — | — | — | — |
+| [Slant](https://slant.co) | — | — | — | — |
+| [Slate Technology](http://www.slate.com/) | — | — | — | — |
+| [Smaillbiz](http://hashtagsmallbiz.com/) | — | — | — | — |
+| [Small Business Ideas](https://www.facebook.com/groups/1503621453039211/) | — | — | — | — |
+| [Small Business Networking](https://www.facebook.com/groups/117547242139482) | — | — | — | — |
+| [Small Business Owners Australia](https://www.facebook.com/groups/1257990327655627/) | — | — | — | — |
+| [Small Business Owners Networking](https://www.facebook.com/groups/217671642075661/) | — | — | — | — |
+| [Small Business Owners United](https://www.facebook.com/groups/sbownersunited) | — | — | — | — |
+| [Small Business USA](https://www.facebook.com/groups/163608897894154) | — | — | — | — |
+| [Small Businesses](https://www.facebook.com/groups/smallbuz) | — | — | — | — |
+| [Small Capital Business Ideas Post Here](https://www.facebook.com/groups/SmallCapitalBusinessIdeasPostHere) | — | — | — | — |
+| [SmallBizClub](https://smallbizclub.com) | — | — | — | — |
+| [Smol Launch](https://smollaunch.com) | — | — | — | — |
+| [SoCal Business Owners](https://www.facebook.com/groups/socalbusinessowners/) | — | — | — | — |
+| [Social Media Examiner](https://www.socialmediaexaminer.com/writers/) | 373,605 | 112,000 | — | — |
+| [Socket.io](https://socket.io) | — | — | — | — |
+| [Software Advice](https://softwareadvice.com) | — | — | — | — |
+| [SoftwareSuggest](https://softwaresuggest.com) | — | — | — | — |
+| [SourceForge](https://sourceforge.net) | — | — | — | — |
+| [Spec Network](https://spec.fm/) | — | — | — | — |
+| [Springwise](https://springwise.com/submit-an-innovation/) | — | — | — | — |
+| [Stacker News](https://stacker.news) | 861,996 | 37,300 | — | — |
+| [StackShare](https://stackshare.io) | — | — | — | — |
+| [StackSocial](https://www.stackcommerce.com/advertise) | 42,543 | 1,200,000 | — | — |
+| [Stamplay](https://slackinvites.stamplayapp.com/) | — | — | — | — |
+| [Start Up Business Help and Advice UK](https://www.facebook.com/groups/startupbusinesshelp/) | — | — | — | — |
+| [Start Your Own Business &amp; Project Ideas.](https://www.facebook.com/groups/761188573945900) | — | — | — | — |
+| [Startup Buffer](https://startupbuffer.com) | — | — | — | — |
+| [Startup Chat](http://startupfoundation.co/chat/) | — | — | — | — |
+| [Startup Community](https://twitter.com/i/communities/1471580197908586507) | — | — | — | — |
+| [Startup Ranking](https://startupranking.com) | — | — | — | — |
+| [Startup Stash](https://startupstash.com) | — | — | — | — |
+| [Startup Study Group](http://startupstudygroup.com/slack/) | — | — | — | — |
+| [Startup Tile](https://startuptile.com) | — | — | — | — |
+| [StartupBase](https://startupbase.io) | — | — | — | — |
+| [Startupbeat](http://startupbeat.com/) | 2,973,631 | 5,400 | — | — |
+| [StartupBros Blog](https://startupbros.com) | — | — | — | — |
+| [StartupNation](https://startupnation.com) | 1,617,728 | 15,300 | — | — |
+| [startupresources.io](https://startupresources.io/) | — | — | — | — |
+| [Startups, Small Business, Self Employed, Entrepreneurs, Investors, Fintech](https://www.facebook.com/groups/170655433585219/) | — | — | — | — |
+| [Startups.fyi](https://startups.fyi) | — | — | — | — |
+| [StartupWizz](http://www.startupwizz.com/submit-a-startup/) | — | — | — | — |
+| [Stompstart](https://stompstart.com/) | — | — | — | — |
+| [Success Mindset – Small business Owners, Start-ups &amp; Entrepreneurs](https://www.facebook.com/groups/2115792128697507) | — | — | — | — |
+| [Successful Female Entrepreneurs](https://www.facebook.com/groups/successfulfemaleentrepreneurs/) | — | — | — | — |
+| [Superb Crew](http://www.superbcrew.com/) | 960,607 | 32,400 | — | — |
+| [SuperLaunch](https://superlaunch.io) | — | — | — | — |
+| [Support Driven](https://supportdriven.com/support-driven-chat/) | — | — | — | — |
+| [Swift-lang](http://swift-lang.schwa.io/) | — | — | — | — |
+| [T Nation.](https://www.t-nation.com/) | 117,473 | 394,400 | — | — |
+| [Talkandroid](http://www.talkandroid.com/) | 286,879 | 174,600 | — | — |
+| [Teach.com](https://teach.com) | — | — | — | — |
+| [Tech in Asia](https://www.techinasia.com/) | 100,903 | 475,400 | — | — |
+| [TechCrunch](http://techcrunch.com/tips/) | 9,165 | 8,600,000 | — | — |
+| [Techli:](http://techli.com/) | — | — | — | — |
+| [TechLila](https://techlila.com) | — | — | — | — |
+| [TechMaster](https://techmasters.chat/) | — | — | — | — |
+| [Techmod](https://techmod.com) | — | — | — | — |
+| [TechRadar](https://www.techradar.com/how-to/how-to-pitch-your-ideas-to-techradar) | 5,810 | 12,200,000 | — | — |
+| [Techwalls](https://techwalls.com) | 507,952 | 79,700 | — | — |
+| [Telescope](http://slack.telescopeapp.org/) | — | — | — | — |
+| [The Blog Herald](https://www.blogherald.com/contact-us/) | — | — | — | — |
+| [The Disruptive Entrepreneurs Community](https://www.facebook.com/groups/DisruptiveEntrepreneursCommunity) | — | — | — | — |
+| [The Foodellers](https://thefoodellers.com/en/) | — | — | — | — |
+| [The Master Cleanse](https://themastercleanse.com/) | — | — | — | — |
+| [The Pie News](https://thepienews.com/) | 228,384 | 225,800 | — | — |
+| [The Planet D](https://theplanetd.com/) | 1,012,868 | 29,000 | — | — |
+| [The Register UK](http://www.theregister.co.uk/) | 26,669 | 2,800,000 | — | — |
+| [The Rising Tide Society](https://www.facebook.com/groups/therisingtidesociety/) | — | — | — | — |
+| [The SITS Girls](https://www.thesitsgirls.com/submit-blog-post-get-featured/) | — | — | — | — |
+| [The Tech Block](http://thetechblock.com/) | — | — | — | — |
+| [The University of Texas](https://www.utexas.edu/) | 3,577 | 13,400,000 | — | — |
+| [ThemeCircle](https://themecircle.com) | — | — | — | — |
+| [Tidy Repo](https://tidyrepo.com/) | — | — | — | — |
+| [TinyLaunch](https://www.tinylaunch.com/) | 423,785 | 89,500 | — | — |
+| [Todays Mama](https://todaysmama.com) | — | — | — | — |
+| [ToolFinder](https://toolfinder.wiki) | — | — | — | — |
+| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | — | — |
+| [ToolsForCreators](https://toolsforcreators.com) | — | — | — | — |
+| [Touch Arcade.com](http://toucharcade.com/) | — | — | — | — |
+| [Touch my Apps](http://www.touchmyapps.com/) | — | — | — | — |
+| [Trello Community on Slack](http://info.trello.com/community/) | — | — | — | — |
+| [Tribe of UNSTOPPABLES](https://www.facebook.com/groups/2080754075505322) | — | — | — | — |
+| [Tricky Enough](https://www.trickyenough.com/write-for-us/) | — | — | — | — |
+| [Trustpilot](https://trustpilot.com) | 634 | 81,100,000 | — | — |
+| [TrustRadius](https://www.trustradius.com/) | — | — | — | — |
+| [Tutorful](https://tutorful.com) | 169,304 | 237,400 | — | — |
+| [tvOS](http://tvos-developers.github.io/) | — | — | — | — |
+| [UK Small Businesses Owners](https://www.facebook.com/groups/uksmallbusinessowners/) | — | — | — | — |
+| [UNDER CONSTRUCTION PAGE](https://underconstructionpage.com/) | — | — | — | — |
+| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | — | — |
+| [Uno Directory](https://uno.directory) | — | — | — | — |
+| [UpLabs](http://www.uplabs.com/chat) | — | — | — | — |
+| [Venture Village](http://venturevillage.eu/) | — | — | — | — |
+| [VentureBeat](https://venturebeat.com) | 74,011 | 921,300 | — | — |
+| [VentureBeat Profiles](https://www.vbprofiles.com/) | — | — | — | — |
+| [VueJS](https://vueslack.com/) | — | — | — | — |
+| [Wall Street Journal](https://www.wsj.com/) | 664 | 81,700,000 | — | — |
+| [WebCurate](https://webcurate.co) | — | — | — | — |
+| [Well-being secrets](https://www.well-beingsecrets.com/) | — | — | — | — |
+| [Wellfound](https://wellfound.com) | 9,303 | 4,700,000 | — | — |
+| [WhrMarketing](https://www.whrmarketing.com/write-for-us/) | — | — | — | — |
+| [Wired](http://www.wired.com/) | 6,486 | 12,300,000 | — | — |
+| [Wise Bread](https://wisebread.com) | 345,192 | 134,700 | — | — |
+| [Women Helping Women Entrepreneurs](https://www.facebook.com/groups/womenbizowners/) | — | — | — | — |
+| [Women in Technology](http://witchat.github.io/) | — | — | — | — |
+| [Working Mother](https://workingmother.com) | — | — | — | — |
+| [WP Newsify](https://wpnewsify.com/) | — | — | — | — |
+| [WP Sauce](https://wpsauce.com/) | — | — | — | — |
+| [WВC](http://wdc-slack-inviter.mybluemix.net/) | — | — | — | — |
+| [zeit.co](https://zeit.chat/) | — | — | — | — |
+| [Zewo](http://slack.zewo.io/) | — | — | — | — |

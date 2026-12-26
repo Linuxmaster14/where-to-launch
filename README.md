@@ -1,10 +1,57 @@
-# Where to Launch
+<div align="center">
 
-**Live site:** [linuxmaster14.github.io/where-to-launch](https://linuxmaster14.github.io/where-to-launch/) (sortable list)
+<a href="https://linuxmaster14.github.io/where-to-launch/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.webp">
+    <img alt="Where to Launch: places to launch and promote your startup, shown as a sortable list" src="assets/readme/hero-light.webp">
+  </picture>
+</a>
 
-A curated JSON directory of places to launch and promote your startup, with traffic estimates and Domain Rating where available.
+<br>
 
-The dataset lives in [places.json](places.json). Browse the [full directory](PLACES.md) for all launch and promotion sites.
+A curated JSON directory with traffic estimates and Domain Rating where available.
+
+[![Places](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FLinuxmaster14%2Fwhere-to-launch%2Fmain%2Fplaces.json&query=%24.length&label=Places&color=ff5a1f)](places.json)
+[![GitHub stars](https://img.shields.io/github/stars/Linuxmaster14/where-to-launch?style=flat&logo=github&label=Stars&color=171717)](https://github.com/Linuxmaster14/where-to-launch)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-171717)](#contributing)
+
+[Live site](https://linuxmaster14.github.io/where-to-launch/) · [Recommended sites](#recommended-sites) · [Full directory](PLACES.md) · [Data](places.json) · [Contributing](#contributing)
+
+</div>
+
+## Find the right place
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://linuxmaster14.github.io/where-to-launch/?pricing=free&amp;min_dr3=60">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/filters-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/filters-light.webp">
+    <img alt="Filters for price, global rank, monthly visits and Domain Rating" src="assets/readme/filters-light.webp">
+  </picture>
+</a>
+
+**[Filter the list](https://linuxmaster14.github.io/where-to-launch/?pricing=free&min_dr3=60)** by price, traffic and Domain Rating.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://linuxmaster14.github.io/where-to-launch/?q=reddit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/groups-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/readme/groups-light.webp">
+    <img alt="The Reddit row opened to show its subreddits" src="assets/readme/groups-light.webp">
+  </picture>
+</a>
+
+**[Browse communities](https://linuxmaster14.github.io/where-to-launch/?q=reddit)** that share one site, such as Reddit.
+
+</td>
+</tr>
+</table>
 
 ## Recommended sites
 
@@ -34,6 +81,11 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 
 ## Data format
 
+The dataset lives in [places.json](places.json).
+
+<details>
+<summary><strong>All fields</strong></summary>
+
 | Field | Meaning |
 | --- | --- |
 | `id` | Stable identifier for the entry. |
@@ -49,6 +101,8 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | `traffic.monthly_visits` | Estimated visits in the latest reported month when checked. |
 | `traffic.global_rank` | The website's worldwide traffic rank. |
 | `traffic.country_rank` | Rank in the country shown by the provider, with a two-letter `country_code` and a numeric `rank`. |
+
+</details>
 
 Use `null` for unavailable values. Set `traffic` to `null` when no traffic data is available. To refresh an entry, update its traffic figures and `checked_at` together.
 

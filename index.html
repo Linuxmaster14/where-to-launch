@@ -129,17 +129,26 @@
   }
   #page-info { font-size: .8125rem; color: var(--muted-foreground); }
   .desc { margin: .125rem 0 0; max-width: min(22rem, 45vw); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: .8125rem; line-height: 1.4; color: var(--muted-foreground); }
-  /* both labels share one grid cell, so the button keeps the width of the longer one */
-  #share { margin-left: auto; display: inline-grid; justify-items: center; height: 2.25rem; padding: 0 .875rem; font: inherit; font-weight: 500;
-           align-items: center; color: var(--background); background: var(--foreground); border: 0; border-radius: calc(var(--radius) - 2px); cursor: pointer; }
-  #share:hover { opacity: .9; }
-  #share span { grid-area: 1 / 1; display: inline-flex; align-items: center; gap: .5rem; white-space: nowrap; }
+  /* split button like the GitHub one; both labels share one grid cell, so the width never changes */
+  #share { margin-left: auto; display: inline-flex; padding: 0; overflow: hidden; font: inherit; font-size: .8125rem; color: var(--foreground);
+           background: var(--background); border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); box-shadow: 0 1px 2px #0000000d; cursor: pointer; }
+  #share:hover { border-color: var(--ring); }
+  #share .labels { display: inline-grid; align-items: center; justify-items: center; padding: .5rem .875rem; font-weight: 500; }
+  #share:hover .labels { background: var(--muted); }
+  #share .labels span { grid-area: 1 / 1; display: inline-flex; align-items: center; gap: .5rem; white-space: nowrap; }
   #share svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
   #share .done, #share.copied .idle { visibility: hidden; }
   #share.copied .done { visibility: visible; }
   footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); text-align: center; }
-  .repo { display: inline-block; text-decoration: none; margin-top: .75rem; padding: .5rem 1rem; border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); }
-  a.repo:hover { background: var(--muted); text-decoration: none; }
+  .repo { display: inline-flex; margin-top: .75rem; overflow: hidden; font-size: .8125rem; text-decoration: none;
+          border: 1px solid var(--border); border-radius: calc(var(--radius) - 2px); box-shadow: 0 1px 2px #0000000d; }
+  .repo span { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .875rem; }
+  .repo span[hidden] { display: none; }
+  .repo svg { width: 1rem; height: 1rem; fill: currentColor; }
+  #stars { background: var(--muted); border-left: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+  #stars::before { content: "★"; color: #e3b341; }
+  a.repo:hover { text-decoration: none; border-color: var(--ring); }
+  a.repo:hover span:first-child { background: var(--muted); }
   footer p { font-size: .8125rem; }
   .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .75rem 2rem; max-width: 40rem;
            margin: 0 auto 1.25rem; font-size: .75rem; text-align: left; color: var(--muted-foreground); }
@@ -162,8 +171,10 @@
   <h1>Where to Launch</h1>
   <span class="badge" id="status" role="status">Loading…</span>
   <button type="button" id="share" aria-live="polite">
+    <span class="labels">
     <span class="idle"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Share your search</span>
     <span class="done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Link copied</span>
+    </span>
   </button>
 </header>
 <p>Places to launch and promote your startup. Click a column heading to sort; click it again to reverse.</p>
@@ -192,7 +203,10 @@
   <div class="stats" id="stats"></div>
   <p>A dash indicates an unavailable figure. Domain Rating by <a href="https://ahrefs.com/">Ahrefs</a>.</p>
   <p id="updated" hidden>Last updated <time></time></p>
-  <a class="repo" href="https://github.com/Linuxmaster14/where-to-launch">★ Star or add your site on GitHub</a>
+  <a class="repo" href="https://github.com/Linuxmaster14/where-to-launch">
+    <span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Star or add your site</span>
+    <span id="stars" hidden></span>
+  </a>
 </footer>
 </main>
 <button id="theme" type="button"></button>
@@ -585,6 +599,16 @@ fetch("https://api.github.com/repos/Linuxmaster14/where-to-launch/commits/main")
     time.dateTime = date.toISOString();
     time.textContent = date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
     document.getElementById("updated").hidden = false;
+  })
+  .catch(() => {});
+
+// star count from GitHub; the badge stays hidden if GitHub can't be reached
+fetch("https://api.github.com/repos/Linuxmaster14/where-to-launch")
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(repo => {
+    const stars = document.getElementById("stars");
+    stars.textContent = repo.stargazers_count.toLocaleString("en-US");
+    stars.hidden = false;
   })
   .catch(() => {});
 

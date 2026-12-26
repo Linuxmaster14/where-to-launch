@@ -81,10 +81,12 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Clutch](https://clutch.co) | 27,597 | 2,300,000 | 91 | 91 |
 | [Capterra](https://capterra.com) | — | — | 91 | 91 |
 | [G2](https://www.g2.com/) | — | — | 91 | 91 |
+| [Mashable](https://mashable.com/) | 5,022 | 15,100,000 | 91 | 90 |
 | [Entrepreneur](https://entrepreneur.com) | 44,841 | 1,600,000 | 91 | 90 |
 | [Crunchbase](https://crunchbase.com) | — | — | 91 | 90 |
 | [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | 91 | 89 |
 | [DEV Community](https://dev.to/t/showdev) | — | — | 91 | 87 |
+| [Official MCP Registry](https://modelcontextprotocol.io/registry/quickstart) | — | — | 91 | 84 |
 | [Gophers](https://gophersinvite.herokuapp.com/) | — | — | 91 | 6 |
 | [Life Hacker](https://lifehacker.com) | 18,051 | 4,300,000 | 90 | 91 |
 | [Gizmodo](http://www.gizmodo.com/) | 5,979 | 12,200,000 | 90 | 88 |
@@ -97,6 +99,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Content Marketing Institute](https://contentmarketinginstitute.com/blog/blog-guidelines/) | 559,946 | 67,200 | 89 | 85 |
 | [Getresponse](https://getresponse.com) | 23,704 | 2,200,000 | 89 | 83 |
 | [GoodFirms](https://goodfirms.co) | — | — | 87 | 88 |
+| [MakeUseOf](http://www.makeuseof.com/) | 16,181 | 5,100,000 | 87 | 83 |
 | [FinancesOnline](https://financesonline.com/add-product) | — | — | 87 | 82 |
 | [BuiltWith](https://builtwith.com) | 39,983 | 1,400,000 | 87 | 81 |
 | [GetApp](https://getapp.com) | — | — | 86 | 86 |
@@ -104,16 +107,20 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Android Authority](http://androidauthority.com/) | 14,120 | 5,800,000 | 86 | 84 |
 | [Indiewire](https://indiewire.com) | 13,298 | 4,500,000 | 86 | 83 |
 | [Creative bloq](https://www.creativebloq.com/) | 42,893 | 1,800,000 | 86 | 81 |
+| [Mailjet](https://www.mailjet.com/contributor-guidelines/) | — | 658,300 | 86 | 77 |
+| [Mind Body Green](https://www.mindbodygreen.com/) | 27,732 | 2,500,000 | 85 | 84 |
 | [CoSchedule](https://coschedule.com/blog/write-for-us) | 222,478 | 163,100 | 85 | 82 |
 | [Apple Insider](http://appleinsider.com/) | 38,322 | 1,900,000 | 84 | 87 |
 | [F6S](https://f6s.com) | 42,681 | 1,100,000 | 84 | 80 |
 | [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | 84 | 78 |
+| [MarketingProfs](https://www.marketingprofs.com/) | 500,777 | 72,100 | 84 | 78 |
 | [Benchmark](https://www.benchmarkemail.com/) | — | 242,500 | 83 | 88 |
 | [Baby Center](https://babycenter.com) | 10,621 | 6,300,000 | 83 | 80 |
 | [ADDitude Magazine](https://www.additudemag.com/) | 36,370 | 1,900,000 | 83 | 80 |
 | [AlternativeTo](https://alternativeto.net) | — | — | 83 | 80 |
 | [Android Police](http://www.androidpolice.com/) | 16,508 | 4,700,000 | 83 | 79 |
 | [Hashnode](https://hashnode.com) | 108,534 | 344,900 | 83 | 78 |
+| [Mercola](https://www.mercola.com/) | 44,535 | 1,400,000 | 83 | 66 |
 | [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | 83 | 11 |
 | [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | 82 | 78 |
 | [Indie Hackers](https://www.indiehackers.com/products) | — | — | 82 | 76 |
@@ -122,15 +129,20 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Daily News](https://dailynews.com) | 87,009 | 772,400 | 81 | 76 |
 | [Biggerpockets](https://biggerpockets.com) | 69,368 | 672,200 | 80 | 80 |
 | [PeerPush](https://peerpush.com) | — | — | 80 | 78 |
+| [ModDB](https://www.moddb.com/) | 6,416 | 7,300,000 | 80 | 76 |
 | [Elephant Journal](https://www.elephantjournal.com/) | 152,761 | 346,900 | 79 | 77 |
 | [Hongkiat](https://hongkiat.com) | 285,035 | 160,800 | 79 | 76 |
 | [EU-Startups](https://www.eu-startups.com/directory/) | — | — | 79 | 76 |
 | [Fooddive](https://www.fooddive.com/) | 204,581 | 268,700 | 79 | 73 |
+| [Mac Stories](http://www.macstories.net/) | 301,240 | 166,800 | 78 | 75 |
 | [It's FOSS](https://itsfoss.com) | 82,930 | 758,800 | 78 | 74 |
+| [Macworld](http://www.macworld.co.uk/) | 48,960 | 1,600,000 | 78 | 73 |
 | [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | 78 | 73 |
+| [Money Crashers](https://www.moneycrashers.com/) | 577,809 | 69,700 | 78 | 73 |
 | [Peerlist](https://peerlist.io/scroll) | — | — | 78 | 73 |
 | [Creately](https://creately.com) | — | 908,900 | 78 | 71 |
 | [AngelList](https://www.angellist.com/) | 108,999 | 390,700 | 78 | 70 |
+| [Mamamia](https://www.mamamia.com.au/) | 33,836 | 2,100,000 | 77 | 75 |
 | [Findstack](https://www.findstack.com/products/add/new) | — | — | 77 | 75 |
 | [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | 77 | 74 |
 | [Kevin MD](https://www.kevinmd.com/) | 339,789 | 132,100 | 77 | 74 |
@@ -140,6 +152,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [B2Bmarketing](https://www.b2bmarketing.net/en-gb/get-involved) | — | — | 76 | 71 |
 | [Cafemom](https://cafemom.com) | 72,432 | 790,800 | 76 | 70 |
 | [kumu. io](https://kumu.io/) | — | — | 76 | 65 |
+| [LobeHub MCP Marketplace](https://lobehub.com/mcp) | — | — | 76 | 54 |
 | [Crozdesk](https://crozdesk.com) | — | — | 75 | 75 |
 | [Getting Smart](https://www.gettingsmart.com/) | — | — | 75 | 67 |
 | [Aura++](https://auraplusplus.com) | — | — | 74 | 74 |
@@ -147,10 +160,12 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Go Abroad](https://goabroad.com) | 137,059 | 358,700 | 74 | 70 |
 | [Infed.org](https://infed.org) | — | — | 74 | 64 |
 | [Data Quest](https://www.dataquest.io/chat) | — | — | 74 | 60 |
+| [MCP.so](https://mcp.so/submit) | — | — | 74 | 54 |
 | [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | 73 | 66 |
 | [DevHunt](https://devhunt.org) | 370,668 | 106,900 | 72 | 68 |
 | [KillerStartups](https://killerstartups.com/how-to-submit/) | — | 255 | 72 | 66 |
 | [Food Matters](https://www.foodmatters.com/) | — | — | 72 | 63 |
+| [NachoNacho](https://nachonacho.com/seller) | — | — | 72 | 59 |
 | [Boarding Area](https://boardingarea.com/) | 105,603 | 618,400 | 72 | 51 |
 | [148 Apps](http://www.148apps.com/) | — | — | 71 | 72 |
 | [Androidpit](https://www.androidpit.com/) | — | — | 71 | 70 |
@@ -160,15 +175,23 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Designer News](https://designernews.co/submit) | — | — | 69 | 53 |
 | [Grok Build Directory](https://grok-build.directory/plugins/new) | — | — | 69 | 33 |
 | [The Blog Herald](https://www.blogherald.com/contact-us/) | — | — | 68 | 73 |
+| [Money Saving Mom](https://moneysavingmom.com/) | 143,395 | 338,300 | 68 | 56 |
 | [iphone Life](http://www.iphonelife.com/) | 170,871 | 329,100 | 67 | 59 |
 | [BetaBound](https://www.centercode.com/betabound) | — | — | 67 | 58 |
 | [LibHunt](https://libhunt.com) | 168,074 | 247,000 | 67 | 54 |
 | [EarlyHunt](https://earlyhunt.com/submit) | — | — | 66 | 65 |
 | [Inspiration Feed](https://inspirationfeed.com/) | — | — | 66 | 61 |
+| [Maclife](http://www.maclife.com/) | — | — | 66 | 47 |
 | [Edreams](https://www.edreams.com/) | 20,133 | 2,200,000 | 65 | 64 |
 | [CodeTrendy](https://codetrendy.com/) | — | — | 65 | 60 |
+| [Mother Earth Living](https://www.motherearthliving.com/) | — | — | 65 | 58 |
+| [MicroLaunch](https://microlaunch.net) | — | — | 65 | 56 |
+| [MCP Market](https://mcpmarket.com/submit) | — | — | 65 | 34 |
 | [Income Diary](https://www.incomediary.com/) | — | — | 64 | 50 |
+| [LinuxLinks](https://linuxlinks.com) | — | — | 64 | 49 |
 | [B2B Stack](https://b2bstack.com.br) | — | — | 62 | 63 |
+| [Mactrast](http://www.mactrast.com/) | 452,560 | 70,600 | 62 | 53 |
+| [Modern Mom](https://modernmom.com) | 4,138,760 | 3,100 | 62 | 51 |
 | [LaunchAF](https://launchaf.com) | — | — | 62 | 50 |
 | [Console.dev](https://console.dev) | 2,076,329 | — | 62 | 36 |
 | [IndieTools](https://www.indietools.app/) | — | — | 60 | 56 |
@@ -177,6 +200,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [APIs.io](https://apis.io/add/) | — | — | 59 | 17 |
 | [Direct2App](https://www.direct2app.com/) | — | — | 57 | 42 |
 | [ifanzine](http://ifanzine.com/) | — | — | 57 | 42 |
+| [Money Mini Blog](https://moneyminiblog.com/) | — | — | 57 | 36 |
 | [free-for.dev](https://free-for.dev) | — | — | 57 | 23 |
 | [Launchit](https://launchit.site) | — | — | 56 | 42 |
 | [Awesome Self-Hosted](https://awesome-selfhosted.net/) | — | — | 56 | 38 |
@@ -185,16 +209,21 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Craftbits](https://craftbits.com) | — | — | 54 | 44 |
 | [Index.co](https://index.co/) | — | — | 53 | 37 |
 | [FOSS Post](https://fosspost.org) | — | — | 52 | 50 |
+| [Menuism](https://www.menuism.com/) | — | — | 51 | 51 |
 | [Fox nomad](https://foxnomad.com/) | — | — | 51 | 46 |
+| [Netted](https://www.netted.net/) | — | — | 51 | 31 |
 | [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | 48 | 36 |
 | [CreativeTribes](http://creativetribes.co/) | — | — | 45 | 36 |
+| [MediaProNet](https://mediapronet.com/) | — | — | 44 | 35 |
 | [LaunchRanked](https://launchranked.com) | — | — | 43 | 22 |
 | [Frontend Developers](http://frontenddevelopers.org/) | — | — | 40 | 41 |
 | [Bizglide](https://bizglide.in/write-for-us.php) | — | — | 39 | 45 |
 | [iOS Developers HQ](https://ios-developers.io/) | — | — | 38 | 24 |
+| [Making Different](https://www.makingdifferent.com/) | — | — | 37 | 37 |
 | [API List](https://apilist.fun) | — | — | 37 | 18 |
 | [FemaleFounders](http://hashtagfemalefounders.com/) | — | — | 37 | 3.2 |
 | [Crazy About Starup](http://crazyaboutstartups.com/) | — | — | 35 | 27 |
+| [Life in lofi](http://lifeinlofi.com/) | — | — | 35 | 9 |
 | [AI Services Index](https://aiservicesindex.com/submit) | — | — | 34 | 8 |
 | [Keyanalyzer](https://www.keyanalyzer.com/submit-guest-posts/) | — | — | 33 | 53 |
 | [CosmoBC](https://cosmobc.com/) | — | — | 33 | 0.9 |
@@ -217,6 +246,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [FinderLaunch](https://finderlaunch.com/submit) | — | — | 9 | 0 |
 | [Lifehacks](https://lifehacks.com) | — | — | 8 | 0 |
 | [Android Chat](https://androidchat.co/) | — | — | 7 | 0 |
+| [Microsoft Dev Chat](http://msdev.chat/) | — | — | 7 | 0 |
 | [Goldmarked](https://goldmarked.com/submit) | — | — | 3.1 | 3.9 |
 | [Digital Artisans](http://www.artisans.digital/) | — | — | 2.5 | 0 |
 | [Ansible Network](http://www.ansiblenetwork.org/) | — | — | 0.5 | 0 |
@@ -225,39 +255,27 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Wall Street Journal](https://www.wsj.com/) | 664 | 81,700,000 | — | — |
 | [Psychology Today](https://www.psychologytoday.com/us) | 2,691 | 20,000,000 | — | — |
 | [The University of Texas](https://www.utexas.edu/) | 3,577 | 13,400,000 | — | — |
-| [Mashable](https://mashable.com/) | 5,022 | 15,100,000 | — | — |
 | [Oilprice](https://oilprice.com) | 5,123 | 18,000,000 | — | — |
 | [TechRadar](https://www.techradar.com/how-to/how-to-pitch-your-ideas-to-techradar) | 5,810 | 12,200,000 | — | — |
-| [ModDB](https://www.moddb.com/) | 6,416 | 7,300,000 | — | — |
 | [Wired](http://www.wired.com/) | 6,486 | 12,300,000 | — | — |
 | [TechCrunch](http://techcrunch.com/tips/) | 9,165 | 8,600,000 | — | — |
 | [Wellfound](https://wellfound.com) | 9,303 | 4,700,000 | — | — |
-| [MakeUseOf](http://www.makeuseof.com/) | 16,181 | 5,100,000 | — | — |
 | [The Register UK](http://www.theregister.co.uk/) | 26,669 | 2,800,000 | — | — |
-| [Mind Body Green](https://www.mindbodygreen.com/) | 27,732 | 2,500,000 | — | — |
-| [Mamamia](https://www.mamamia.com.au/) | 33,836 | 2,100,000 | — | — |
 | [StackSocial](https://www.stackcommerce.com/advertise) | 42,543 | 1,200,000 | — | — |
-| [Mercola](https://www.mercola.com/) | 44,535 | 1,400,000 | — | — |
-| [Macworld](http://www.macworld.co.uk/) | 48,960 | 1,600,000 | — | — |
 | [VentureBeat](https://venturebeat.com) | 74,011 | 921,300 | — | — |
 | [Tech in Asia](https://www.techinasia.com/) | 100,903 | 475,400 | — | — |
 | [T Nation.](https://www.t-nation.com/) | 117,473 | 394,400 | — | — |
 | [Saveur](https://www.saveur.com/) | 120,830 | 439,000 | — | — |
-| [Money Saving Mom](https://moneysavingmom.com/) | 143,395 | 338,300 | — | — |
 | [Tutorful](https://www.tutorful.co.uk/) | 169,304 | 237,400 | — | — |
 | [The Pie News](https://thepienews.com/) | 228,384 | 225,800 | — | — |
 | [Redmondpie](http://www.redmondpie.com/) | 252,726 | 200,400 | — | — |
 | [Talkandroid](http://www.talkandroid.com/) | 286,879 | 174,600 | — | — |
-| [Mac Stories](http://www.macstories.net/) | 301,240 | 166,800 | — | — |
 | [Wise Bread](https://wisebread.com) | 345,192 | 134,700 | — | — |
 | [Social Media Examiner](https://www.socialmediaexaminer.com/) | 373,605 | 112,000 | — | — |
 | [OSS Insight](https://ossinsight.io) | 385,620 | 97,200 | — | — |
 | [TinyLaunch](https://www.tinylaunch.com/) | 423,785 | 89,500 | — | — |
-| [Mactrast](http://www.mactrast.com/) | 452,560 | 70,600 | — | — |
 | [PragProg](https://pragprog.com) | 476,952 | 71,400 | — | — |
-| [MarketingProfs](https://www.marketingprofs.com/) | 500,777 | 72,100 | — | — |
 | [Techwalls](https://techwalls.com) | 507,952 | 79,700 | — | — |
-| [Money Crashers](https://www.moneycrashers.com/) | 577,809 | 69,700 | — | — |
 | [Stacker News](https://stacker.news) | 861,996 | 37,300 | — | — |
 | [Readwrite](https://readwrite.com) | 897,275 | 38,100 | — | — |
 | [OpenFuture AI](https://openfuture.ai) | 942,996 | 33,600 | — | — |
@@ -265,9 +283,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [The Planet D](https://theplanetd.com/) | 1,012,868 | 29,000 | — | — |
 | [StartupNation](https://startupnation.com) | 1,617,728 | 15,300 | — | — |
 | [Startupbeat](http://startupbeat.com/) | 2,973,631 | 5,400 | — | — |
-| [Modern Mom](https://modernmom.com) | 4,138,760 | 3,100 | — | — |
 | [Outbrain](https://www.outbrain.com/) | — | 145,900,000 | — | — |
-| [Mailjet](https://www.mailjet.com/contributor-guidelines/) | — | 658,300 | — | — |
 | [BabelJS](https://slack.babeljs.io/) | — | — | — | — |
 | [BoroJS](http://slack.borojs.com/) | — | — | — | — |
 | [Build In Public](https://twitter.com/i/communities/1495042358068477955) | — | — | — | — |
@@ -276,27 +292,11 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Guardian Technology](http://www.theguardian.com/uk/technology) | — | — | — | — |
 | [HackClub](https://slack.hackclub.com/) | — | — | — | — |
 | [Hardware Theory](https://notiontheory.typeform.com/to/ulowZV) | — | — | — | — |
-| [Life in lofi](http://lifeinlofi.com/) | — | — | — | — |
-| [LinuxLinks](https://linuxlinks.com) | — | — | — | — |
-| [LobeHub MCP Marketplace](https://lobehub.com/mcp) | — | — | — | — |
-| [Maclife](http://www.maclife.com/) | — | — | — | — |
-| [Making Different](https://www.makingdifferent.com/) | — | — | — | — |
-| [MCP Market](https://mcpmarket.com/submit) | — | — | — | — |
-| [MCP.so](https://mcp.so/submit) | — | — | — | — |
-| [MediaProNet](https://mediapronet.com/) | — | — | — | — |
-| [Menuism](https://www.menuism.com/) | — | — | — | — |
-| [MicroLaunch](https://microlaunch.net) | — | — | — | — |
-| [Microsoft Dev Chat](http://msdev.chat/) | — | — | — | — |
-| [Money Mini Blog](https://moneyminiblog.com/) | — | — | — | — |
-| [Mother Earth Living](https://www.motherearthliving.com/) | — | — | — | — |
-| [NachoNacho](https://nachonacho.com/seller) | — | — | — | — |
-| [Netted](https://www.netted.net/) | — | — | — | — |
 | [New-Startups](http://www.new-startups.com/) | — | — | — | — |
 | [NewLaunch](https://newlaunch.app/submit) | — | — | — | — |
 | [NextBigWhat](https://submit.nextbigwhat.com/) | — | — | — | — |
 | [Nocode](https://twitter.com/i/communities/1471364264388669440) | — | — | — | — |
 | [Northcutt](https://northcutt.com/guest-editorial-policies/) | — | — | — | — |
-| [Official MCP Registry](https://modelcontextprotocol.io/registry/quickstart) | — | — | — | — |
 | [One Green Planet](https://www.onegreenplanet.org/) | — | — | — | — |
 | [Open Hub](https://openhub.net) | — | — | — | — |
 | [Open Launch](https://open-launch.com) | — | — | — | — |

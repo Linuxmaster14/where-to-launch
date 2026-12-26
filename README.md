@@ -1,6 +1,6 @@
 # Where to Launch
 
-A curated JSON directory of places to launch and promote your startup, with traffic estimates where available.
+A curated JSON directory of places to launch and promote your startup, with traffic estimates and Domain Rating where available.
 
 The dataset lives in [places.json](places.json). Browse the [full directory](PLACES.md) for all launch and promotion sites.
 
@@ -39,6 +39,9 @@ Traffic estimates cover the measured domain. A dash indicates an unavailable fig
 | `url` | Link to the place where you can launch or promote a product. |
 | `description` | Short description of the opportunity. |
 | `submission_pricing` | Cost of submitting a product. |
+| `domain_rating.dr3` | DR3 value from 0 to 100. |
+| `domain_rating.dr4` | DR4 value from 0 to 100. |
+| `domain_rating.checked_at` | Date the DR values were retrieved, in `YYYY-MM-DD` format. |
 | `traffic.checked_at` | Date the traffic figures were retrieved, in `YYYY-MM-DD` format. |
 | `traffic.target_url` | Website covered by the traffic figures. |
 | `traffic.monthly_visits` | Estimated visits in the latest reported month when checked. |
@@ -50,6 +53,12 @@ Use `null` for unavailable values. Set `traffic` to `null` when no traffic data 
 ## Source
 
 Traffic estimates and rankings come from [Similarweb](https://www.similarweb.com/).
+
+## Domain Rating
+
+[Domain Rating (DR)](https://ahrefs.com/seo/glossary/domain-rating) is Ahrefs' 0–100, logarithmic measure of the strength of a website's backlink profile. It applies to the whole domain, so pages on a shared host such as Reddit or GitHub get the host's rating.
+
+Domain Rating by [Ahrefs](https://ahrefs.com/), used under the [Domain Rating license](https://ahrefs.com/legal/domain-rating-license).
 
 ## Contributing
 
@@ -64,11 +73,18 @@ Add one object to the array in [places.json](places.json). Use a unique lowercas
   "url": "https://example.com/",
   "description": "A directory where makers can submit new products.",
   "submission_pricing": "free",
-  "traffic": null
+  "traffic": null,
+  "domain_rating": {
+    "checked_at": "2026-12-26",
+    "dr3": 0,
+    "dr4": 0
+  }
 }
 ```
 
 Set `submission_pricing` to `free`, `free_option` when free and paid options are available, `paid` when payment is required, or `null` when the cost is unknown. Use current Similarweb estimates for `traffic` and leave it `null` if figures are unavailable.
+
+For `domain_rating`, enter the site's [Domain Rating](https://ahrefs.com/seo/glossary/domain-rating) by [Ahrefs](https://ahrefs.com/) as `dr3` and `dr4`, and set `checked_at` to the date you retrieved them. The zeros above are placeholders. Set `domain_rating` to `null` if you don't have both values.
 
 Commit the change and push your branch to your fork.
 

@@ -7,24 +7,102 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 
 | Site | Global rank | Estimated monthly visits | DR3 | DR4 |
 | --- | ---: | ---: | ---: | ---: |
+| [/r/thesidehustle/](https://www.reddit.com/r/thesidehustle) | — | — | 95 | 94 |
+| [r/AccountingDepartment](https://www.reddit.com/r/AccountingDepartment) | — | — | 95 | 94 |
+| [r/advancedentrepreneur](https://www.reddit.com/r/advancedentrepreneur) | — | — | 95 | 94 |
+| [r/Advertising](https://www.reddit.com/r/Advertising) | — | — | 95 | 94 |
+| [r/alphaandbetausers](https://www.reddit.com/r/alphaandbetausers) | — | — | 95 | 94 |
+| [r/AskMarketing](https://www.reddit.com/r/AskMarketing) | — | — | 95 | 94 |
+| [r/Business\_Ideas](https://www.reddit.com/r/Business_Ideas) | — | — | 95 | 94 |
+| [r/Businessideas](https://www.reddit.com/r/Businessideas) | — | — | 95 | 94 |
+| [r/CopyWriting](https://www.reddit.com/r/CopyWriting) | — | — | 95 | 94 |
+| [r/coupons](https://www.reddit.com/r/coupons) | — | — | 95 | 94 |
+| [r/Crowdfunding](https://www.reddit.com/r/Crowdfunding) | — | — | 95 | 94 |
+| [r/eCommerce](https://www.reddit.com/r/eCommerce) | — | — | 95 | 94 |
+| [r/EmailMarketing](https://www.reddit.com/r/EmailMarketing) | — | — | 95 | 94 |
+| [r/Entrepreneur](https://www.reddit.com/r/Entrepreneur) | — | — | 95 | 94 |
+| [r/EntrepreneurRideAlong/](https://www.reddit.com/r/EntrepreneurRideAlong) | — | — | 95 | 94 |
+| [r/GrowMyBusiness](https://www.reddit.com/r/GrowMyBusiness) | — | — | 95 | 94 |
+| [r/GrowthHacking](https://www.reddit.com/r/GrowthHacking) | — | — | 95 | 94 |
+| [r/HWStartups](https://www.reddit.com/r/HWStartups) | — | — | 95 | 94 |
+| [r/indiebiz](https://www.reddit.com/r/indiebiz) | — | — | 95 | 94 |
+| [r/Kickstarter](https://www.reddit.com/r/Kickstarter) | — | — | 95 | 94 |
+| [r/LadyBusiness](https://www.reddit.com/r/LadyBusiness) | — | — | 95 | 94 |
+| [r/MadeThis](https://www.reddit.com/r/MadeThis) | — | — | 95 | 94 |
+| [r/Marketing](https://www.reddit.com/r/marketing) | — | — | 95 | 94 |
+| [r/NoCodeSaaS/](https://www.reddit.com/r/NoCodeSaaS) | — | — | 95 | 94 |
+| [r/Plugyourproduct](https://www.reddit.com/r/Plugyourproduct) | — | — | 95 | 94 |
+| [r/RantsFromRetail](https://www.reddit.com/r/RantsFromRetail) | — | — | 95 | 94 |
+| [r/Restaurateur](https://www.reddit.com/r/Restaurateur) | — | — | 95 | 94 |
+| [r/Retail](https://www.reddit.com/r/Retail) | — | — | 95 | 94 |
+| [r/Roastmystartup](https://www.reddit.com/r/roastmystartup) | — | — | 95 | 94 |
+| [r/Sales](https://www.reddit.com/r/Sales) | — | — | 95 | 94 |
+| [r/SmallBusiness](https://www.reddit.com/r/SmallBusiness) | — | — | 95 | 94 |
+| [r/SocialMedia](https://www.reddit.com/r/SocialMedia) | — | — | 95 | 94 |
+| [r/startup](https://www.reddit.com/r/startup) | — | — | 95 | 94 |
+| [r/startup\_resources](https://www.reddit.com/r/startup_resources) | — | — | 95 | 94 |
+| [r/Startups](https://www.reddit.com/r/Startups) | — | — | 95 | 94 |
+| [r/startups\_promotion/](https://www.reddit.com/r/startups_promotion) | — | — | 95 | 94 |
+| [r/streetwearstartup](https://www.reddit.com/r/streetwearstartup) | — | — | 95 | 94 |
+| [r/sweatystartup](https://www.reddit.com/r/sweatystartup) | — | — | 95 | 94 |
+| [r/VentureCapital](https://www.reddit.com/r/VentureCapital) | — | — | 95 | 94 |
+| [r/VenturedCapital](https://www.reddit.com/r/VenturedCapital) | — | — | 95 | 94 |
+| [r/WebMarketing](https://www.reddit.com/r/WebMarketing) | — | — | 95 | 94 |
+| [Reddit r/indiehackers](https://www.reddit.com/r/indiehackers) | — | — | 95 | 94 |
+| [Reddit r/SaaS](https://www.reddit.com/r/SaaS) | — | — | 95 | 94 |
+| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | 95 | 94 |
+| [Reddit r/webhosting](https://www.reddit.com/r/webhosting) | — | — | 95 | 94 |
+| [Reddit r/WordPress](https://www.reddit.com/r/Wordpress) | — | — | 95 | 94 |
+| [SourceForge](https://sourceforge.net) | — | — | 93 | 91 |
+| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | 92 | 91 |
+| [Clutch](https://clutch.co) | 27,597 | 2,300,000 | 91 | 91 |
+| [Capterra](https://capterra.com) | — | — | 91 | 91 |
+| [G2](https://www.g2.com/) | — | — | 91 | 91 |
+| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | 91 | 89 |
 | [A-Frame](https://aframevr-slack.herokuapp.com/) | — | — | 91 | 13 |
 | [Amateurpreneur](http://amateurpreneur-invite.herokuapp.com/) | — | — | 91 | 3.4 |
+| [Codeberg](https://codeberg.org) | 26,204 | 2,200,000 | 90 | 85 |
 | [Arizona State University](https://www.asu.edu/) | 2,711 | 15,200,000 | 90 | 77 |
+| [BuiltWith](https://builtwith.com) | 39,983 | 1,400,000 | 87 | 81 |
 | [Android Authority](http://androidauthority.com/) | 14,120 | 5,800,000 | 86 | 84 |
 | [Apple Insider](http://appleinsider.com/) | 38,322 | 1,900,000 | 84 | 87 |
+| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | 84 | 78 |
+| [Benchmark](https://www.benchmarkemail.com/) | — | 242,500 | 83 | 88 |
+| [Baby Center](https://babycenter.com) | 10,621 | 6,300,000 | 83 | 80 |
 | [ADDitude Magazine](https://www.additudemag.com/) | 36,370 | 1,900,000 | 83 | 80 |
 | [AlternativeTo](https://alternativeto.net) | — | — | 83 | 80 |
 | [Android Police](http://www.androidpolice.com/) | 16,508 | 4,700,000 | 83 | 79 |
+| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | 83 | 11 |
+| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | 82 | 78 |
+| [Indie Hackers](https://www.indiehackers.com/products) | — | — | 82 | 76 |
+| [Biggerpockets](https://biggerpockets.com) | 69,368 | 672,200 | 80 | 80 |
+| [PeerPush](https://peerpush.com) | — | — | 80 | 78 |
+| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | 78 | 73 |
+| [Peerlist](https://peerlist.io/scroll) | — | — | 78 | 73 |
 | [AngelList](https://www.angellist.com/) | 108,999 | 390,700 | 78 | 70 |
+| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | 77 | 74 |
+| [BetaList](https://betalist.com) | 146,676 | 274,200 | 77 | 72 |
+| [B2Bmarketing](https://www.b2bmarketing.net/en-gb/get-involved) | — | — | 76 | 71 |
+| [Cafemom](https://cafemom.com) | 72,432 | 790,800 | 76 | 70 |
 | [Aura++](https://auraplusplus.com) | — | — | 74 | 74 |
+| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | 73 | 66 |
+| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | 72 | 68 |
+| [Boarding Area](https://boardingarea.com/) | 105,603 | 618,400 | 72 | 51 |
 | [148 Apps](http://www.148apps.com/) | — | — | 71 | 72 |
 | [Androidpit](https://www.androidpit.com/) | — | — | 71 | 70 |
 | [Addicted 2 Success](https://addicted2success.com/) | 513,581 | 76,100 | 69 | 66 |
+| [The Blog Herald](https://www.blogherald.com/contact-us/) | — | — | 68 | 73 |
+| [BetaBound](https://www.centercode.com/betabound) | — | — | 67 | 58 |
 | [App shopper](http://appshopper.com/) | — | — | 64 | 42 |
+| [B2B Stack](https://b2bstack.com.br) | — | — | 62 | 63 |
 | [Awesome Self-Hosted](https://awesome-selfhosted.net/) | — | — | 56 | 38 |
+| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | 48 | 36 |
 | [Apple n Apps](http://applenapps.com/) | — | — | 42 | 37 |
+| [Blissfully Domestic](http://blissfullydomestic.com/) | — | — | 42 | 25 |
+| [Bizglide](https://bizglide.in/write-for-us.php) | — | — | 39 | 45 |
 | [Android Rundown](http://www.androidrundown.com/) | — | — | 38 | 26 |
 | [API List](https://apilist.fun) | — | — | 37 | 18 |
+| [Beezzly](https://beezzly.com) | — | — | 27 | 19 |
 | [AngularAttack](https://www.angularattack.com/slack) | — | — | 27 | 0 |
 | [Android Apps Review](http://www.androidappsreview.com/) | — | — | 26 | 28 |
 | [Appbite](http://www.appbite.com/) | — | — | 22 | 12 |
@@ -51,9 +129,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Wired](http://www.wired.com/) | 6,486 | 12,300,000 | — | — |
 | [TechCrunch](http://techcrunch.com/tips/) | 9,165 | 8,600,000 | — | — |
 | [Wellfound](https://wellfound.com) | 9,303 | 4,700,000 | — | — |
-| [Baby Center](https://babycenter.com) | 10,621 | 6,300,000 | — | — |
 | [Engadget](http://www.engadget.com/) | 11,706 | 6,600,000 | — | — |
-| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | — | — |
 | [Indiewire](https://indiewire.com) | 13,298 | 4,500,000 | — | — |
 | [MakeUseOf](http://www.makeuseof.com/) | 16,181 | 5,100,000 | — | — |
 | [Fastcompany](http://www.fastcompany.com/) | 17,470 | 4,100,000 | — | — |
@@ -61,14 +137,9 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Life Hacker](https://lifehacker.com) | 18,051 | 4,300,000 | — | — |
 | [Edreams](https://www.edreams.com/) | 20,133 | 2,200,000 | — | — |
 | [Getresponse](https://getresponse.com) | 23,704 | 2,200,000 | — | — |
-| [Codeberg](https://codeberg.org) | 26,204 | 2,200,000 | — | — |
 | [The Register UK](http://www.theregister.co.uk/) | 26,669 | 2,800,000 | — | — |
-| [Clutch](https://clutch.co) | 27,597 | 2,300,000 | — | — |
 | [Mind Body Green](https://www.mindbodygreen.com/) | 27,732 | 2,500,000 | — | — |
 | [Mamamia](https://mamamia.com) | 33,836 | 2,100,000 | — | — |
-| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | — | — |
-| [BuiltWith](https://builtwith.com) | 39,983 | 1,400,000 | — | — |
-| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | — | — |
 | [StackSocial](https://www.stackcommerce.com/advertise) | 42,543 | 1,200,000 | — | — |
 | [F6S](https://f6s.com) | 42,681 | 1,100,000 | — | — |
 | [Creative bloq](https://www.creativebloq.com/) | 42,893 | 1,800,000 | — | — |
@@ -76,31 +147,22 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Entrepreneur](https://entrepreneur.com) | 44,841 | 1,600,000 | — | — |
 | [Macworld](http://www.macworld.co.uk/) | 48,960 | 1,600,000 | — | — |
 | [Edutopia](https://edutopia.com) | 58,483 | 1,200,000 | — | — |
-| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | — | — |
 | [Disney Food Blog](https://www.disneyfoodblog.com/) | 59,662 | 1,000,000 | — | — |
-| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | — | — |
-| [Biggerpockets](https://biggerpockets.com) | 69,368 | 672,200 | — | — |
-| [Cafemom](https://cafemom.com) | 72,432 | 790,800 | — | — |
 | [VentureBeat](https://venturebeat.com) | 74,011 | 921,300 | — | — |
 | [It's FOSS](https://itsfoss.com) | 82,930 | 758,800 | — | — |
 | [Daily News](https://dailynews.com) | 87,009 | 772,400 | — | — |
 | [Futurepedia](https://futurepedia.io) | 97,322 | 527,700 | — | — |
 | [Tech in Asia](https://www.techinasia.com/) | 100,903 | 475,400 | — | — |
-| [Boarding Area](https://boardingarea.com/) | 105,603 | 618,400 | — | — |
 | [Hashnode](https://hashnode.com) | 108,534 | 344,900 | — | — |
-| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | — | — |
 | [T Nation.](https://www.t-nation.com/) | 117,473 | 394,400 | — | — |
 | [Saveur](https://www.saveur.com/) | 120,830 | 439,000 | — | — |
 | [Go Abroad](https://goabroad.com) | 137,059 | 358,700 | — | — |
 | [Craft Gossip](https://craftgossip.com) | 141,663 | 394,700 | — | — |
 | [Money Saving Mom](https://moneysavingmom.com/) | 143,395 | 338,300 | — | — |
-| [BetaList](https://betalist.com) | 146,676 | 274,200 | — | — |
 | [Elephant Journal](https://www.elephantjournal.com/) | 152,761 | 346,900 | — | — |
 | [LibHunt](https://libhunt.com) | 168,074 | 247,000 | — | — |
 | [Tutorful](https://tutorful.com) | 169,304 | 237,400 | — | — |
 | [iphone Life](http://www.iphonelife.com/) | 170,871 | 329,100 | — | — |
-| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | — | — |
-| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | — | — |
 | [Fooddive](https://www.fooddive.com/) | 204,581 | 268,700 | — | — |
 | [CoSchedule](https://coschedule.com/blog/write-for-us) | 222,478 | 163,100 | — | — |
 | [The Pie News](https://thepienews.com/) | 228,384 | 225,800 | — | — |
@@ -110,7 +172,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Mac Stories](http://www.macstories.net/) | 301,240 | 166,800 | — | — |
 | [Kevin MD](https://www.kevinmd.com/) | 339,789 | 132,100 | — | — |
 | [Wise Bread](https://wisebread.com) | 345,192 | 134,700 | — | — |
-| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | — | — |
 | [Social Media Examiner](https://www.socialmediaexaminer.com/writers/) | 373,605 | 112,000 | — | — |
 | [OSS Insight](https://ossinsight.io) | 385,620 | 97,200 | — | — |
 | [Foundr](https://foundr.com) | 390,774 | 94,900 | — | — |
@@ -134,29 +195,20 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Outbrain](https://www.outbrain.com/) | — | 145,900,000 | — | — |
 | [Creately](https://creately.com) | — | 908,900 | — | — |
 | [Mailjet](https://www.mailjet.com/contributor-guidelines/) | — | 658,300 | — | — |
-| [Benchmark](https://www.benchmarkemail.com/) | — | 242,500 | — | — |
 | [KillerStartups](https://killerstartups.com/how-to-submit/) | — | 255 | — | — |
-| [/r/thesidehustle/](https://www.reddit.com/r/thesidehustle) | — | — | — | — |
 | [American Entrepreneurs (Business Networking in the United States)](https://www.facebook.com/groups/1097268903625200/) | — | — | — | — |
 | [Android App Makers](https://www.hamsterpad.com/chat/androidappmakers) | — | — | — | — |
 | [AngularBeers](http://slackin.angularbeers.org/) | — | — | — | — |
 | [AWS](https://www.hamsterpad.com/chat/reinvent2015) | — | — | — | — |
-| [B2B Stack](https://b2bstack.com.br) | — | — | — | — |
-| [B2Bmarketing](https://www.b2bmarketing.net/en-gb/get-involved) | — | — | — | — |
 | [BabelJS](https://slack.babeljs.io/) | — | — | — | — |
-| [Beezzly](https://beezzly.com) | — | — | — | — |
-| [BetaBound](https://www.centercode.com/betabound) | — | — | — | — |
 | [BILLIONAIRES MINDSET](https://www.facebook.com/groups/137883027053456/) | — | — | — | — |
-| [Bizglide](https://bizglide.in/write-for-us.php) | — | — | — | — |
 | [Black Entrepreneurs United](https://www.facebook.com/groups/2066801190056697/) | — | — | — | — |
 | [Black Entrepreneurs Worldwide](https://www.facebook.com/groups/BlackEntrepreneurNetwork) | — | — | — | — |
-| [Blissfully Domestic](http://blissfullydomestic.com/) | — | — | — | — |
 | [BoroJS](http://slack.borojs.com/) | — | — | — | — |
 | [Build In Public](https://twitter.com/i/communities/1495042358068477955) | — | — | — | — |
 | [Business And Entrepreneurship Ideas – Combating Unemployment](https://www.facebook.com/groups/512513202898373) | — | — | — | — |
 | [Business from Home](https://www.facebook.com/groups/businessfh/) | — | — | — | — |
 | [Business Owners in USA/Canada](https://www.facebook.com/groups/500640940273535/) | — | — | — | — |
-| [Capterra](https://capterra.com) | — | — | — | — |
 | [Cloud Foundry](https://slack.cloudfoundry.org/) | — | — | — | — |
 | [Cloud Native Computing Foundation](https://slack.cncf.io/) | — | — | — | — |
 | [CollabHub](http://collabhub.techjobs.me/) | — | — | — | — |
@@ -210,7 +262,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Free Apps Arcade](http://freeappsarcade.com/) | — | — | — | — |
 | [free-for.dev](https://free-for.dev) | — | — | — | — |
 | [Frontend Developers](http://frontenddevelopers.org/) | — | — | — | — |
-| [G2](https://www.g2.com/) | — | — | — | — |
 | [George Papatheodorou Blog](https://georgepapatheodorou.com/submit-guest-post/) | — | — | — | — |
 | [GetApp](https://getapp.com) | — | — | — | — |
 | [Getting Smart](https://www.gettingsmart.com/) | — | — | — | — |
@@ -225,7 +276,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Gophers Community](https://docs.google.com/forms/d/e/1FAIpQLScNsNXbz2SCLH5hVNoZS0C70nPAXv730SW9F3K1g6iVvlcUTg/viewform?fbzx=4754263898376949596#start=invite) | — | — | — | — |
 | [Guardian Technology](http://www.theguardian.com/uk/technology) | — | — | — | — |
 | [HackClub](https://slack.hackclub.com/) | — | — | — | — |
-| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | — | — |
 | [Hardware Theory](https://notiontheory.typeform.com/to/ulowZV) | — | — | — | — |
 | [HashtagAndroid](http://www.hashtagandroid.net/) | — | — | — | — |
 | [Health Resource 4u](https://www.healthresource4u.com/) | — | — | — | — |
@@ -235,7 +285,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [imore](http://www.imore.com/) | — | — | — | — |
 | [Income Diary](https://www.incomediary.com/) | — | — | — | — |
 | [Index.co](https://index.co/) | — | — | — | — |
-| [Indie Hackers](https://www.indiehackers.com/products) | — | — | — | — |
 | [IndieNeed](https://indieneed.com) | — | — | — | — |
 | [IndieTools](https://www.indietools.app/) | — | — | — | — |
 | [Infed.org](https://infed.org) | — | — | — | — |
@@ -292,8 +341,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [OpenAlternative](https://openalternative.co) | — | — | — | — |
 | [OpenContrail](http://slack.opencontrail.org/) | — | — | — | — |
 | [Pando Daily](https://pando.com/) | — | — | — | — |
-| [Peerlist](https://peerlist.io/scroll) | — | — | — | — |
-| [PeerPush](https://peerpush.com) | — | — | — | — |
 | [Pick The Brain](https://www.pickthebrain.com/blog/) | — | — | — | — |
 | [PitchWall](https://pitchwall.co/) | — | — | — | — |
 | [Platform.sh](https://platform.sh) | — | — | — | — |
@@ -304,53 +351,8 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Product Manager HQ](https://www.productmanagerhq.com/join-the-community/) | — | — | — | — |
 | [Product School](https://www.productschool.com/slack-community/) | — | — | — | — |
 | [Python Developers](https://pythondevelopers.herokuapp.com/) | — | — | — | — |
-| [r/AccountingDepartment](https://www.reddit.com/r/AccountingDepartment) | — | — | — | — |
-| [r/advancedentrepreneur](https://www.reddit.com/r/advancedentrepreneur) | — | — | — | — |
-| [r/Advertising](https://www.reddit.com/r/Advertising) | — | — | — | — |
-| [r/alphaandbetausers](https://www.reddit.com/r/alphaandbetausers) | — | — | — | — |
-| [r/AskMarketing](https://www.reddit.com/r/AskMarketing) | — | — | — | — |
-| [r/Business\_Ideas](https://www.reddit.com/r/Business_Ideas) | — | — | — | — |
-| [r/Businessideas](https://www.reddit.com/r/Businessideas) | — | — | — | — |
-| [r/CopyWriting](https://www.reddit.com/r/CopyWriting) | — | — | — | — |
-| [r/coupons](https://www.reddit.com/r/coupons) | — | — | — | — |
-| [r/Crowdfunding](https://www.reddit.com/r/Crowdfunding) | — | — | — | — |
-| [r/eCommerce](https://www.reddit.com/r/eCommerce) | — | — | — | — |
-| [r/EmailMarketing](https://www.reddit.com/r/EmailMarketing) | — | — | — | — |
-| [r/Entrepreneur](https://www.reddit.com/r/Entrepreneur) | — | — | — | — |
-| [r/EntrepreneurRideAlong/](https://www.reddit.com/r/EntrepreneurRideAlong) | — | — | — | — |
-| [r/GrowMyBusiness](https://www.reddit.com/r/GrowMyBusiness) | — | — | — | — |
-| [r/GrowthHacking](https://www.reddit.com/r/GrowthHacking) | — | — | — | — |
-| [r/HWStartups](https://www.reddit.com/r/HWStartups) | — | — | — | — |
-| [r/indiebiz](https://www.reddit.com/r/indiebiz) | — | — | — | — |
-| [r/Kickstarter](https://www.reddit.com/r/Kickstarter) | — | — | — | — |
-| [r/LadyBusiness](https://www.reddit.com/r/LadyBusiness) | — | — | — | — |
-| [r/MadeThis](https://www.reddit.com/r/MadeThis) | — | — | — | — |
-| [r/Marketing](https://www.reddit.com/r/marketing) | — | — | — | — |
-| [r/NoCodeSaaS/](https://www.reddit.com/r/NoCodeSaaS) | — | — | — | — |
-| [r/Plugyourproduct](https://www.reddit.com/r/Plugyourproduct) | — | — | — | — |
-| [r/RantsFromRetail](https://www.reddit.com/r/RantsFromRetail) | — | — | — | — |
-| [r/Restaurateur](https://www.reddit.com/r/Restaurateur) | — | — | — | — |
-| [r/Retail](https://www.reddit.com/r/Retail) | — | — | — | — |
-| [r/Roastmystartup](https://www.reddit.com/r/roastmystartup) | — | — | — | — |
-| [r/Sales](https://www.reddit.com/r/Sales) | — | — | — | — |
-| [r/SmallBusiness](https://www.reddit.com/r/SmallBusiness) | — | — | — | — |
-| [r/SocialMedia](https://www.reddit.com/r/SocialMedia) | — | — | — | — |
-| [r/startup](https://www.reddit.com/r/startup) | — | — | — | — |
-| [r/startup\_resources](https://www.reddit.com/r/startup_resources) | — | — | — | — |
-| [r/Startups](https://www.reddit.com/r/Startups) | — | — | — | — |
-| [r/startups\_promotion/](https://www.reddit.com/r/startups_promotion) | — | — | — | — |
-| [r/streetwearstartup](https://www.reddit.com/r/streetwearstartup) | — | — | — | — |
-| [r/sweatystartup](https://www.reddit.com/r/sweatystartup) | — | — | — | — |
-| [r/VentureCapital](https://www.reddit.com/r/VentureCapital) | — | — | — | — |
-| [r/VenturedCapital](https://www.reddit.com/r/VenturedCapital) | — | — | — | — |
-| [r/WebMarketing](https://www.reddit.com/r/WebMarketing) | — | — | — | — |
 | [Razorianfly](http://razorianfly.com/) | — | — | — | — |
 | [ReactJS](https://slack.reactjsnews.com/) | — | — | — | — |
-| [Reddit r/indiehackers](https://www.reddit.com/r/indiehackers) | — | — | — | — |
-| [Reddit r/SaaS](https://www.reddit.com/r/SaaS) | — | — | — | — |
-| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | — | — |
-| [Reddit r/webhosting](https://www.reddit.com/r/webhosting) | — | — | — | — |
-| [Reddit r/WordPress](https://www.reddit.com/r/Wordpress) | — | — | — | — |
 | [Reindex](http://slack.reindex.io/) | — | — | — | — |
 | [Remote Tools](https://remote.tools/) | — | — | — | — |
 | [SaaS Comunity](http://saasalliance.com/) | — | — | — | — |
@@ -386,7 +388,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Socket.io](https://socket.io) | — | — | — | — |
 | [Software Advice](https://softwareadvice.com) | — | — | — | — |
 | [SoftwareSuggest](https://softwaresuggest.com) | — | — | — | — |
-| [SourceForge](https://sourceforge.net) | — | — | — | — |
 | [Spec Network](https://spec.fm/) | — | — | — | — |
 | [Springwise](https://springwise.com/submit-an-innovation/) | — | — | — | — |
 | [StackShare](https://stackshare.io) | — | — | — | — |
@@ -418,7 +419,6 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [TechMaster](https://techmasters.chat/) | — | — | — | — |
 | [Techmod](https://techmod.com) | — | — | — | — |
 | [Telescope](http://slack.telescopeapp.org/) | — | — | — | — |
-| [The Blog Herald](https://www.blogherald.com/contact-us/) | — | — | — | — |
 | [The Disruptive Entrepreneurs Community](https://www.facebook.com/groups/DisruptiveEntrepreneursCommunity) | — | — | — | — |
 | [The Foodellers](https://thefoodellers.com/en/) | — | — | — | — |
 | [The Master Cleanse](https://themastercleanse.com/) | — | — | — | — |

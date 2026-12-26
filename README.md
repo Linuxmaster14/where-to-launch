@@ -8,23 +8,23 @@ The dataset lives in [places.json](places.json). Browse the [full directory](PLA
 
 | Site | Global rank | Estimated monthly visits | DR3 | DR4 | Good fit for |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | — | — | Broad launches to early adopters. |
-| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | — | — | Selling software through deals. |
-| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | — | — | API marketplace listings. |
-| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | — | — | Paid AI tool listing. |
-| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | — | — | Indian startup press. |
-| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | — | — | Developer and designer projects. |
-| [BetaList](https://betalist.com) | 146,676 | 274,200 | — | — | Finding beta users (paid). |
-| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | — | — | Open-source alternatives. |
-| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | — | — | General launches, free queue. |
-| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | — | — | Developer tools. |
-| [PeerPush](https://peerpush.com) | — | — | — | — | Post-launch discovery. |
-| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | — | — | Technical projects. |
-| [Indie Hackers](https://www.indiehackers.com/products) | — | — | — | — | Indie products and founders. |
+| [Product Hunt](https://www.producthunt.com/) | 12,128 | 5,700,000 | 92 | 91 | Broad launches to early adopters. |
+| [AppSumo](https://sell.appsumo.com/) | 36,346 | 1,400,000 | 83 | 11 | Selling software through deals. |
+| [RapidAPI Hub](https://rapidapi.com) | 40,680 | 905,600 | 84 | 78 | API marketplace listings. |
+| [Toolify](https://www.toolify.ai/submit) | 59,075 | 979,000 | 73 | 66 | Paid AI tool listing. |
+| [Inc42](https://inc42.com/startup-submission/) | 68,610 | 915,600 | 82 | 78 | Indian startup press. |
+| [Peerlist Launchpad](https://peerlist.io/launchpad) | 110,505 | 439,600 | 78 | 73 | Developer and designer projects. |
+| [BetaList](https://betalist.com) | 146,676 | 274,200 | 77 | 72 | Finding beta users (paid). |
+| [OpenSourceAlternative](https://opensourcealternative.to) | 194,198 | 199,700 | 48 | 36 | Open-source alternatives. |
+| [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | 77 | 74 | General launches, free queue. |
+| [DevHunt](https://devhunt.org) | 370,668 | 106,900 | 72 | 68 | Developer tools. |
+| [PeerPush](https://peerpush.com) | — | — | 80 | 78 | Post-launch discovery. |
+| [Hacker News (Show HN)](https://news.ycombinator.com/show) | — | — | 91 | 89 | Technical projects. |
+| [Indie Hackers](https://www.indiehackers.com/products) | — | — | 82 | 76 | Indie products and founders. |
 | [AlternativeTo](https://alternativeto.net) | — | — | 83 | 80 | Software alternative searches. |
-| [G2](https://www.g2.com/) | — | — | — | — | B2B software listings. |
-| [SourceForge](https://sourceforge.net) | — | — | — | — | Software and open source. |
-| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | — | — | Maker feedback. |
+| [G2](https://www.g2.com/) | — | — | 91 | 91 | B2B software listings. |
+| [SourceForge](https://sourceforge.net) | — | — | 93 | 91 | Software and open source. |
+| [Reddit r/SideProject](https://www.reddit.com/r/SideProject) | — | — | 95 | 94 | Maker feedback. |
 
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 

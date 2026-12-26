@@ -14,6 +14,11 @@
         "country_code": "US",
         "rank": 5772
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 92,
+      "dr4": 91
     }
   },
   {
@@ -31,6 +36,11 @@
         "country_code": "IN",
         "rank": 48996
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 77,
+      "dr4": 74
     }
   },
   {
@@ -48,6 +58,11 @@
         "country_code": "IN",
         "rank": 27706
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 78,
+      "dr4": 73
     }
   },
   {
@@ -65,6 +80,11 @@
         "country_code": "IN",
         "rank": 25081
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 77,
+      "dr4": 72
     }
   },
   {
@@ -90,6 +110,11 @@
         "country_code": "IN",
         "rank": 94191
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 72,
+      "dr4": 68
     }
   },
   {
@@ -177,7 +202,12 @@
     "url": "https://peerpush.com",
     "description": "A launch directory for software products and indie projects.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 80,
+      "dr4": 78
+    }
   },
   {
     "id": "indieneed",
@@ -278,7 +308,12 @@
     "url": "https://www.g2.com/",
     "description": "A business software review site where vendors can create and claim public product profiles.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 91
+    }
   },
   {
     "id": "capterra",
@@ -286,7 +321,12 @@
     "url": "https://capterra.com",
     "description": "A software discovery and comparison directory with vendor listings.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 91
+    }
   },
   {
     "id": "getapp",
@@ -310,7 +350,12 @@
     "url": "https://sourceforge.net",
     "description": "A directory where software vendors and open-source projects can publish public listings.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 93,
+      "dr4": 91
+    }
   },
   {
     "id": "trustradius",
@@ -390,7 +435,12 @@
     "url": "https://b2bstack.com.br",
     "description": "A Brazilian business software marketplace where vendors can list products.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 62,
+      "dr4": 63
+    }
   },
   {
     "id": "confettisaas",
@@ -422,7 +472,12 @@
     "url": "https://news.ycombinator.com/show",
     "description": "A Hacker News submission format for sharing a project people can try and discussing it with the community.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 89
+    }
   },
   {
     "id": "indie-hackers",
@@ -430,7 +485,12 @@
     "url": "https://www.indiehackers.com/products",
     "description": "A community for independent founders to share products and discuss how they build and grow them.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 82,
+      "dr4": 76
+    }
   },
   {
     "id": "dev-community",
@@ -494,7 +554,12 @@
     "url": "https://www.centercode.com/betabound",
     "description": "A beta-testing program that connects companies with testers for unreleased products.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 67,
+      "dr4": 58
+    }
   },
   {
     "id": "appsumo",
@@ -511,6 +576,11 @@
         "country_code": "US",
         "rank": 26088
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 83,
+      "dr4": 11
     }
   },
   {
@@ -583,6 +653,11 @@
         "country_code": "IN",
         "rank": 12758
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 84,
+      "dr4": 78
     }
   },
   {
@@ -662,6 +737,11 @@
         "country_code": "IN",
         "rank": 48399
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 48,
+      "dr4": 36
     }
   },
   {
@@ -679,6 +759,11 @@
         "country_code": "CN",
         "rank": 15624
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 73,
+      "dr4": 66
     }
   },
   {
@@ -767,6 +852,11 @@
         "country_code": "IN",
         "rank": 5738
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 82,
+      "dr4": 78
     }
   },
   {
@@ -817,6 +907,11 @@
         "country_code": "US",
         "rank": 29126
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 91,
+      "dr4": 91
     }
   },
   {
@@ -866,7 +961,12 @@
     "url": "https://www.reddit.com/r/SideProject",
     "description": "Reddit-Side projects is a great subreddit for new startups to get feedback on ideas for businesses and small side projects",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "reddit-r-saas",
@@ -874,7 +974,12 @@
     "url": "https://www.reddit.com/r/SaaS",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "reddit-r-wordpress",
@@ -882,7 +987,12 @@
     "url": "https://www.reddit.com/r/Wordpress",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "reddit-r-webhosting",
@@ -890,7 +1000,12 @@
     "url": "https://www.reddit.com/r/webhosting",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "reddit-r-indiehackers",
@@ -898,7 +1013,12 @@
     "url": "https://www.reddit.com/r/indiehackers",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "stacker-news",
@@ -923,7 +1043,12 @@
     "url": "https://peerlist.io/scroll",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 78,
+      "dr4": 73
+    }
   },
   {
     "id": "startup-tile",
@@ -1022,6 +1147,11 @@
         "country_code": "US",
         "rank": 40367
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 87,
+      "dr4": 81
     }
   },
   {
@@ -1072,6 +1202,11 @@
         "country_code": "US",
         "rank": 30840
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 90,
+      "dr4": 85
     }
   },
   {
@@ -1189,7 +1324,12 @@
     "url": "https://www.reddit.com/r/Entrepreneur",
     "description": "A subreddit for discussing entrepreneurship and sharing startup experiences.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "huffpost",
@@ -1503,7 +1643,12 @@
     "url": "https://www.reddit.com/r/marketing",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-askmarketing",
@@ -1511,7 +1656,12 @@
     "url": "https://www.reddit.com/r/AskMarketing",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-socialmedia",
@@ -1519,7 +1669,12 @@
     "url": "https://www.reddit.com/r/SocialMedia",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-copywriting",
@@ -1527,7 +1682,12 @@
     "url": "https://www.reddit.com/r/CopyWriting",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-advertising",
@@ -1535,7 +1695,12 @@
     "url": "https://www.reddit.com/r/Advertising",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-webmarketing",
@@ -1543,7 +1708,12 @@
     "url": "https://www.reddit.com/r/WebMarketing",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-emailmarketing",
@@ -1551,7 +1721,12 @@
     "url": "https://www.reddit.com/r/EmailMarketing",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-sales",
@@ -1559,7 +1734,12 @@
     "url": "https://www.reddit.com/r/Sales",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-plugyourproduct",
@@ -1567,7 +1747,12 @@
     "url": "https://www.reddit.com/r/Plugyourproduct",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-coupons",
@@ -1575,7 +1760,12 @@
     "url": "https://www.reddit.com/r/coupons",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-growmybusiness",
@@ -1583,7 +1773,12 @@
     "url": "https://www.reddit.com/r/GrowMyBusiness",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-growthhacking",
@@ -1591,7 +1786,12 @@
     "url": "https://www.reddit.com/r/GrowthHacking",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-alphaandbetausers",
@@ -1599,7 +1799,12 @@
     "url": "https://www.reddit.com/r/alphaandbetausers",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-indiebiz",
@@ -1607,7 +1812,12 @@
     "url": "https://www.reddit.com/r/indiebiz",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-startup",
@@ -1615,7 +1825,12 @@
     "url": "https://www.reddit.com/r/startup",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-roastmystartup",
@@ -1623,7 +1838,12 @@
     "url": "https://www.reddit.com/r/roastmystartup",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-sweatystartup",
@@ -1631,7 +1851,12 @@
     "url": "https://www.reddit.com/r/sweatystartup",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-smallbusiness",
@@ -1639,7 +1864,12 @@
     "url": "https://www.reddit.com/r/SmallBusiness",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-startups",
@@ -1647,7 +1877,12 @@
     "url": "https://www.reddit.com/r/Startups",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-advancedentrepreneur",
@@ -1655,7 +1890,12 @@
     "url": "https://www.reddit.com/r/advancedentrepreneur",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-thesidehustle",
@@ -1663,7 +1903,12 @@
     "url": "https://www.reddit.com/r/thesidehustle",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-startups-promotion",
@@ -1671,7 +1916,12 @@
     "url": "https://www.reddit.com/r/startups_promotion",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-entrepreneurridealong",
@@ -1679,7 +1929,12 @@
     "url": "https://www.reddit.com/r/EntrepreneurRideAlong",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-madethis",
@@ -1687,7 +1942,12 @@
     "url": "https://www.reddit.com/r/MadeThis",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-venturecapital",
@@ -1695,7 +1955,12 @@
     "url": "https://www.reddit.com/r/VentureCapital",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-venturedcapital",
@@ -1703,7 +1968,12 @@
     "url": "https://www.reddit.com/r/VenturedCapital",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-crowdfunding",
@@ -1711,7 +1981,12 @@
     "url": "https://www.reddit.com/r/Crowdfunding",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-kickstarter",
@@ -1719,7 +1994,12 @@
     "url": "https://www.reddit.com/r/Kickstarter",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-hwstartups",
@@ -1727,7 +2007,12 @@
     "url": "https://www.reddit.com/r/HWStartups",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-ladybusiness",
@@ -1735,7 +2020,12 @@
     "url": "https://www.reddit.com/r/LadyBusiness",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-streetwearstartup",
@@ -1743,7 +2033,12 @@
     "url": "https://www.reddit.com/r/streetwearstartup",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-startup-resources",
@@ -1751,7 +2046,12 @@
     "url": "https://www.reddit.com/r/startup_resources",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-businessideas",
@@ -1759,7 +2059,12 @@
     "url": "https://www.reddit.com/r/Businessideas",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-business-ideas",
@@ -1767,7 +2072,12 @@
     "url": "https://www.reddit.com/r/Business_Ideas",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-accountingdepartment",
@@ -1775,7 +2085,12 @@
     "url": "https://www.reddit.com/r/AccountingDepartment",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-restaurateur",
@@ -1783,7 +2098,12 @@
     "url": "https://www.reddit.com/r/Restaurateur",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-retail",
@@ -1791,7 +2111,12 @@
     "url": "https://www.reddit.com/r/Retail",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-rantsfromretail",
@@ -1799,7 +2124,12 @@
     "url": "https://www.reddit.com/r/RantsFromRetail",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-ecommerce",
@@ -1807,7 +2137,12 @@
     "url": "https://www.reddit.com/r/eCommerce",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "r-nocodesaas",
@@ -1815,7 +2150,12 @@
     "url": "https://www.reddit.com/r/NoCodeSaaS",
     "description": "Sub Reddit",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 95,
+      "dr4": 94
+    }
   },
   {
     "id": "angellist",
@@ -3027,6 +3367,11 @@
         "country_code": "US",
         "rank": 27252
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 76,
+      "dr4": 70
     }
   },
   {
@@ -3081,7 +3426,12 @@
     "url": "https://beezzly.com",
     "description": "Contact Page: Become a Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 27,
+      "dr4": 19
+    }
   },
   {
     "id": "open-swift",
@@ -3455,6 +3805,11 @@
         "country_code": "US",
         "rank": 4024
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 83,
+      "dr4": 80
     }
   },
   {
@@ -3529,7 +3884,12 @@
     "url": "https://bizglide.in/write-for-us.php",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 39,
+      "dr4": 45
+    }
   },
   {
     "id": "addicted-2-success",
@@ -3746,6 +4106,11 @@
         "country_code": "US",
         "rank": 15829
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 80,
+      "dr4": 80
     }
   },
   {
@@ -3770,7 +4135,12 @@
     "url": "http://blissfullydomestic.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 42,
+      "dr4": 25
+    }
   },
   {
     "id": "wc",
@@ -4189,6 +4559,11 @@
       "monthly_visits": 242500,
       "global_rank": null,
       "country_rank": null
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 83,
+      "dr4": 88
     }
   },
   {
@@ -4378,6 +4753,11 @@
         "country_code": "US",
         "rank": 39440
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 72,
+      "dr4": 51
     }
   },
   {
@@ -4427,7 +4807,12 @@
     "url": "https://www.b2bmarketing.net/en-gb/get-involved",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 76,
+      "dr4": 71
+    }
   },
   {
     "id": "indiewire",
@@ -4641,7 +5026,12 @@
     "url": "https://www.blogherald.com/contact-us/",
     "description": "Contact Page: Contact Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-26",
+      "dr3": 68,
+      "dr4": 73
+    }
   },
   {
     "id": "well-being-secrets",

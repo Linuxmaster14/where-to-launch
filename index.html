@@ -191,6 +191,7 @@
 <footer>
   <div class="stats" id="stats"></div>
   <p>A dash indicates an unavailable figure. Domain Rating by <a href="https://ahrefs.com/">Ahrefs</a>.</p>
+  <p id="updated" hidden>Last updated <time></time></p>
   <a class="repo" href="https://github.com/Linuxmaster14/where-to-launch">★ Star or add your site on GitHub</a>
 </footer>
 </main>
@@ -566,6 +567,17 @@ function renderStats(data) {
     return item;
   }));
 }
+
+// date of the latest commit on GitHub; the line stays hidden if GitHub can't be reached
+fetch("https://api.github.com/repos/Linuxmaster14/where-to-launch/commits/main")
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(({ commit }) => {
+    const date = new Date(commit.committer.date), time = document.querySelector("#updated time");
+    time.dateTime = date.toISOString();
+    time.textContent = date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+    document.getElementById("updated").hidden = false;
+  })
+  .catch(() => {});
 
 fetch("places.json")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))

@@ -5114,5 +5114,293 @@
     "description": "An AI tools directory with comparisons, prompts and a glossary. Submissions need an account and are reviewed by editors.",
     "submission_pricing": "free",
     "traffic": null
+  },
+  {
+    "id": "official-mcp-registry",
+    "name": "Official MCP Registry",
+    "url": "https://modelcontextprotocol.io/registry/quickstart",
+    "description": "The official registry of Model Context Protocol servers, published to with a command-line tool.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "glama",
+    "name": "Glama",
+    "url": "https://glama.ai/mcp/servers",
+    "description": "A directory of MCP servers with quality scores, tool details, and hosted connectors.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "mcp-so",
+    "name": "MCP.so",
+    "url": "https://mcp.so/submit",
+    "description": "A directory of MCP servers and clients, with paid listings that publish instantly.",
+    "submission_pricing": "paid",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "mcp-market",
+    "name": "MCP Market",
+    "url": "https://mcpmarket.com/submit",
+    "description": "A directory of MCP servers and agent skills, with a free review queue and paid fast listing.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "lobehub-mcp",
+    "name": "LobeHub MCP Marketplace",
+    "url": "https://lobehub.com/mcp",
+    "description": "A marketplace of MCP servers for the LobeHub agent platform.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "claude-connectors-directory",
+    "name": "Claude Connectors Directory",
+    "url": "https://claude.com/docs/connectors/building/submission",
+    "description": "Anthropic's reviewed directory of connectors for Claude. Submitting needs a paid Claude plan.",
+    "submission_pricing": null,
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "chatgpt-plugins-directory",
+    "name": "ChatGPT Plugins Directory",
+    "url": "https://developers.openai.com/apps-sdk/deploy/submission",
+    "description": "OpenAI's reviewed directory of plugins for ChatGPT and Codex.",
+    "submission_pricing": null,
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "grok-build-directory",
+    "name": "Grok Build Directory",
+    "url": "https://grok-build.directory/plugins/new",
+    "description": "A community directory of plugins, MCP servers, and rules, formerly Cursor Directory.",
+    "submission_pricing": null,
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "cline-mcp-marketplace",
+    "name": "Cline MCP Marketplace",
+    "url": "https://github.com/cline/mcp-marketplace",
+    "description": "MCP servers that Cline users can install in one click, submitted through a GitHub issue.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "awesome-mcp-servers",
+    "name": "Awesome MCP Servers",
+    "url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "description": "A curated GitHub list of MCP servers, open to pull requests.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "awesome-remote-mcp-servers",
+    "name": "Awesome Remote MCP Servers",
+    "url": "https://github.com/punkpeye/awesome-remote-mcp-servers",
+    "description": "A curated GitHub list of hosted MCP servers, open to pull requests.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "n8n-creator-portal",
+    "name": "n8n Creator Portal",
+    "url": "https://creators.n8n.io/",
+    "description": "Submit workflow templates and community nodes to the n8n automation library.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "zapier-app-directory",
+    "name": "Zapier App Directory",
+    "url": "https://docs.zapier.com/platform/publish/public-integration",
+    "description": "Publish a public integration so Zapier users can connect your product.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "make-app-directory",
+    "name": "Make App Directory",
+    "url": "https://developers.make.com/custom-apps-documentation/app-review",
+    "description": "Publish an app for Make automation scenarios after a review by its team.",
+    "submission_pricing": null,
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "pipedream",
+    "name": "Pipedream",
+    "url": "https://github.com/PipedreamHQ/pipedream",
+    "description": "An integration platform that accepts new app components through GitHub pull requests.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "wordpress-plugin-directory",
+    "name": "WordPress Plugin Directory",
+    "url": "https://wordpress.org/plugins/developers/add/",
+    "description": "The official directory of WordPress plugins, reviewed by hand and limited to GPL-compatible code.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "shopify-app-store",
+    "name": "Shopify App Store",
+    "url": "https://shopify.dev/docs/apps/launch/distribution",
+    "description": "The official app store for Shopify merchants, with a one-time registration fee.",
+    "submission_pricing": "paid",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "chrome-web-store",
+    "name": "Chrome Web Store",
+    "url": "https://developer.chrome.com/docs/webstore/register",
+    "description": "The official store for Chrome extensions, with a one-time registration fee.",
+    "submission_pricing": "paid",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "firefox-add-ons",
+    "name": "Firefox Add-ons",
+    "url": "https://addons.mozilla.org/developers/",
+    "description": "Mozilla's official directory of Firefox extensions and themes.",
+    "submission_pricing": null,
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "microsoft-edge-add-ons",
+    "name": "Microsoft Edge Add-ons",
+    "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
+    "description": "The official store for Microsoft Edge extensions, with no registration fee.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "github-marketplace",
+    "name": "GitHub Marketplace",
+    "url": "https://docs.github.com/en/actions/how-tos/create-and-publish-actions/publish-in-github-marketplace",
+    "description": "Publish a GitHub Action where developers search for workflow tools.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "postman-api-network",
+    "name": "Postman API Network",
+    "url": "https://www.postman.com/explore",
+    "description": "A public network where companies share API collections and documentation.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "apis-guru",
+    "name": "APIs.guru",
+    "url": "https://apis.guru/add-api/",
+    "description": "An open directory of public APIs with OpenAPI definitions.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "apis-io",
+    "name": "APIs.io",
+    "url": "https://apis.io/add/",
+    "description": "A search engine for APIs, listed through a form or an APIs.json file.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "public-apis",
+    "name": "Public APIs",
+    "url": "https://github.com/public-apis/public-apis",
+    "description": "A curated GitHub list of APIs with free access, open to pull requests.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "launchigniter",
+    "name": "LaunchIgniter",
+    "url": "https://launchigniter.com/submit",
+    "description": "A launch platform for new products, with a free queue and paid launches.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "theres-an-ai-for-that",
+    "name": "There's An AI For That",
+    "url": "https://theresanaiforthat.com/launch/",
+    "description": "A large directory of AI tools with paid launches.",
+    "submission_pricing": "paid",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "topai-tools",
+    "name": "TopAI.tools",
+    "url": "https://topai.tools/submit",
+    "description": "A directory of AI tools with paid, reviewed listings.",
+    "submission_pricing": "paid",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "that-ai-collection",
+    "name": "That AI Collection",
+    "url": "https://thataicollection.com/submit",
+    "description": "A directory of AI tools with a free review queue and paid publishing.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "powered-by-ai",
+    "name": "PoweredByAI",
+    "url": "https://poweredbyai.app/submit-tool",
+    "description": "A directory of AI tools with free and paid listings.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "ai-agents-info",
+    "name": "AI Agents Info",
+    "url": "https://www.aiagentsinfo.com/submit",
+    "description": "A directory of AI agents with free listings and paid featured spots.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "what-are-you-building-ai",
+    "name": "WhatAreYouBuilding.AI",
+    "url": "https://whatareyoubuilding.ai/submit",
+    "description": "A free directory where founders list the startups they are building.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
   }
 ]

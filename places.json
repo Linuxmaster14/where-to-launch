@@ -3963,7 +3963,12 @@
     "url": "https://wpnewsify.com/",
     "description": "Contact page : Write for us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 50,
+      "dr4": 52
+    }
   },
   {
     "id": "wp-sauce",
@@ -3971,7 +3976,12 @@
     "url": "https://wpsauce.com/",
     "description": "Contact page : Guest post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 59,
+      "dr4": 43
+    }
   },
   {
     "id": "elearn-magazine",
@@ -4141,7 +4151,12 @@
     "url": "https://zeit.chat/",
     "description": "Cloud deployment service and free global DNS",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 44,
+      "dr4": 1.1
+    }
   },
   {
     "id": "pole-position-marketing",
@@ -4859,6 +4874,11 @@
         "country_code": "US",
         "rank": 195
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 93,
+      "dr4": 91
     }
   },
   {
@@ -5310,7 +5330,12 @@
     "url": "https://workingmother.com",
     "description": "Contact Page: Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 75,
+      "dr4": 67
+    }
   },
   {
     "id": "foundr",
@@ -5548,7 +5573,12 @@
     "url": "https://ynteractive.com/content/ai-tools/submit",
     "description": "A free AI tools directory with hands-on lessons. Listings are free through a 1-minute submit form.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 45,
+      "dr4": 1.4
+    }
   },
   {
     "id": "tiorai",

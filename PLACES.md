@@ -76,6 +76,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Guardian Technology](http://www.theguardian.com/uk/technology) | — | — | 93 | 94 |
 | [Psychology Today](https://www.psychologytoday.com/us) | 2,691 | 20,000,000 | 93 | 92 |
 | [HubSpot](https://hubspot.com) | 562 | 44,100,000 | 93 | 91 |
+| [Wall Street Journal](https://www.wsj.com/) | 664 | 81,700,000 | 93 | 91 |
 | [GitLab Explore](https://gitlab.com/explore) | — | — | 93 | 91 |
 | [SourceForge](https://sourceforge.net) | — | — | 93 | 91 |
 | [Hardware Theory](https://notiontheory.typeform.com/to/ulowZV) | — | — | 93 | 0 |
@@ -205,6 +206,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Product School](https://www.productschool.com/slack-community/) | — | — | 75 | 70 |
 | [Shout Me Loud](https://www.shoutmeloud.com/) | — | — | 75 | 70 |
 | [Getting Smart](https://www.gettingsmart.com/) | — | — | 75 | 67 |
+| [Working Mother](https://workingmother.com) | — | — | 75 | 67 |
 | [Scotch.io](https://scotch.io) | — | — | 75 | 59 |
 | [Aura++](https://auraplusplus.com) | — | — | 74 | 74 |
 | [Wise Bread](https://wisebread.com) | 345,192 | 134,700 | 74 | 71 |
@@ -287,6 +289,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [The SITS Girls](https://www.thesitsgirls.com/submit-blog-post-get-featured/) | — | — | 59 | 68 |
 | [Sheswanderful](https://sheswanderful.com/) | — | — | 59 | 58 |
 | [Launching Next](https://www.launchingnext.com/) | — | — | 59 | 47 |
+| [WP Sauce](https://wpsauce.com/) | — | — | 59 | 43 |
 | [APIs.io](https://apis.io/add/) | — | — | 59 | 17 |
 | [StartupBros Blog](https://startupbros.com) | — | — | 58 | 62 |
 | [Direct2App](https://www.direct2app.com/) | — | — | 57 | 42 |
@@ -311,6 +314,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Northcutt](https://northcutt.com/guest-editorial-policies/) | — | — | 51 | 36 |
 | [Todays Mama](https://todaysmama.com) | — | — | 51 | 32 |
 | [Netted](https://www.netted.net/) | — | — | 51 | 31 |
+| [WP Newsify](https://wpnewsify.com/) | — | — | 50 | 52 |
 | [Product Manager HQ](https://www.productmanagerhq.com/join-the-community/) | — | — | 50 | 37 |
 | [Startup Buffer](https://startupbuffer.com) | — | — | 50 | 36 |
 | [VentureBeat Profiles](https://www.vbprofiles.com/) | — | — | 50 | 26 |
@@ -320,8 +324,10 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [PoweredByAI](https://poweredbyai.app/submit-tool) | — | — | 46 | 23 |
 | [Sidehunt](https://sidehunt.io/) | — | — | 45 | 57 |
 | [CreativeTribes](http://creativetribes.co/) | — | — | 45 | 36 |
+| [Stepthrough](https://ynteractive.com/content/ai-tools/submit) | — | — | 45 | 1.4 |
 | [RankCert](https://rankcert.com/) | — | — | 44 | 39 |
 | [MediaProNet](https://mediapronet.com/) | — | — | 44 | 35 |
+| [zeit.co](https://zeit.chat/) | — | — | 44 | 1.1 |
 | [LaunchRanked](https://launchranked.com) | — | — | 43 | 22 |
 | [Frontend Developers](http://frontenddevelopers.org/) | — | — | 40 | 41 |
 | [TechLila](https://techlila.com) | — | — | 40 | 23 |
@@ -389,9 +395,3 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [ThemeCircle](https://themecircle.com) | — | — | 0.2 | 0 |
 | [CuteHR](https://cutehr.com) | — | — | 0.1 | 0 |
 | [Techmod](https://techmod.com) | — | — | 0 | 0 |
-| [Wall Street Journal](https://www.wsj.com/) | 664 | 81,700,000 | — | — |
-| [Stepthrough](https://ynteractive.com/content/ai-tools/submit) | — | — | — | — |
-| [Working Mother](https://workingmother.com) | — | — | — | — |
-| [WP Newsify](https://wpnewsify.com/) | — | — | — | — |
-| [WP Sauce](https://wpsauce.com/) | — | — | — | — |
-| [zeit.co](https://zeit.chat/) | — | — | — | — |

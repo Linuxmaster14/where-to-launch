@@ -159,6 +159,11 @@
         "country_code": "US",
         "rank": 470068
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 75,
+      "dr4": 72
     }
   },
   {
@@ -453,7 +458,12 @@
     "url": "https://www.trustradius.com/",
     "description": "A business technology review platform that publishes software vendor and product profiles.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 85,
+      "dr4": 83
+    }
   },
   {
     "id": "crozdesk",
@@ -591,7 +601,12 @@
     "url": "https://uno.directory",
     "description": "A directory where makers can submit software and online tools.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 73,
+      "dr4": 66
+    }
   },
   {
     "id": "nachonacho",
@@ -856,7 +871,12 @@
     "url": "https://webcurate.co",
     "description": "A submission-based directory of websites and online tools.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 32,
+      "dr4": 3.9
+    }
   },
   {
     "id": "awesome-self-hosted",
@@ -1132,6 +1152,11 @@
         "country_code": "US",
         "rank": 796
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 94,
+      "dr4": 93
     }
   },
   {
@@ -1332,6 +1357,11 @@
         "country_code": "IN",
         "rank": 1448
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 87,
+      "dr4": 84
     }
   },
   {
@@ -2280,7 +2310,12 @@
     "url": "http://venturevillage.eu/",
     "description": "German startup industry news site.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 50,
+      "dr4": 19
+    }
   },
   {
     "id": "forbes-technology",
@@ -2323,6 +2358,11 @@
         "country_code": "US",
         "rank": 2001
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 92,
+      "dr4": 92
     }
   },
   {
@@ -2432,7 +2472,12 @@
     "url": "https://www.vbprofiles.com/",
     "description": "You can add your company there and get the latest updates on recent trends to plan your business accordingly.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 50,
+      "dr4": 26
+    }
   },
   {
     "id": "startupbeat",
@@ -2659,7 +2704,12 @@
     "url": "http://thetechblock.com/",
     "description": "The Best Tech Reads From Around The Web.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 40,
+      "dr4": 10
+    }
   },
   {
     "id": "redmondpie",
@@ -2794,7 +2844,12 @@
     "url": "http://www.touchmyapps.com/",
     "description": "All Things iPhone and iPad for those who like to Touch!",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 36,
+      "dr4": 12
+    }
   },
   {
     "id": "pocket-full-of-apps",
@@ -3012,6 +3067,11 @@
         "country_code": "GB",
         "rank": 8371
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 70,
+      "dr4": 60
     }
   },
   {
@@ -3042,7 +3102,12 @@
     "url": "https://twitter.com/i/communities/1471364264388669440",
     "description": "Twitter community for nocoders",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 98,
+      "dr4": 98
+    }
   },
   {
     "id": "coschedule",
@@ -3205,7 +3270,12 @@
     "url": "https://underconstructionpage.com/",
     "description": "Contact page : Contact us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 78,
+      "dr4": 82
+    }
   },
   {
     "id": "android-united",
@@ -3291,7 +3361,12 @@
     "url": "https://twitter.com/i/communities/1471580197908586507",
     "description": "Twitter community for startup",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 98,
+      "dr4": 98
+    }
   },
   {
     "id": "sheswanderful",
@@ -3360,7 +3435,12 @@
     "url": "https://vueslack.com/",
     "description": "MVVM for building interactive interfaces",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 1,
+      "dr4": 1.8
+    }
   },
   {
     "id": "arizona-state-university",
@@ -3499,6 +3579,11 @@
         "country_code": "US",
         "rank": 47754
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 91,
+      "dr4": 87
     }
   },
   {
@@ -3612,7 +3697,12 @@
     "url": "https://www.trickyenough.com/write-for-us/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 61,
+      "dr4": 54
+    }
   },
   {
     "id": "frontend-developers",
@@ -3816,7 +3906,12 @@
     "url": "https://todaysmama.com",
     "description": "Contact Page: Contributor",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 51,
+      "dr4": 32
+    }
   },
   {
     "id": "baby-center",
@@ -4007,6 +4102,11 @@
         "country_code": "US",
         "rank": 161378
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 74,
+      "dr4": 71
     }
   },
   {
@@ -4291,6 +4391,11 @@
         "country_code": "US",
         "rank": 855
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 91,
+      "dr4": 86
     }
   },
   {
@@ -4623,7 +4728,12 @@
     "url": "https://www.whrmarketing.com/write-for-us/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 9,
+      "dr4": 2.3
+    }
   },
   {
     "id": "startupnation",
@@ -4705,7 +4815,12 @@
     "url": "https://tidyrepo.com/",
     "description": "Contact Page : Guest post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 66,
+      "dr4": 39
+    }
   },
   {
     "id": "daily-news",
@@ -4765,7 +4880,12 @@
     "url": "http://tvos-developers.github.io/",
     "description": "Community for developers working on Apple TV apps using UIkit and TVML/TVJS",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 95,
+      "dr4": 0
+    }
   },
   {
     "id": "build-in-public",
@@ -4773,7 +4893,12 @@
     "url": "https://twitter.com/i/communities/1495042358068477955",
     "description": "Twitter Community if you like to build in public and document you journey.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 98,
+      "dr4": 98
+    }
   },
   {
     "id": "ios-developers-hq",
@@ -5089,7 +5214,12 @@
     "url": "http://witchat.github.io/",
     "description": "Space for women who work in technology to chat and support each other",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 95,
+      "dr4": 5
+    }
   },
   {
     "id": "creativetribes",
@@ -5167,7 +5297,12 @@
     "url": "https://www.well-beingsecrets.com/",
     "description": "Contact Page: Write for us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 53,
+      "dr4": 40
+    }
   },
   {
     "id": "working-mother",
@@ -5387,7 +5522,12 @@
     "url": "https://toolindex.net/submit",
     "description": "A curated directory of AI tools, SaaS and developer software. Free listings require a link back.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 71,
+      "dr4": 15
+    }
   },
   {
     "id": "awesome-ai-startups",
@@ -5416,7 +5556,12 @@
     "url": "https://tiorai.com/submit/",
     "description": "An AI tools directory with comparisons, prompts and a glossary. Submissions need an account and are reviewed by editors.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 0.3,
+      "dr4": 0
+    }
   },
   {
     "id": "official-mcp-registry",
@@ -5620,7 +5765,11 @@
     "description": "The official directory of WordPress plugins, reviewed by hand and limited to GPL-compatible code.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 97,
+      "dr4": 96
+    }
   },
   {
     "id": "shopify-app-store",
@@ -5772,7 +5921,11 @@
     "description": "A directory of AI tools with paid, reviewed listings.",
     "submission_pricing": "paid",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 69,
+      "dr4": 50
+    }
   },
   {
     "id": "that-ai-collection",
@@ -5820,6 +5973,10 @@
     "description": "A free directory where founders list the startups they are building.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 28,
+      "dr4": 8
+    }
   }
 ]

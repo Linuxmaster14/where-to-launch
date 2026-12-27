@@ -189,6 +189,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Findstack](https://www.findstack.com/products/add/new) | — | — | 77 | 75 |
 | [StartupBase](https://startupbase.io) | — | — | 77 | 75 |
 | [Uneed](https://www.uneed.best/) | 203,612 | 201,100 | 77 | 74 |
+| [RankInPublic](https://rankinpublic.xyz/) | — | — | 55 | 55 |
 | [Kevin MD](https://www.kevinmd.com/) | 339,789 | 132,100 | 77 | 74 |
 | [BetaList](https://betalist.com) | 146,676 | 274,200 | 77 | 72 |
 | [Platform.sh](https://platform.sh) | — | — | 76 | 76 |

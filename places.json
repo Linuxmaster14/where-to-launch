@@ -6008,5 +6008,14 @@
       "dr3": 28,
       "dr4": 8
     }
+  },
+  {
+    "id": "push-my-project",
+    "name": "Push my project",
+    "url": "https://pushmyproject.com/submit",
+    "description": "A free directory for SaaS, apps and side projects with product pages in English and German.",
+    "submission_pricing": "free",
+    "traffic": null,
+    "domain_rating": null
   }
 ]

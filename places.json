@@ -159,6 +159,11 @@
         "country_code": "US",
         "rank": 470068
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 75,
+      "dr4": 72
     }
   },
   {
@@ -167,7 +172,12 @@
     "url": "https://smollaunch.com",
     "description": "A launch directory for small products and side projects.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 78,
+      "dr4": 74
+    }
   },
   {
     "id": "aura",
@@ -214,7 +224,12 @@
     "url": "https://sidehunt.io/",
     "description": "A place to showcase side projects and discover products made by independent builders.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 45,
+      "dr4": 57
+    }
   },
   {
     "id": "peerpush",
@@ -313,7 +328,12 @@
     "url": "https://startupbase.io",
     "description": "A directory of launches from founders and indie makers.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 77,
+      "dr4": 75
+    }
   },
   {
     "id": "startup-buffer",
@@ -321,7 +341,12 @@
     "url": "https://startupbuffer.com",
     "description": "A startup directory that accepts product submissions.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 50,
+      "dr4": 36
+    }
   },
   {
     "id": "open-launch",
@@ -355,7 +380,12 @@
     "url": "https://www.saashub.com/",
     "description": "A software directory where vendors can list products and reach people comparing alternatives.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 83,
+      "dr4": 82
+    }
   },
   {
     "id": "g2",
@@ -402,7 +432,12 @@
     "url": "https://softwareadvice.com",
     "description": "A business software directory where vendors can list products for buyers comparing options.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 87,
+      "dr4": 87
+    }
   },
   {
     "id": "sourceforge",
@@ -423,7 +458,12 @@
     "url": "https://www.trustradius.com/",
     "description": "A business technology review platform that publishes software vendor and product profiles.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 85,
+      "dr4": 83
+    }
   },
   {
     "id": "crozdesk",
@@ -444,7 +484,12 @@
     "url": "https://saasworthy.com",
     "description": "A SaaS discovery and comparison directory with software vendor listings.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 76,
+      "dr4": 71
+    }
   },
   {
     "id": "saasgenius",
@@ -452,7 +497,12 @@
     "url": "https://saasgenius.com",
     "description": "A SaaS directory that accepts paid product listings.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 62,
+      "dr4": 47
+    }
   },
   {
     "id": "softwaresuggest",
@@ -460,7 +510,12 @@
     "url": "https://softwaresuggest.com",
     "description": "A business software discovery platform where vendors can list products.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 78,
+      "dr4": 77
+    }
   },
   {
     "id": "goodfirms",
@@ -481,7 +536,12 @@
     "url": "https://stackshare.io",
     "description": "A developer tool directory where vendors can add products used in technology stacks.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 79,
+      "dr4": 71
+    }
   },
   {
     "id": "saas-cubes",
@@ -489,7 +549,12 @@
     "url": "https://saascubes.com",
     "description": "A directory that accepts submissions for SaaS products.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 65,
+      "dr4": 59
+    }
   },
   {
     "id": "direct2app",
@@ -536,7 +601,12 @@
     "url": "https://uno.directory",
     "description": "A directory where makers can submit software and online tools.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 73,
+      "dr4": 66
+    }
   },
   {
     "id": "nachonacho",
@@ -596,7 +666,12 @@
     "url": "https://startupstash.com",
     "description": "A directory of tools for startups that accepts product submissions.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 67,
+      "dr4": 43
+    }
   },
   {
     "id": "startup-ranking",
@@ -604,7 +679,12 @@
     "url": "https://startupranking.com",
     "description": "A startup directory where founders can submit their companies.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 62,
+      "dr4": 56
+    }
   },
   {
     "id": "startups-fyi",
@@ -612,7 +692,12 @@
     "url": "https://startups.fyi",
     "description": "A directory of startups and independent businesses that accepts listings.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 32,
+      "dr4": 7
+    }
   },
   {
     "id": "sideprojectors",
@@ -620,7 +705,12 @@
     "url": "https://sideprojectors.com",
     "description": "A marketplace where makers can showcase, buy, and sell side projects.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 72,
+      "dr4": 68
+    }
   },
   {
     "id": "crunchbase",
@@ -698,6 +788,11 @@
         "country_code": "US",
         "rank": 14543
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 62,
+      "dr4": 41
     }
   },
   {
@@ -776,7 +871,12 @@
     "url": "https://webcurate.co",
     "description": "A submission-based directory of websites and online tools.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 32,
+      "dr4": 3.9
+    }
   },
   {
     "id": "awesome-self-hosted",
@@ -902,7 +1002,12 @@
     "url": "https://submit.nextbigwhat.com/",
     "description": "A startup directory where founders can submit products and company listings.",
     "submission_pricing": "paid",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 61,
+      "dr4": 0
+    }
   },
   {
     "id": "designer-news",
@@ -945,7 +1050,12 @@
     "url": "https://stompstart.com/",
     "description": "A startup discovery directory where founders can submit their products.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 3.1,
+      "dr4": 0
+    }
   },
   {
     "id": "springwise",
@@ -953,7 +1063,12 @@
     "url": "https://springwise.com/submit-an-innovation/",
     "description": "A publication that accepts submissions for its directory of innovations with positive social or environmental impact.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 73,
+      "dr4": 61
+    }
   },
   {
     "id": "killerstartups",
@@ -1015,7 +1130,12 @@
     "url": "https://superlaunch.io",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 13,
+      "dr4": 1.3
+    }
   },
   {
     "id": "trustpilot",
@@ -1032,6 +1152,11 @@
         "country_code": "US",
         "rank": 796
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 94,
+      "dr4": 93
     }
   },
   {
@@ -1062,7 +1187,12 @@
     "url": "https://saaspedia.io",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 35,
+      "dr4": 0
+    }
   },
   {
     "id": "saas-database",
@@ -1070,7 +1200,12 @@
     "url": "https://saasdatabase.net",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 6,
+      "dr4": 1.2
+    }
   },
   {
     "id": "hashnode",
@@ -1174,6 +1309,11 @@
         "country_code": "US",
         "rank": 436873
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 66,
+      "dr4": 45
     }
   },
   {
@@ -1195,7 +1335,12 @@
     "url": "https://startuptile.com",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 19,
+      "dr4": 3.6
+    }
   },
   {
     "id": "wellfound",
@@ -1212,6 +1357,11 @@
         "country_code": "IN",
         "rank": 1448
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 87,
+      "dr4": 84
     }
   },
   {
@@ -1242,7 +1392,12 @@
     "url": "https://slant.co",
     "description": null,
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 70,
+      "dr4": 59
+    }
   },
   {
     "id": "dev-resources",
@@ -2129,7 +2284,12 @@
     "url": "https://www.startupranking.com/signupfirst",
     "description": "SignUpFirst is a unique platform unlike other out there and taps into the growth hacking practice of referral marketing.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 62,
+      "dr4": 56
+    }
   },
   {
     "id": "slate-technology",
@@ -2137,7 +2297,12 @@
     "url": "http://www.slate.com/",
     "description": "Technology news and commentary. Procrastinate better.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 90,
+      "dr4": 89
+    }
   },
   {
     "id": "venture-village",
@@ -2145,7 +2310,12 @@
     "url": "http://venturevillage.eu/",
     "description": "German startup industry news site.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 50,
+      "dr4": 19
+    }
   },
   {
     "id": "forbes-technology",
@@ -2166,7 +2336,12 @@
     "url": "http://www.theguardian.com/uk/technology",
     "description": "News & features about the internet and technology.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 93,
+      "dr4": 94
+    }
   },
   {
     "id": "wired",
@@ -2183,6 +2358,11 @@
         "country_code": "US",
         "rank": 2001
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 92,
+      "dr4": 92
     }
   },
   {
@@ -2200,6 +2380,11 @@
         "country_code": "US",
         "rank": 2558
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 91,
+      "dr4": 89
     }
   },
   {
@@ -2239,6 +2424,11 @@
         "country_code": "US",
         "rank": 13367
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 87,
+      "dr4": 79
     }
   },
   {
@@ -2256,6 +2446,11 @@
         "country_code": "ID",
         "rank": 8533
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 83,
+      "dr4": 79
     }
   },
   {
@@ -2277,7 +2472,12 @@
     "url": "https://www.vbprofiles.com/",
     "description": "You can add your company there and get the latest updates on recent trends to plan your business accordingly.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 50,
+      "dr4": 26
+    }
   },
   {
     "id": "startupbeat",
@@ -2294,6 +2494,11 @@
         "country_code": "US",
         "rank": 1755486
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 55,
+      "dr4": 41
     }
   },
   {
@@ -2473,6 +2678,11 @@
         "country_code": "US",
         "rank": 726614
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 65,
+      "dr4": 46
     }
   },
   {
@@ -2481,7 +2691,12 @@
     "url": "http://techli.com/",
     "description": "Publishes tech news and opinions from emerging startup hubs.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 51,
+      "dr4": 49
+    }
   },
   {
     "id": "the-tech-block",
@@ -2489,7 +2704,12 @@
     "url": "http://thetechblock.com/",
     "description": "The Best Tech Reads From Around The Web.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 40,
+      "dr4": 10
+    }
   },
   {
     "id": "redmondpie",
@@ -2589,6 +2809,11 @@
         "country_code": "US",
         "rank": 170686
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 69,
+      "dr4": 54
     }
   },
   {
@@ -2619,7 +2844,12 @@
     "url": "http://www.touchmyapps.com/",
     "description": "All Things iPhone and iPad for those who like to Touch!",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 36,
+      "dr4": 12
+    }
   },
   {
     "id": "pocket-full-of-apps",
@@ -2679,7 +2909,12 @@
     "url": "https://remote.tools/",
     "description": "Remote Tools has the largest remote work community and features remote-first products. There’s a voting system wherein top products each week are featured in the newsletter to 5000+ subscribers.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 55,
+      "dr4": 38
+    }
   },
   {
     "id": "techcrunch",
@@ -2696,6 +2931,11 @@
         "country_code": "US",
         "rank": 3207
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 92,
+      "dr4": 91
     }
   },
   {
@@ -2792,7 +3032,12 @@
     "url": "https://slack.hackclub.com/",
     "description": "After-school coding club for high schoolers",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 80,
+      "dr4": 2.6
+    }
   },
   {
     "id": "motiondesign",
@@ -2822,6 +3067,11 @@
         "country_code": "GB",
         "rank": 8371
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 70,
+      "dr4": 60
     }
   },
   {
@@ -2839,6 +3089,11 @@
         "country_code": "US",
         "rank": 39703
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 81,
+      "dr4": 79
     }
   },
   {
@@ -2847,7 +3102,12 @@
     "url": "https://twitter.com/i/communities/1471364264388669440",
     "description": "Twitter community for nocoders",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 98,
+      "dr4": 98
+    }
   },
   {
     "id": "coschedule",
@@ -2886,6 +3146,11 @@
         "country_code": "AU",
         "rank": 19409
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 74,
+      "dr4": 65
     }
   },
   {
@@ -2973,7 +3238,12 @@
     "url": "https://techlila.com",
     "description": "Contact Page: Write for us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 40,
+      "dr4": 23
+    }
   },
   {
     "id": "creately",
@@ -3000,7 +3270,12 @@
     "url": "https://underconstructionpage.com/",
     "description": "Contact page : Contact us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 78,
+      "dr4": 82
+    }
   },
   {
     "id": "android-united",
@@ -3021,7 +3296,12 @@
     "url": "https://slack.cncf.io/",
     "description": "Linus Torvalds (Linux) foundation",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 86,
+      "dr4": 63
+    }
   },
   {
     "id": "kumu-io",
@@ -3042,7 +3322,12 @@
     "url": "http://startupfoundation.co/chat/",
     "description": "One of the largest and most vibrant startup community on Slack. Paid membership",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 12,
+      "dr4": 1
+    }
   },
   {
     "id": "microsoft-dev-chat",
@@ -3063,7 +3348,12 @@
     "url": "https://startupresources.io/",
     "description": "Curated lists of the best startup tools and the startup community",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 62,
+      "dr4": 35
+    }
   },
   {
     "id": "startup-community",
@@ -3071,7 +3361,12 @@
     "url": "https://twitter.com/i/communities/1471580197908586507",
     "description": "Twitter community for startup",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 98,
+      "dr4": 98
+    }
   },
   {
     "id": "sheswanderful",
@@ -3079,7 +3374,12 @@
     "url": "https://sheswanderful.com/",
     "description": "Contact Page: Write For Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 59,
+      "dr4": 58
+    }
   },
   {
     "id": "cafemom",
@@ -3135,7 +3435,12 @@
     "url": "https://vueslack.com/",
     "description": "MVVM for building interactive interfaces",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 1,
+      "dr4": 1.8
+    }
   },
   {
     "id": "arizona-state-university",
@@ -3200,7 +3505,12 @@
     "url": "https://slack.babeljs.io/",
     "description": "Compiler for writing next generation JavaScript community",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 85,
+      "dr4": 0.5
+    }
   },
   {
     "id": "cutehr",
@@ -3234,7 +3544,12 @@
     "url": "http://slack.pouchdb.com/",
     "description": "Open-source JavaScript database inspired by Apache CouchDB community",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 72,
+      "dr4": 0
+    }
   },
   {
     "id": "borojs",
@@ -3242,7 +3557,12 @@
     "url": "http://slack.borojs.com/",
     "description": "Conferences for the JavaScript community",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 1.1,
+      "dr4": 0
+    }
   },
   {
     "id": "venturebeat",
@@ -3259,6 +3579,11 @@
         "country_code": "US",
         "rank": 47754
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 91,
+      "dr4": 87
     }
   },
   {
@@ -3359,6 +3684,11 @@
         "country_code": "US",
         "rank": 338374
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 85,
+      "dr4": 83
     }
   },
   {
@@ -3367,7 +3697,12 @@
     "url": "https://www.trickyenough.com/write-for-us/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 61,
+      "dr4": 54
+    }
   },
   {
     "id": "frontend-developers",
@@ -3401,7 +3736,12 @@
     "url": "https://www.thesitsgirls.com/submit-blog-post-get-featured/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 59,
+      "dr4": 68
+    }
   },
   {
     "id": "money-mini-blog",
@@ -3444,7 +3784,12 @@
     "url": "http://saasalliance.com/",
     "description": "SaaS founders & professionals",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 17,
+      "dr4": 6
+    }
   },
   {
     "id": "spec-network",
@@ -3452,7 +3797,12 @@
     "url": "https://spec.fm/",
     "description": "Chat with community of 5,000+ designers and developers",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 71,
+      "dr4": 51
+    }
   },
   {
     "id": "t-nation",
@@ -3469,6 +3819,11 @@
         "country_code": "US",
         "rank": 59432
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 72,
+      "dr4": 70
     }
   },
   {
@@ -3551,7 +3906,12 @@
     "url": "https://todaysmama.com",
     "description": "Contact Page: Contributor",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 51,
+      "dr4": 32
+    }
   },
   {
     "id": "baby-center",
@@ -3603,7 +3963,12 @@
     "url": "https://wpnewsify.com/",
     "description": "Contact page : Write for us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 50,
+      "dr4": 52
+    }
   },
   {
     "id": "wp-sauce",
@@ -3611,7 +3976,12 @@
     "url": "https://wpsauce.com/",
     "description": "Contact page : Guest post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 59,
+      "dr4": 43
+    }
   },
   {
     "id": "elearn-magazine",
@@ -3742,6 +4112,11 @@
         "country_code": "US",
         "rank": 161378
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 74,
+      "dr4": 71
     }
   },
   {
@@ -3750,7 +4125,12 @@
     "url": "https://techmod.com",
     "description": "Contact Page: Submit a Guest Post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 0,
+      "dr4": 0
+    }
   },
   {
     "id": "search-engine-people",
@@ -3758,7 +4138,12 @@
     "url": "https://www.searchenginepeople.com/blog",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 76,
+      "dr4": 69
+    }
   },
   {
     "id": "zeit-co",
@@ -3766,7 +4151,12 @@
     "url": "https://zeit.chat/",
     "description": "Cloud deployment service and free global DNS",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 44,
+      "dr4": 1.1
+    }
   },
   {
     "id": "pole-position-marketing",
@@ -3787,7 +4177,12 @@
     "url": "https://scotch.io",
     "description": "Developers bringing fire to the people",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 75,
+      "dr4": 59
+    }
   },
   {
     "id": "food-matters",
@@ -3808,7 +4203,12 @@
     "url": "https://startupbros.com",
     "description": "Contact Page: Become A Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 58,
+      "dr4": 62
+    }
   },
   {
     "id": "outbrain",
@@ -3844,6 +4244,11 @@
         "country_code": "US",
         "rank": 354032
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 54,
+      "dr4": 45
     }
   },
   {
@@ -3909,7 +4314,12 @@
     "url": "https://slack.cloudfoundry.org/",
     "description": "Platform for cloud applications",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 76,
+      "dr4": 27
+    }
   },
   {
     "id": "android-chat",
@@ -3996,6 +4406,11 @@
         "country_code": "US",
         "rank": 855
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 91,
+      "dr4": 86
     }
   },
   {
@@ -4004,7 +4419,12 @@
     "url": "https://techmasters.chat/",
     "description": "An online community tying together a diverse and passionate group of technologists, entrepreneurs, and developers from all around the world",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 17,
+      "dr4": 6
+    }
   },
   {
     "id": "shilpa-ahuja",
@@ -4012,7 +4432,12 @@
     "url": "https://shilpaahuja.com/",
     "description": "Contact Page: Become A Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 34,
+      "dr4": 32
+    }
   },
   {
     "id": "themecircle",
@@ -4020,7 +4445,12 @@
     "url": "https://themecircle.com",
     "description": "Contact page : write for ThemeCircle",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 0.2,
+      "dr4": 0
+    }
   },
   {
     "id": "socket-io",
@@ -4028,7 +4458,12 @@
     "url": "https://socket.io",
     "description": "JavaScript library for real-time web applications",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 82,
+      "dr4": 73
+    }
   },
   {
     "id": "support-driven",
@@ -4036,7 +4471,12 @@
     "url": "https://www.supportdriven.com/",
     "description": "Community for SaaS support professionals",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 60,
+      "dr4": 56
+    }
   },
   {
     "id": "data-quest",
@@ -4114,7 +4554,12 @@
     "url": "https://www.shoutmeloud.com/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 75,
+      "dr4": 70
+    }
   },
   {
     "id": "income-diary",
@@ -4218,7 +4663,12 @@
     "url": "https://teach.com",
     "description": "Contact Page: Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 70,
+      "dr4": 58
+    }
   },
   {
     "id": "one-green-planet",
@@ -4293,7 +4743,12 @@
     "url": "https://www.whrmarketing.com/write-for-us/",
     "description": "Contact Page: Write for Us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 9,
+      "dr4": 2.3
+    }
   },
   {
     "id": "startupnation",
@@ -4310,6 +4765,11 @@
         "country_code": "US",
         "rank": 831183
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 73,
+      "dr4": 61
     }
   },
   {
@@ -4331,7 +4791,12 @@
     "url": "http://startupstudygroup.com/slack/",
     "description": "Growing community of helpful founders, investors, and advisors.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 14,
+      "dr4": 2.3
+    }
   },
   {
     "id": "femalefounders",
@@ -4365,7 +4830,12 @@
     "url": "https://tidyrepo.com/",
     "description": "Contact Page : Guest post",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 66,
+      "dr4": 39
+    }
   },
   {
     "id": "daily-news",
@@ -4404,6 +4874,11 @@
         "country_code": "US",
         "rank": 195
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 93,
+      "dr4": 91
     }
   },
   {
@@ -4425,7 +4900,12 @@
     "url": "http://tvos-developers.github.io/",
     "description": "Community for developers working on Apple TV apps using UIkit and TVML/TVJS",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 95,
+      "dr4": 0
+    }
   },
   {
     "id": "build-in-public",
@@ -4433,7 +4913,12 @@
     "url": "https://twitter.com/i/communities/1495042358068477955",
     "description": "Twitter Community if you like to build in public and document you journey.",
     "submission_pricing": null,
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 98,
+      "dr4": 98
+    }
   },
   {
     "id": "ios-developers-hq",
@@ -4533,6 +5018,11 @@
         "country_code": "US",
         "rank": 519534
       }
+    },
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 73,
+      "dr4": 73
     }
   },
   {
@@ -4642,7 +5132,12 @@
     "url": "https://thefoodellers.com/",
     "description": "Contact Page: Become A Blogger",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 34,
+      "dr4": 27
+    }
   },
   {
     "id": "kevin-md",
@@ -4739,7 +5234,12 @@
     "url": "http://witchat.github.io/",
     "description": "Space for women who work in technology to chat and support each other",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 95,
+      "dr4": 5
+    }
   },
   {
     "id": "creativetribes",
@@ -4817,7 +5317,12 @@
     "url": "https://www.well-beingsecrets.com/",
     "description": "Contact Page: Write for us",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 53,
+      "dr4": 40
+    }
   },
   {
     "id": "working-mother",
@@ -4825,7 +5330,12 @@
     "url": "https://workingmother.com",
     "description": "Contact Page: Guidelines",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 75,
+      "dr4": 67
+    }
   },
   {
     "id": "foundr",
@@ -4855,7 +5365,12 @@
     "url": "http://siliconprairietech.com/invite",
     "description": "Group of chat channels for prairie-based developers, designers, marketers, and other professionals",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 10,
+      "dr4": 7
+    }
   },
   {
     "id": "mediapronet",
@@ -4876,7 +5391,12 @@
     "url": "https://sitepatent.com/submit",
     "description": "A discovery directory for startups, tools and online products, sorted by category and tech stack. Free listings need its badge; paid plans are one-time.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 52,
+      "dr4": 34
+    }
   },
   {
     "id": "newlaunch",
@@ -4975,7 +5495,12 @@
     "url": "https://sectools.dev/submit",
     "description": "A directory of security tools, open-source and commercial. Listings are free and reviewed by hand; a badge on your homepage is required.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 30,
+      "dr4": 0
+    }
   },
   {
     "id": "finderlaunch",
@@ -5022,7 +5547,12 @@
     "url": "https://toolindex.net/submit",
     "description": "A curated directory of AI tools, SaaS and developer software. Free listings require a link back.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 71,
+      "dr4": 15
+    }
   },
   {
     "id": "awesome-ai-startups",
@@ -5043,7 +5573,12 @@
     "url": "https://ynteractive.com/content/ai-tools/submit",
     "description": "A free AI tools directory with hands-on lessons. Listings are free through a 1-minute submit form.",
     "submission_pricing": "free_option",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 45,
+      "dr4": 1.4
+    }
   },
   {
     "id": "tiorai",
@@ -5051,7 +5586,12 @@
     "url": "https://tiorai.com/submit/",
     "description": "An AI tools directory with comparisons, prompts and a glossary. Submissions need an account and are reviewed by editors.",
     "submission_pricing": "free",
-    "traffic": null
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 0.3,
+      "dr4": 0
+    }
   },
   {
     "id": "official-mcp-registry",
@@ -5255,7 +5795,11 @@
     "description": "The official directory of WordPress plugins, reviewed by hand and limited to GPL-compatible code.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 97,
+      "dr4": 96
+    }
   },
   {
     "id": "shopify-app-store",
@@ -5264,7 +5808,11 @@
     "description": "The official app store for Shopify merchants, with a one-time registration fee.",
     "submission_pricing": "paid",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 90,
+      "dr4": 84
+    }
   },
   {
     "id": "chrome-web-store",
@@ -5390,7 +5938,11 @@
     "description": "A large directory of AI tools with paid launches.",
     "submission_pricing": "paid",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 78,
+      "dr4": 72
+    }
   },
   {
     "id": "topai-tools",
@@ -5399,7 +5951,11 @@
     "description": "A directory of AI tools with paid, reviewed listings.",
     "submission_pricing": "paid",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 69,
+      "dr4": 50
+    }
   },
   {
     "id": "that-ai-collection",
@@ -5408,7 +5964,11 @@
     "description": "A directory of AI tools with a free review queue and paid publishing.",
     "submission_pricing": "free_option",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 47,
+      "dr4": 26
+    }
   },
   {
     "id": "powered-by-ai",
@@ -5443,7 +6003,11 @@
     "description": "A free directory where founders list the startups they are building.",
     "submission_pricing": "free",
     "traffic": null,
-    "domain_rating": null
+    "domain_rating": {
+      "checked_at": "2026-12-27",
+      "dr3": 28,
+      "dr4": 8
+    }
   },
   {
     "id": "bestaffiliateprograms-cc",
@@ -5453,8 +6017,8 @@
     "submission_pricing": "free_option",
     "traffic": null,
     "domain_rating": {
-      "checked_at": "2026-12-26",
-      "dr3": 8,
+      "checked_at": "2026-12-27",
+      "dr3": 35,
       "dr4": 0.3
     }
   }

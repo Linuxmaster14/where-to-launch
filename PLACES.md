@@ -1,6 +1,6 @@
 # All launch and promotion sites
 
-All 390 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
+All 391 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
 Domain Rating by [Ahrefs](https://ahrefs.com/).
@@ -364,6 +364,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Hawk Startup](https://hawkstartup.com/submit/) | — | — | 26 | 1.4 |
 | [Digital Gpoint](https://www.digitalgpoint.com/submit-your-post-with-us/) | — | — | 26 | 0 |
 | [iTechCode](https://itechcode.com) | — | — | 25 | 7 |
+| [Push my project](https://pushmyproject.com/submit) | — | — | 23 | 6 |
 | [Appbite](http://www.appbite.com/) | — | — | 22 | 12 |
 | [Open Source Software Directory](https://opensourcesoftwaredirectory.com) | — | — | 22 | 2.8 |
 | [Edutopia](https://www.edutopia.org/) | 58,483 | 1,200,000 | 21 | 5 |

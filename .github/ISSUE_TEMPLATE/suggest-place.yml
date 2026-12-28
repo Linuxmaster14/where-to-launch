@@ -1,0 +1,46 @@
+name: Suggest a place
+description: Tell us about a site where people can launch or promote a product
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: Example Launch Site
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The submission page if there is one, otherwise the homepage.
+      placeholder: https://example.com/submit
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Description
+      description: One plain sentence about the site.
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Cost to submit
+      options:
+        - Free
+        - Free and paid options
+        - Paid
+        - I don't know
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the list and this place is not on it
+          required: true
+        - label: I opened the link and people can submit or promote a product there
+          required: true

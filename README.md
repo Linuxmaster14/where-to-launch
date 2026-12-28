@@ -120,6 +120,10 @@ Domain Rating by [Ahrefs](https://ahrefs.com/), used under the [Domain Rating li
 
 Add a place or update one: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Disclaimer
+
+We don't own, run or control the websites on this list. Being listed is not a recommendation or a guarantee. Sites can change their prices, rules or owners at any time, so check each one before you sign up, pay or share your data. We are not responsible for their content, services or security.
+
 ## License
 
 This repository is licensed under [CC BY-SA 4.0](LICENSE). You can use, share and change the list, also commercially, if you credit [Where to Launch](https://github.com/Linuxmaster14/where-to-launch), link to the license and say what you changed. If you share a changed version, use the same license.

@@ -6021,5 +6021,18 @@
       "dr3": 35,
       "dr4": 0.3
     }
+  },
+  {
+    "id": "rankinpublic",
+    "name": "RankInPublic",
+    "url": "https://rankinpublic.xyz/",
+    "description": "A product directory with free listings and a paid dofollow listing.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-28",
+      "dr3": 53,
+      "dr4": 47
+    }
   }
 ]

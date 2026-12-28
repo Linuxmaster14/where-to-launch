@@ -1,6 +1,6 @@
 # All launch and promotion sites
 
-All 389 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
+All 390 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
 Domain Rating by [Ahrefs](https://ahrefs.com/).
@@ -304,6 +304,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Remote Tools](https://remote.tools/) | — | — | 55 | 38 |
 | [Techwalls](https://techwalls.com) | 507,952 | 79,700 | 54 | 45 |
 | [Craftbits](https://craftbits.com) | — | — | 54 | 44 |
+| [RankInPublic](https://rankinpublic.xyz/) | — | — | 53 | 47 |
 | [Well-being secrets](https://www.well-beingsecrets.com/) | — | — | 53 | 40 |
 | [Index.co](https://index.co/) | — | — | 53 | 37 |
 | [FOSS Post](https://fosspost.org) | — | — | 52 | 50 |

@@ -1,0 +1,33 @@
+name: Report a bug
+description: Something does not work on the website or in this repository
+labels: [bug]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the bug?
+      options:
+        - Website
+        - Data file (places.json)
+        - Scripts or automatic checks
+        - README or other documents
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Include the steps to see it, and a screenshot if it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Browser and device
+      description: Only for bugs on the website.

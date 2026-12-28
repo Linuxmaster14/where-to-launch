@@ -1,0 +1,30 @@
+name: Remove a place
+description: The site is gone, harmful or no longer takes submissions
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The name as shown on the list.
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason
+      options:
+        - The site is gone
+        - The link opens something else
+        - It no longer takes submissions
+        - It looks harmful or like a scam
+        - It is on the list twice
+        - I own the site and want it removed
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you saw when you opened the link.
+    validations:
+      required: true

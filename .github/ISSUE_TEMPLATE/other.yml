@@ -1,0 +1,10 @@
+name: Idea or question
+description: Anything that does not fit the other forms
+labels: [question]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: Your idea or question
+    validations:
+      required: true

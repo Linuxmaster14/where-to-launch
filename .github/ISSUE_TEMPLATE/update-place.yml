@@ -1,0 +1,37 @@
+name: Update a place
+description: Correct the link, name, description, price or numbers of a place on the list
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The name as shown on the list.
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: What should change?
+      multiple: true
+      options:
+        - Link
+        - Name
+        - Description
+        - Cost to submit
+        - Traffic or Domain Rating
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Correct details
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A page that shows the correct details.
+      placeholder: https://example.com/pricing
+    validations:
+      required: true

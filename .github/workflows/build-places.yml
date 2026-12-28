@@ -1,0 +1,28 @@
+name: Build PLACES.md
+
+on:
+  push:
+    branches: [main]
+    paths: [places.json, scripts/build_places.py]
+
+permissions:
+  contents: write
+
+concurrency: build-places
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - run: python3 scripts/validate.py
+      - run: python3 scripts/build_places.py
+      - name: Commit the new list
+        run: |
+          if git diff --quiet -- PLACES.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: update PLACES.md" -- PLACES.md
+          git push

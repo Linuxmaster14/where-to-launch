@@ -1,6 +1,6 @@
 # All launch and promotion sites
 
-All 388 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
+All 389 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
 Domain Rating by [Ahrefs](https://ahrefs.com/).
@@ -341,6 +341,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [Touch my Apps](http://www.touchmyapps.com/) | — | — | 36 | 12 |
 | [Crazy About Starup](http://crazyaboutstartups.com/) | — | — | 35 | 27 |
 | [Life in lofi](http://lifeinlofi.com/) | — | — | 35 | 9 |
+| [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/list-your-program) | — | — | 35 | 0.3 |
 | [SaaSPedia](https://saaspedia.io) | — | — | 35 | 0 |
 | [Shilpa Ahuja](https://shilpaahuja.com/) | — | — | 34 | 32 |
 | [The Foodellers](https://thefoodellers.com/) | — | — | 34 | 27 |

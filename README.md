@@ -119,3 +119,9 @@ Domain Rating by [Ahrefs](https://ahrefs.com/), used under the [Domain Rating li
 ## Contributing
 
 Add a place or update one: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+This repository is licensed under [CC BY-SA 4.0](LICENSE). You can use, share and change the list, also commercially, if you credit [Where to Launch](https://github.com/Linuxmaster14/where-to-launch), link to the license and say what you changed. If you share a changed version, use the same license.
+
+The license does not cover the Similarweb figures or the Ahrefs Domain Rating values. Their owners' terms apply.

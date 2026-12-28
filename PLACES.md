@@ -1,6 +1,6 @@
 # All launch and promotion sites
 
-All 391 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
+All 392 entries from [places.json](places.json), sorted by DR3, then DR4 (highest first), then global rank (best first), then estimated monthly visits (highest first). Entries without a value come last.
 Traffic estimates cover the measured domain. A dash indicates an unavailable figure.
 
 Domain Rating by [Ahrefs](https://ahrefs.com/).
@@ -378,6 +378,7 @@ Domain Rating by [Ahrefs](https://ahrefs.com/).
 | [SuperLaunch](https://superlaunch.io) | — | — | 13 | 1.3 |
 | [Startup Chat](http://startupfoundation.co/chat/) | — | — | 12 | 1 |
 | [Dev Resources](https://devresources.info) | — | — | 11 | 0.8 |
+| [HerFound](https://herfound.com/launch) | — | — | 11 | 0 |
 | [Silicon Prairie Tech](http://siliconprairietech.com/invite) | — | — | 10 | 7 |
 | [DevSuite](https://devsuite.com) | — | — | 10 | 2.9 |
 | [WhrMarketing](https://www.whrmarketing.com/write-for-us/) | — | — | 9 | 2.3 |

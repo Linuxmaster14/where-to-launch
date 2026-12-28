@@ -6047,5 +6047,18 @@
       "dr3": 23,
       "dr4": 6
     }
+  },
+  {
+    "id": "herfound",
+    "name": "HerFound",
+    "url": "https://herfound.com/launch",
+    "description": "A directory and weekly launch board for apps made for women and products built by women founders.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": {
+      "checked_at": "2026-12-28",
+      "dr3": 11,
+      "dr4": 0
+    }
   }
 ]

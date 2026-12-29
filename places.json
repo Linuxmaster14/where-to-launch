@@ -375,6 +375,15 @@
     }
   },
   {
+    "id": "altworthy",
+    "name": "Altworthy",
+    "url": "https://altworthy.com/submit",
+    "description": "A software directory for people comparing alternatives to Big Tech apps and checking who owns them.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
     "id": "saashub",
     "name": "SaaSHub",
     "url": "https://www.saashub.com/",

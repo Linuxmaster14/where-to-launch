@@ -6049,6 +6049,33 @@
     }
   },
   {
+    "id": "agent-index",
+    "name": "Agent Index",
+    "url": "https://aiagentindex.com/get-listed/",
+    "description": "A directory of AI agents, agent tools, MCP servers and AI agencies, with a free request form and paid featured places.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "itjustclicked",
+    "name": "itjustclicked",
+    "url": "https://itjustclicked.com/get-listed",
+    "description": "Shortlists of software, AI tools and agencies grouped by the buyer they fit, with a free request form and paid featured places.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
+    "id": "lister",
+    "name": "Lister",
+    "url": "https://www.lister.ai/companies",
+    "description": "Top 10 rankings of AI tools, SaaS and agencies, with a free form to send a company for review and paid options.",
+    "submission_pricing": "free_option",
+    "traffic": null,
+    "domain_rating": null
+  },
+  {
     "id": "herfound",
     "name": "HerFound",
     "url": "https://herfound.com/launch",

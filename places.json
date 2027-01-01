@@ -6060,5 +6060,14 @@
       "dr3": 11,
       "dr4": 0
     }
+  },
+  {
+    "id": "builditomi-ads",
+    "name": "BuildItOmi Ads",
+    "url": "https://sponsor.builditomi.com/ads",
+    "description": "A self-serve page to book a sponsored card for a product in BuildItOmi's AI apps, API console and docs.",
+    "submission_pricing": "paid",
+    "traffic": null,
+    "domain_rating": null
   }
 ]
